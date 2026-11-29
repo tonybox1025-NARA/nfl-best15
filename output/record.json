@@ -1,20 +1,20 @@
 {
- "updated_at": "2026-11-28 21:44 ET",
+ "updated_at": "2026-11-29 17:00 ET",
  "overall_best15": {
   "graded": 35,
   "hits": 27,
   "rate": 77.1,
   "avg_prob": 66.5,
-  "void": 0,
-  "pending": 10
+  "void": 4,
+  "pending": 6
  },
  "td_top15": {
   "graded": 36,
   "hits": 25,
   "rate": 69.4,
   "avg_prob": 53.0,
-  "void": 0,
-  "pending": 9
+  "void": 6,
+  "pending": 3
  },
  "edge_list": {
   "graded": 1,
@@ -29,8 +29,8 @@
   "hits": 220,
   "rate": 52.6,
   "avg_prob": 55.3,
-  "void": 5,
-  "pending": 156
+  "void": 94,
+  "pending": 67
  },
  "calibration": [
   {
@@ -131,8 +131,8 @@
       "hits": 4,
       "rate": 80.0,
       "avg_prob": 67.1,
-      "void": 0,
-      "pending": 10
+      "void": 4,
+      "pending": 6
      },
      "picks": [
       {
@@ -151,7 +151,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -184,7 +184,7 @@
        "market": "receptions",
        "line": 3.5,
        "label": "리셉션 4개 이상",
-       "prob": 68.0,
+       "prob": 68.1,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -208,30 +208,11 @@
        "implied": null,
        "edge": null,
        "status": "Questionable",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
        "rank": 5,
-       "player_id": "00-0039338",
-       "name": "Brock Bowers",
-       "pos": "TE",
-       "team": "LV",
-       "opp": "CLE",
-       "game_id": "2026_12_LV_CLE",
-       "market": "rec_yds",
-       "line": 29.5,
-       "label": "리시빙 30야드 이상",
-       "prob": 67.5,
-       "odds": null,
-       "implied": null,
-       "edge": null,
-       "status": "Questionable",
-       "result": "pending",
-       "actual": null
-      },
-      {
-       "rank": 6,
        "player_id": "00-0036963",
        "name": "Amon-Ra St. Brown",
        "pos": "WR",
@@ -250,7 +231,7 @@
        "actual": 7.0
       },
       {
-       "rank": 7,
+       "rank": 6,
        "player_id": "00-0037247",
        "name": "George Pickens",
        "pos": "WR",
@@ -269,7 +250,7 @@
        "actual": 5.0
       },
       {
-       "rank": 8,
+       "rank": 7,
        "player_id": "00-0037248",
        "name": "James Cook",
        "pos": "RB",
@@ -288,7 +269,7 @@
        "actual": 1
       },
       {
-       "rank": 9,
+       "rank": 8,
        "player_id": "00-0039139",
        "name": "Jahmyr Gibbs",
        "pos": "RB",
@@ -307,7 +288,7 @@
        "actual": 3
       },
       {
-       "rank": 10,
+       "rank": 9,
        "player_id": "00-0039337",
        "name": "Malik Nabers",
        "pos": "WR",
@@ -322,11 +303,11 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
-       "rank": 11,
+       "rank": 10,
        "player_id": "00-0031588",
        "name": "Stefon Diggs",
        "pos": "WR",
@@ -345,26 +326,7 @@
        "actual": null
       },
       {
-       "rank": 12,
-       "player_id": "00-0040122",
-       "name": "Ashton Jeanty",
-       "pos": "RB",
-       "team": "LV",
-       "opp": "CLE",
-       "game_id": "2026_12_LV_CLE",
-       "market": "rush_yds",
-       "line": 39.5,
-       "label": "러싱 40야드 이상",
-       "prob": 65.0,
-       "odds": null,
-       "implied": null,
-       "edge": null,
-       "status": "Active",
-       "result": "pending",
-       "actual": null
-      },
-      {
-       "rank": 13,
+       "rank": 11,
        "player_id": "00-0038543",
        "name": "Jaxon Smith-Njigba",
        "pos": "WR",
@@ -383,7 +345,7 @@
        "actual": null
       },
       {
-       "rank": 14,
+       "rank": 12,
        "player_id": "00-0039910",
        "name": "Jayden Daniels",
        "pos": "QB",
@@ -402,7 +364,7 @@
        "actual": null
       },
       {
-       "rank": 15,
+       "rank": 13,
        "player_id": "00-0036322",
        "name": "Justin Jefferson",
        "pos": "WR",
@@ -417,6 +379,44 @@
        "implied": null,
        "edge": null,
        "status": "Active",
+       "result": "void",
+       "actual": null
+      },
+      {
+       "rank": 14,
+       "player_id": "00-0039361",
+       "name": "Bucky Irving",
+       "pos": "RB",
+       "team": "TB",
+       "opp": "CAR",
+       "game_id": "2026_12_CAR_TB",
+       "market": "rush_yds",
+       "line": 59.5,
+       "label": "러싱 60야드 이상",
+       "prob": 63.6,
+       "odds": null,
+       "implied": null,
+       "edge": null,
+       "status": "",
+       "result": "pending",
+       "actual": null
+      },
+      {
+       "rank": 15,
+       "player_id": "00-0039338",
+       "name": "Brock Bowers",
+       "pos": "TE",
+       "team": "LV",
+       "opp": "CLE",
+       "game_id": "2026_12_LV_CLE",
+       "market": "receptions",
+       "line": 3.5,
+       "label": "리셉션 4개 이상",
+       "prob": 61.6,
+       "odds": null,
+       "implied": null,
+       "edge": null,
+       "status": "Questionable",
        "result": "pending",
        "actual": null
       }
@@ -428,8 +428,8 @@
       "hits": 4,
       "rate": 66.7,
       "avg_prob": 59.3,
-      "void": 0,
-      "pending": 9
+      "void": 6,
+      "pending": 3
      },
      "picks": [
       {
@@ -505,7 +505,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -548,25 +548,6 @@
       },
       {
        "rank": 7,
-       "player_id": "00-0039361",
-       "name": "Bucky Irving",
-       "pos": "RB",
-       "team": "TB",
-       "opp": "CAR",
-       "game_id": "2026_12_CAR_TB",
-       "market": "td",
-       "line": null,
-       "label": "애니타임 터치다운",
-       "prob": 50.5,
-       "odds": null,
-       "implied": null,
-       "edge": null,
-       "status": "",
-       "result": "pending",
-       "actual": null
-      },
-      {
-       "rank": 8,
        "player_id": "00-0036900",
        "name": "Ja'Marr Chase",
        "pos": "WR",
@@ -581,6 +562,25 @@
        "implied": null,
        "edge": null,
        "status": "Active",
+       "result": "void",
+       "actual": null
+      },
+      {
+       "rank": 8,
+       "player_id": "00-0039361",
+       "name": "Bucky Irving",
+       "pos": "RB",
+       "team": "TB",
+       "opp": "CAR",
+       "game_id": "2026_12_CAR_TB",
+       "market": "td",
+       "line": null,
+       "label": "애니타임 터치다운",
+       "prob": 48.6,
+       "odds": null,
+       "implied": null,
+       "edge": null,
+       "status": "",
        "result": "pending",
        "actual": null
       },
@@ -595,7 +595,7 @@
        "market": "td",
        "line": null,
        "label": "애니타임 터치다운",
-       "prob": 47.1,
+       "prob": 47.0,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -638,7 +638,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -657,7 +657,7 @@
        "implied": null,
        "edge": null,
        "status": "Questionable",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -676,7 +676,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -695,7 +695,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2051,8 +2051,8 @@
       "hits": 0,
       "rate": null,
       "avg_prob": null,
-      "void": 0,
-      "pending": 15
+      "void": 15,
+      "pending": 0
      },
      "picks": [
       {
@@ -2071,7 +2071,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2090,7 +2090,7 @@
        "implied": null,
        "edge": null,
        "status": "Questionable",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2109,7 +2109,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2128,7 +2128,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2147,7 +2147,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2166,7 +2166,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2185,7 +2185,7 @@
        "implied": null,
        "edge": null,
        "status": "Questionable",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2204,7 +2204,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2223,7 +2223,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2242,7 +2242,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2261,7 +2261,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2280,7 +2280,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2299,7 +2299,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2318,7 +2318,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2337,7 +2337,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       }
      ]
@@ -2351,8 +2351,8 @@
       "hits": 0,
       "rate": null,
       "avg_prob": null,
-      "void": 0,
-      "pending": 15
+      "void": 15,
+      "pending": 0
      },
      "picks": [
       {
@@ -2371,7 +2371,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2390,7 +2390,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2409,7 +2409,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2428,7 +2428,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2447,7 +2447,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2466,7 +2466,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2485,7 +2485,7 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2504,7 +2504,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2523,7 +2523,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2542,7 +2542,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2561,7 +2561,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2580,7 +2580,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2599,7 +2599,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2618,7 +2618,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2637,7 +2637,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       }
      ]
@@ -2651,8 +2651,8 @@
       "hits": 0,
       "rate": null,
       "avg_prob": null,
-      "void": 0,
-      "pending": 14
+      "void": 14,
+      "pending": 0
      },
      "picks": [
       {
@@ -2671,7 +2671,7 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2690,7 +2690,7 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2709,7 +2709,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2728,7 +2728,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2747,7 +2747,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2766,7 +2766,7 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2785,7 +2785,7 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2804,7 +2804,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2823,7 +2823,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2842,7 +2842,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2861,7 +2861,7 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2880,7 +2880,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2899,7 +2899,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2918,7 +2918,7 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
+       "result": "void",
        "actual": null
       }
      ]
@@ -2932,8 +2932,8 @@
       "hits": 0,
       "rate": null,
       "avg_prob": null,
-      "void": 0,
-      "pending": 15
+      "void": 15,
+      "pending": 0
      },
      "picks": [
       {
@@ -2952,7 +2952,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2971,7 +2971,7 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2990,7 +2990,7 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3009,7 +3009,7 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3028,7 +3028,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3047,7 +3047,7 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3066,7 +3066,7 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3085,7 +3085,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3104,7 +3104,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3123,7 +3123,7 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3142,7 +3142,7 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3161,7 +3161,7 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3180,7 +3180,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3199,7 +3199,7 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3218,7 +3218,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       }
      ]
@@ -3232,8 +3232,8 @@
       "hits": 0,
       "rate": null,
       "avg_prob": null,
-      "void": 0,
-      "pending": 15
+      "void": 15,
+      "pending": 0
      },
      "picks": [
       {
@@ -3252,7 +3252,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3271,7 +3271,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3290,7 +3290,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3309,7 +3309,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3328,7 +3328,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3347,7 +3347,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3366,7 +3366,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3385,7 +3385,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3404,7 +3404,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3423,7 +3423,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3442,7 +3442,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3461,7 +3461,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3480,7 +3480,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3499,7 +3499,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3518,7 +3518,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       }
      ]
@@ -3532,8 +3532,8 @@
       "hits": 0,
       "rate": null,
       "avg_prob": null,
-      "void": 0,
-      "pending": 15
+      "void": 15,
+      "pending": 0
      },
      "picks": [
       {
@@ -3552,7 +3552,7 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3571,7 +3571,7 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3590,7 +3590,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3609,7 +3609,7 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3628,7 +3628,7 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3647,7 +3647,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3666,7 +3666,7 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3685,7 +3685,7 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3704,7 +3704,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3723,7 +3723,7 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3742,7 +3742,7 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3761,7 +3761,7 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3780,7 +3780,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3799,7 +3799,7 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3818,7 +3818,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       }
      ]
@@ -4649,44 +4649,6 @@
        "team": "LV",
        "opp": "CLE",
        "game_id": "2026_12_LV_CLE",
-       "market": "rec_yds",
-       "line": 29.5,
-       "label": "리시빙 30야드 이상",
-       "prob": 67.5,
-       "odds": null,
-       "implied": null,
-       "edge": null,
-       "status": "Questionable",
-       "result": "pending",
-       "actual": null
-      },
-      {
-       "rank": 2,
-       "player_id": "00-0040122",
-       "name": "Ashton Jeanty",
-       "pos": "RB",
-       "team": "LV",
-       "opp": "CLE",
-       "game_id": "2026_12_LV_CLE",
-       "market": "rush_yds",
-       "line": 39.5,
-       "label": "러싱 40야드 이상",
-       "prob": 65.0,
-       "odds": null,
-       "implied": null,
-       "edge": null,
-       "status": "Active",
-       "result": "pending",
-       "actual": null
-      },
-      {
-       "rank": 3,
-       "player_id": "00-0039338",
-       "name": "Brock Bowers",
-       "pos": "TE",
-       "team": "LV",
-       "opp": "CLE",
-       "game_id": "2026_12_LV_CLE",
        "market": "receptions",
        "line": 3.5,
        "label": "리셉션 4개 이상",
@@ -4699,7 +4661,7 @@
        "actual": null
       },
       {
-       "rank": 4,
+       "rank": 2,
        "player_id": "00-0040663",
        "name": "Harold Fannin Jr.",
        "pos": "TE",
@@ -4718,7 +4680,7 @@
        "actual": null
       },
       {
-       "rank": 5,
+       "rank": 3,
        "player_id": "00-0040122",
        "name": "Ashton Jeanty",
        "pos": "RB",
@@ -4737,7 +4699,7 @@
        "actual": null
       },
       {
-       "rank": 6,
+       "rank": 4,
        "player_id": "00-0040122",
        "name": "Ashton Jeanty",
        "pos": "RB",
@@ -4756,7 +4718,26 @@
        "actual": null
       },
       {
-       "rank": 7,
+       "rank": 5,
+       "player_id": "00-0040122",
+       "name": "Ashton Jeanty",
+       "pos": "RB",
+       "team": "LV",
+       "opp": "CLE",
+       "game_id": "2026_12_LV_CLE",
+       "market": "rush_yds",
+       "line": 39.5,
+       "label": "러싱 40야드 이상",
+       "prob": 60.9,
+       "odds": null,
+       "implied": null,
+       "edge": null,
+       "status": "Active",
+       "result": "pending",
+       "actual": null
+      },
+      {
+       "rank": 6,
        "player_id": "00-0040784",
        "name": "Quinshon Judkins",
        "pos": "RB",
@@ -4766,11 +4747,30 @@
        "market": "rush_yds",
        "line": 49.5,
        "label": "러싱 50야드 이상",
-       "prob": 60.9,
+       "prob": 60.1,
        "odds": null,
        "implied": null,
        "edge": null,
        "status": "",
+       "result": "pending",
+       "actual": null
+      },
+      {
+       "rank": 7,
+       "player_id": "00-0040663",
+       "name": "Harold Fannin Jr.",
+       "pos": "TE",
+       "team": "CLE",
+       "opp": "LV",
+       "game_id": "2026_12_LV_CLE",
+       "market": "rec_yds",
+       "line": 29.5,
+       "label": "리시빙 30야드 이상",
+       "prob": 60.0,
+       "odds": null,
+       "implied": null,
+       "edge": null,
+       "status": "Active",
        "result": "pending",
        "actual": null
       },
@@ -4795,44 +4795,25 @@
       },
       {
        "rank": 9,
-       "player_id": "00-0040663",
-       "name": "Harold Fannin Jr.",
+       "player_id": "00-0039338",
+       "name": "Brock Bowers",
        "pos": "TE",
-       "team": "CLE",
-       "opp": "LV",
+       "team": "LV",
+       "opp": "CLE",
        "game_id": "2026_12_LV_CLE",
        "market": "rec_yds",
-       "line": 29.5,
-       "label": "리시빙 30야드 이상",
-       "prob": 59.1,
+       "line": 39.5,
+       "label": "리시빙 40야드 이상",
+       "prob": 56.1,
        "odds": null,
        "implied": null,
        "edge": null,
-       "status": "Active",
+       "status": "Questionable",
        "result": "pending",
        "actual": null
       },
       {
        "rank": 10,
-       "player_id": "00-0033537",
-       "name": "Deshaun Watson",
-       "pos": "QB",
-       "team": "CLE",
-       "opp": "LV",
-       "game_id": "2026_12_LV_CLE",
-       "market": "pass_yds",
-       "line": 199.5,
-       "label": "패싱 200야드 이상",
-       "prob": 54.5,
-       "odds": null,
-       "implied": null,
-       "edge": null,
-       "status": "",
-       "result": "pending",
-       "actual": null
-      },
-      {
-       "rank": 11,
        "player_id": "00-0040784",
        "name": "Quinshon Judkins",
        "pos": "RB",
@@ -4842,7 +4823,7 @@
        "market": "td",
        "line": null,
        "label": "애니타임 터치다운",
-       "prob": 39.2,
+       "prob": 37.5,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -4851,7 +4832,7 @@
        "actual": null
       },
       {
-       "rank": 12,
+       "rank": 11,
        "player_id": "00-0040663",
        "name": "Harold Fannin Jr.",
        "pos": "TE",
@@ -4861,7 +4842,7 @@
        "market": "td",
        "line": null,
        "label": "애니타임 터치다운",
-       "prob": 34.6,
+       "prob": 34.3,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -4870,7 +4851,7 @@
        "actual": null
       },
       {
-       "rank": 13,
+       "rank": 12,
        "player_id": "00-0041547",
        "name": "KC Concepcion",
        "pos": "WR",
@@ -4880,7 +4861,7 @@
        "market": "td",
        "line": null,
        "label": "애니타임 터치다운",
-       "prob": 32.7,
+       "prob": 31.5,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -4889,7 +4870,7 @@
        "actual": null
       },
       {
-       "rank": 14,
+       "rank": 13,
        "player_id": "00-0040122",
        "name": "Ashton Jeanty",
        "pos": "RB",
@@ -4908,7 +4889,7 @@
        "actual": null
       },
       {
-       "rank": 15,
+       "rank": 14,
        "player_id": "00-0033537",
        "name": "Deshaun Watson",
        "pos": "QB",
@@ -4923,6 +4904,25 @@
        "implied": null,
        "edge": null,
        "status": "",
+       "result": "pending",
+       "actual": null
+      },
+      {
+       "rank": 15,
+       "player_id": "00-0039338",
+       "name": "Brock Bowers",
+       "pos": "TE",
+       "team": "LV",
+       "opp": "CLE",
+       "game_id": "2026_12_LV_CLE",
+       "market": "td",
+       "line": null,
+       "label": "애니타임 터치다운",
+       "prob": 22.7,
+       "odds": null,
+       "implied": null,
+       "edge": null,
+       "status": "Questionable",
        "result": "pending",
        "actual": null
       }
@@ -4952,7 +4952,7 @@
        "market": "receptions",
        "line": 3.5,
        "label": "리셉션 4개 이상",
-       "prob": 68.0,
+       "prob": 68.1,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -4962,16 +4962,16 @@
       },
       {
        "rank": 2,
-       "player_id": "00-0036555",
-       "name": "Chuba Hubbard",
+       "player_id": "00-0039361",
+       "name": "Bucky Irving",
        "pos": "RB",
-       "team": "CAR",
-       "opp": "TB",
+       "team": "TB",
+       "opp": "CAR",
        "game_id": "2026_12_CAR_TB",
        "market": "rush_yds",
-       "line": 49.5,
-       "label": "러싱 50야드 이상",
-       "prob": 63.2,
+       "line": 59.5,
+       "label": "러싱 60야드 이상",
+       "prob": 63.6,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -4981,6 +4981,25 @@
       },
       {
        "rank": 3,
+       "player_id": "00-0036555",
+       "name": "Chuba Hubbard",
+       "pos": "RB",
+       "team": "CAR",
+       "opp": "TB",
+       "game_id": "2026_12_CAR_TB",
+       "market": "rush_yds",
+       "line": 49.5,
+       "label": "러싱 50야드 이상",
+       "prob": 60.9,
+       "odds": null,
+       "implied": null,
+       "edge": null,
+       "status": "",
+       "result": "pending",
+       "actual": null
+      },
+      {
+       "rank": 4,
        "player_id": "00-0040124",
        "name": "Tetairoa McMillan",
        "pos": "WR",
@@ -4990,30 +5009,11 @@
        "market": "rec_yds",
        "line": 49.5,
        "label": "리시빙 50야드 이상",
-       "prob": 59.9,
+       "prob": 60.3,
        "odds": null,
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
-      },
-      {
-       "rank": 4,
-       "player_id": "00-0039361",
-       "name": "Bucky Irving",
-       "pos": "RB",
-       "team": "TB",
-       "opp": "CAR",
-       "game_id": "2026_12_CAR_TB",
-       "market": "rush_yds",
-       "line": 69.5,
-       "label": "러싱 70야드 이상",
-       "prob": 57.0,
-       "odds": null,
-       "implied": null,
-       "edge": null,
-       "status": "",
        "result": "pending",
        "actual": null
       },
@@ -5028,7 +5028,7 @@
        "market": "pass_tds",
        "line": 1.5,
        "label": "패싱 TD 2개 이상",
-       "prob": 56.1,
+       "prob": 59.5,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -5047,7 +5047,7 @@
        "market": "pass_yds",
        "line": 224.5,
        "label": "패싱 225야드 이상",
-       "prob": 55.0,
+       "prob": 58.9,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -5066,7 +5066,7 @@
        "market": "td",
        "line": null,
        "label": "애니타임 터치다운",
-       "prob": 50.5,
+       "prob": 48.6,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -5085,7 +5085,7 @@
        "market": "td",
        "line": null,
        "label": "애니타임 터치다운",
-       "prob": 47.1,
+       "prob": 47.0,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -5104,7 +5104,7 @@
        "market": "td",
        "line": null,
        "label": "애니타임 터치다운",
-       "prob": 30.8,
+       "prob": 30.5,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -5123,7 +5123,7 @@
        "market": "td",
        "line": null,
        "label": "애니타임 터치다운",
-       "prob": 24.2,
+       "prob": 24.5,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -5133,25 +5133,6 @@
       },
       {
        "rank": 11,
-       "player_id": "00-0036919",
-       "name": "Kenny Gainwell",
-       "pos": "RB",
-       "team": "TB",
-       "opp": "CAR",
-       "game_id": "2026_12_CAR_TB",
-       "market": "td",
-       "line": null,
-       "label": "애니타임 터치다운",
-       "prob": 22.6,
-       "odds": null,
-       "implied": null,
-       "edge": null,
-       "status": "Active",
-       "result": "pending",
-       "actual": null
-      },
-      {
-       "rank": 12,
        "player_id": "00-0039491",
        "name": "Jalen Coker",
        "pos": "WR",
@@ -5161,7 +5142,26 @@
        "market": "td",
        "line": null,
        "label": "애니타임 터치다운",
-       "prob": 22.5,
+       "prob": 23.9,
+       "odds": null,
+       "implied": null,
+       "edge": null,
+       "status": "Active",
+       "result": "pending",
+       "actual": null
+      },
+      {
+       "rank": 12,
+       "player_id": "00-0036919",
+       "name": "Kenny Gainwell",
+       "pos": "RB",
+       "team": "TB",
+       "opp": "CAR",
+       "game_id": "2026_12_CAR_TB",
+       "market": "td",
+       "line": null,
+       "label": "애니타임 터치다운",
+       "prob": 22.7,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -5177,8 +5177,8 @@
     "hits": 36,
     "rate": 55.4,
     "avg_prob": 56.3,
-    "void": 0,
-    "pending": 156
+    "void": 89,
+    "pending": 67
    }
   },
   {
