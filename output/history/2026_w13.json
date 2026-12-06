@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 13,
- "updated_at": "2026-12-05 21:53 ET",
+ "updated_at": "2026-12-06 17:14 ET",
  "games": {
   "2026_13_KC_LA": {
    "away": "KC",
@@ -3993,23 +3993,6 @@
    "best15_prob": [
     {
      "rank": 1,
-     "player_id": "00-0039163",
-     "name": "C.J. Stroud",
-     "pos": "QB",
-     "team": "HOU",
-     "opp": "PIT",
-     "game_id": "2026_13_HOU_PIT",
-     "market": "pass_yds",
-     "line": 224.5,
-     "label": "패싱 225야드 이상",
-     "prob": 58.7,
-     "odds": null,
-     "implied": null,
-     "edge": null,
-     "status": ""
-    },
-    {
-     "rank": 2,
      "player_id": "00-0036554",
      "name": "Nico Collins",
      "pos": "WR",
@@ -4026,6 +4009,23 @@
      "status": ""
     },
     {
+     "rank": 2,
+     "player_id": "00-0039163",
+     "name": "C.J. Stroud",
+     "pos": "QB",
+     "team": "HOU",
+     "opp": "PIT",
+     "game_id": "2026_13_HOU_PIT",
+     "market": "pass_yds",
+     "line": 224.5,
+     "label": "패싱 225야드 이상",
+     "prob": 56.3,
+     "odds": null,
+     "implied": null,
+     "edge": null,
+     "status": ""
+    },
+    {
      "rank": 3,
      "player_id": "00-0036252",
      "name": "Michael Pittman",
@@ -4036,10 +4036,10 @@
      "market": "rec_yds",
      "line": 16.5,
      "label": "리시빙 16.5야드 이상",
-     "prob": 59.0,
+     "prob": 59.4,
      "odds": -113.0,
      "implied": 53.1,
-     "edge": 6.0,
+     "edge": 6.3,
      "status": "Questionable"
     },
     {
@@ -4051,12 +4051,12 @@
      "opp": "HOU",
      "game_id": "2026_13_HOU_PIT",
      "market": "rec_yds",
-     "line": 22.5,
-     "label": "리시빙 22.5야드 이상",
-     "prob": 55.6,
+     "line": 23.5,
+     "label": "리시빙 23.5야드 이상",
+     "prob": 53.7,
      "odds": -113.0,
      "implied": 53.1,
-     "edge": 2.5,
+     "edge": 0.7,
      "status": ""
     },
     {
@@ -4070,31 +4070,14 @@
      "market": "rec_yds",
      "line": 13.5,
      "label": "리시빙 13.5야드 이상",
-     "prob": 53.6,
+     "prob": 53.5,
      "odds": -113.0,
      "implied": 53.1,
-     "edge": 0.6,
+     "edge": 0.4,
      "status": "Active"
     },
     {
      "rank": 6,
-     "player_id": "00-0038977",
-     "name": "Tank Dell",
-     "pos": "WR",
-     "team": "HOU",
-     "opp": "PIT",
-     "game_id": "2026_13_HOU_PIT",
-     "market": "rec_yds",
-     "line": 30.5,
-     "label": "리시빙 30.5야드 이상",
-     "prob": 52.3,
-     "odds": -113.0,
-     "implied": 53.1,
-     "edge": -0.8,
-     "status": "Questionable"
-    },
-    {
-     "rank": 7,
      "player_id": "00-0034383",
      "name": "Dalton Schultz",
      "pos": "TE",
@@ -4104,14 +4087,14 @@
      "market": "rec_yds",
      "line": 23.5,
      "label": "리시빙 23.5야드 이상",
-     "prob": 51.4,
+     "prob": 51.6,
      "odds": -113.0,
      "implied": 53.1,
-     "edge": -1.7,
+     "edge": -1.4,
      "status": "Active"
     },
     {
-     "rank": 8,
+     "rank": 7,
      "player_id": "00-0039163",
      "name": "C.J. Stroud",
      "pos": "QB",
@@ -4128,7 +4111,58 @@
      "status": ""
     },
     {
+     "rank": 8,
+     "player_id": "00-0040583",
+     "name": "Woody Marks",
+     "pos": "RB",
+     "team": "HOU",
+     "opp": "PIT",
+     "game_id": "2026_13_HOU_PIT",
+     "market": "rec_yds",
+     "line": 10.5,
+     "label": "리시빙 10.5야드 이상",
+     "prob": 51.4,
+     "odds": -113.0,
+     "implied": 53.1,
+     "edge": -1.7,
+     "status": ""
+    },
+    {
      "rank": 9,
+     "player_id": "00-0038977",
+     "name": "Tank Dell",
+     "pos": "WR",
+     "team": "HOU",
+     "opp": "PIT",
+     "game_id": "2026_13_HOU_PIT",
+     "market": "rec_yds",
+     "line": 30.5,
+     "label": "리시빙 30.5야드 이상",
+     "prob": 51.2,
+     "odds": -113.0,
+     "implied": 53.1,
+     "edge": -1.8,
+     "status": "Questionable"
+    },
+    {
+     "rank": 10,
+     "player_id": "00-0036139",
+     "name": "Rico Dowdle",
+     "pos": "RB",
+     "team": "PIT",
+     "opp": "HOU",
+     "game_id": "2026_13_HOU_PIT",
+     "market": "rush_yds",
+     "line": 35.5,
+     "label": "러싱 35.5야드 이상",
+     "prob": 50.3,
+     "odds": -113.0,
+     "implied": 53.1,
+     "edge": -2.7,
+     "status": ""
+    },
+    {
+     "rank": 11,
      "player_id": "00-0038618",
      "name": "Xavier Hutchinson",
      "pos": "WR",
@@ -4138,14 +4172,14 @@
      "market": "rec_yds",
      "line": 22.5,
      "label": "리시빙 22.5야드 이상",
-     "prob": 51.3,
+     "prob": 50.0,
      "odds": -113.0,
      "implied": 53.1,
-     "edge": -1.7,
+     "edge": -3.0,
      "status": "Active"
     },
     {
-     "rank": 10,
+     "rank": 12,
      "player_id": "00-0039849",
      "name": "Marvin Harrison Jr.",
      "pos": "WR",
@@ -4155,48 +4189,31 @@
      "market": "rec_yds",
      "line": 22.5,
      "label": "리시빙 22.5야드 이상",
-     "prob": 49.9,
+     "prob": 49.7,
      "odds": -113.0,
      "implied": 53.1,
-     "edge": -3.1,
+     "edge": -3.4,
      "status": "Questionable"
     },
     {
-     "rank": 11,
-     "player_id": "00-0040583",
-     "name": "Woody Marks",
-     "pos": "RB",
-     "team": "HOU",
-     "opp": "PIT",
-     "game_id": "2026_13_HOU_PIT",
-     "market": "rec_yds",
-     "line": 11.5,
-     "label": "리시빙 11.5야드 이상",
-     "prob": 49.5,
-     "odds": -113.0,
-     "implied": 53.1,
-     "edge": -3.5,
-     "status": ""
-    },
-    {
-     "rank": 12,
-     "player_id": "00-0036139",
-     "name": "Rico Dowdle",
+     "rank": 13,
+     "player_id": "00-0037228",
+     "name": "Jaylen Warren",
      "pos": "RB",
      "team": "PIT",
      "opp": "HOU",
      "game_id": "2026_13_HOU_PIT",
-     "market": "rec_yds",
-     "line": 8.5,
-     "label": "리시빙 8.5야드 이상",
-     "prob": 49.1,
+     "market": "rush_yds",
+     "line": 61.5,
+     "label": "러싱 61.5야드 이상",
+     "prob": 49.5,
      "odds": -113.0,
      "implied": 53.1,
-     "edge": -4.0,
-     "status": ""
+     "edge": -3.6,
+     "status": "Active"
     },
     {
-     "rank": 13,
+     "rank": 14,
      "player_id": "00-0036894",
      "name": "Pat Freiermuth",
      "pos": "TE",
@@ -4206,28 +4223,11 @@
      "market": "rec_yds",
      "line": 15.5,
      "label": "리시빙 15.5야드 이상",
-     "prob": 48.9,
+     "prob": 49.2,
      "odds": -113.0,
      "implied": 53.1,
-     "edge": -4.1,
+     "edge": -3.9,
      "status": "Questionable"
-    },
-    {
-     "rank": 14,
-     "player_id": "00-0037228",
-     "name": "Jaylen Warren",
-     "pos": "RB",
-     "team": "PIT",
-     "opp": "HOU",
-     "game_id": "2026_13_HOU_PIT",
-     "market": "rush_yds",
-     "line": 62.5,
-     "label": "러싱 62.5야드 이상",
-     "prob": 48.8,
-     "odds": -113.0,
-     "implied": 53.1,
-     "edge": -4.3,
-     "status": "Active"
     },
     {
      "rank": 15,
@@ -4237,13 +4237,13 @@
      "team": "PIT",
      "opp": "HOU",
      "game_id": "2026_13_HOU_PIT",
-     "market": "rush_yds",
-     "line": 39.5,
-     "label": "러싱 39.5야드 이상",
-     "prob": 46.6,
+     "market": "rec_yds",
+     "line": 8.5,
+     "label": "리시빙 8.5야드 이상",
+     "prob": 47.9,
      "odds": -113.0,
      "implied": 53.1,
-     "edge": -6.4,
+     "edge": -5.1,
      "status": ""
     }
    ],
@@ -4259,10 +4259,10 @@
      "market": "rec_yds",
      "line": 16.5,
      "label": "리시빙 16.5야드 이상",
-     "prob": 59.0,
+     "prob": 59.4,
      "odds": -113.0,
      "implied": 53.1,
-     "edge": 6.0,
+     "edge": 6.3,
      "status": "Questionable"
     },
     {
@@ -4274,12 +4274,12 @@
      "opp": "HOU",
      "game_id": "2026_13_HOU_PIT",
      "market": "rec_yds",
-     "line": 22.5,
-     "label": "리시빙 22.5야드 이상",
-     "prob": 55.6,
+     "line": 23.5,
+     "label": "리시빙 23.5야드 이상",
+     "prob": 53.7,
      "odds": -113.0,
      "implied": 53.1,
-     "edge": 2.5,
+     "edge": 0.7,
      "status": ""
     },
     {
@@ -4293,10 +4293,10 @@
      "market": "rec_yds",
      "line": 13.5,
      "label": "리시빙 13.5야드 이상",
-     "prob": 53.6,
+     "prob": 53.5,
      "odds": -113.0,
      "implied": 53.1,
-     "edge": 0.6,
+     "edge": 0.4,
      "status": "Active"
     }
    ]
@@ -4325,23 +4325,6 @@
     },
     {
      "rank": 2,
-     "player_id": "00-0036358",
-     "name": "CeeDee Lamb",
-     "pos": "WR",
-     "team": "DAL",
-     "opp": "SEA",
-     "game_id": "2026_13_DAL_SEA",
-     "market": "receptions",
-     "line": 5.5,
-     "label": "리셉션 6개 이상",
-     "prob": 66.2,
-     "odds": null,
-     "implied": null,
-     "edge": null,
-     "status": "Active"
-    },
-    {
-     "rank": 3,
      "player_id": "00-0038543",
      "name": "Jaxon Smith-Njigba",
      "pos": "WR",
@@ -4358,7 +4341,7 @@
      "status": ""
     },
     {
-     "rank": 4,
+     "rank": 3,
      "player_id": "00-0037247",
      "name": "George Pickens",
      "pos": "WR",
@@ -4368,14 +4351,14 @@
      "market": "receptions",
      "line": 4.5,
      "label": "리셉션 5개 이상",
-     "prob": 65.2,
+     "prob": 65.1,
      "odds": null,
      "implied": null,
      "edge": null,
      "status": "Active"
     },
     {
-     "rank": 5,
+     "rank": 4,
      "player_id": "00-0039793",
      "name": "AJ Barner",
      "pos": "TE",
@@ -4392,7 +4375,7 @@
      "status": "Active"
     },
     {
-     "rank": 6,
+     "rank": 5,
      "player_id": "00-0034869",
      "name": "Sam Darnold",
      "pos": "QB",
@@ -4409,24 +4392,7 @@
      "status": "Active"
     },
     {
-     "rank": 7,
-     "player_id": "00-0034869",
-     "name": "Sam Darnold",
-     "pos": "QB",
-     "team": "SEA",
-     "opp": "DAL",
-     "game_id": "2026_13_DAL_SEA",
-     "market": "pass_tds",
-     "line": 1.5,
-     "label": "패싱 TD 2개 이상",
-     "prob": 56.1,
-     "odds": null,
-     "implied": null,
-     "edge": null,
-     "status": "Active"
-    },
-    {
-     "rank": 8,
+     "rank": 6,
      "player_id": "00-0033077",
      "name": "Dak Prescott",
      "pos": "QB",
@@ -4443,24 +4409,41 @@
      "status": ""
     },
     {
-     "rank": 9,
-     "player_id": "00-0038543",
-     "name": "Jaxon Smith-Njigba",
-     "pos": "WR",
+     "rank": 7,
+     "player_id": "00-0034869",
+     "name": "Sam Darnold",
+     "pos": "QB",
      "team": "SEA",
      "opp": "DAL",
      "game_id": "2026_13_DAL_SEA",
-     "market": "td",
-     "line": null,
-     "label": "애니타임 터치다운",
-     "prob": 57.0,
-     "odds": -180.0,
-     "implied": 64.3,
-     "edge": -7.3,
-     "status": ""
+     "market": "pass_tds",
+     "line": 1.5,
+     "label": "패싱 TD 2개 이상",
+     "prob": 55.5,
+     "odds": null,
+     "implied": null,
+     "edge": null,
+     "status": "Active"
     },
     {
-     "rank": 10,
+     "rank": 8,
+     "player_id": "00-0036358",
+     "name": "CeeDee Lamb",
+     "pos": "WR",
+     "team": "DAL",
+     "opp": "SEA",
+     "game_id": "2026_13_DAL_SEA",
+     "market": "receptions",
+     "line": 6.5,
+     "label": "리셉션 7개 이상",
+     "prob": 58.1,
+     "odds": null,
+     "implied": null,
+     "edge": null,
+     "status": "Active"
+    },
+    {
+     "rank": 9,
      "player_id": "00-0033908",
      "name": "Cooper Kupp",
      "pos": "WR",
@@ -4475,6 +4458,23 @@
      "implied": 53.3,
      "edge": 3.4,
      "status": "Active"
+    },
+    {
+     "rank": 10,
+     "player_id": "00-0038543",
+     "name": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "team": "SEA",
+     "opp": "DAL",
+     "game_id": "2026_13_DAL_SEA",
+     "market": "td",
+     "line": null,
+     "label": "애니타임 터치다운",
+     "prob": 55.6,
+     "odds": -180.0,
+     "implied": 64.3,
+     "edge": -8.7,
+     "status": ""
     },
     {
      "rank": 11,
@@ -4521,10 +4521,10 @@
      "market": "td",
      "line": null,
      "label": "애니타임 터치다운",
-     "prob": 51.7,
+     "prob": 51.9,
      "odds": -195.0,
      "implied": 66.1,
-     "edge": -14.4,
+     "edge": -14.2,
      "status": "Active"
     },
     {
@@ -4555,10 +4555,10 @@
      "market": "rush_yds",
      "line": 7.5,
      "label": "러싱 7.5야드 이상",
-     "prob": 46.1,
+     "prob": 46.4,
      "odds": -114.0,
      "implied": 53.3,
-     "edge": -7.2,
+     "edge": -6.8,
      "status": ""
     }
    ],
@@ -4672,6 +4672,40 @@
    },
    {
     "rank": 6,
+    "player_id": "00-0038543",
+    "name": "Jaxon Smith-Njigba",
+    "pos": "WR",
+    "team": "SEA",
+    "opp": "DAL",
+    "game_id": "2026_13_DAL_SEA",
+    "market": "receptions",
+    "line": 5.5,
+    "label": "리셉션 6개 이상",
+    "prob": 65.5,
+    "odds": null,
+    "implied": null,
+    "edge": null,
+    "status": ""
+   },
+   {
+    "rank": 7,
+    "player_id": "00-0037247",
+    "name": "George Pickens",
+    "pos": "WR",
+    "team": "DAL",
+    "opp": "SEA",
+    "game_id": "2026_13_DAL_SEA",
+    "market": "receptions",
+    "line": 4.5,
+    "label": "리셉션 5개 이상",
+    "prob": 65.1,
+    "odds": null,
+    "implied": null,
+    "edge": null,
+    "status": "Active"
+   },
+   {
+    "rank": 8,
     "player_id": "00-0036900",
     "name": "Ja'Marr Chase",
     "pos": "WR",
@@ -4688,7 +4722,7 @@
     "status": "Active"
    },
    {
-    "rank": 7,
+    "rank": 9,
     "player_id": "00-0033090",
     "name": "Hunter Henry",
     "pos": "TE",
@@ -4705,7 +4739,7 @@
     "status": ""
    },
    {
-    "rank": 8,
+    "rank": 10,
     "player_id": "00-0036970",
     "name": "Kyle Pitts",
     "pos": "TE",
@@ -4722,7 +4756,7 @@
     "status": "Active"
    },
    {
-    "rank": 9,
+    "rank": 11,
     "player_id": "00-0037252",
     "name": "Greg Dulcich",
     "pos": "TE",
@@ -4739,7 +4773,7 @@
     "status": "Active"
    },
    {
-    "rank": 10,
+    "rank": 12,
     "player_id": "00-0038542",
     "name": "Bijan Robinson",
     "pos": "RB",
@@ -4756,7 +4790,7 @@
     "status": "Active"
    },
    {
-    "rank": 11,
+    "rank": 13,
     "player_id": "00-0038597",
     "name": "Chase Brown",
     "pos": "RB",
@@ -4773,7 +4807,7 @@
     "status": "Active"
    },
    {
-    "rank": 12,
+    "rank": 14,
     "player_id": "00-0038996",
     "name": "Tucker Kraft",
     "pos": "TE",
@@ -4790,47 +4824,13 @@
     "status": ""
    },
    {
-    "rank": 13,
+    "rank": 15,
     "player_id": "00-0039065",
     "name": "Sam LaPorta",
     "pos": "TE",
     "team": "DET",
     "opp": "ATL",
     "game_id": "2026_13_DET_ATL",
-    "market": "receptions",
-    "line": 2.5,
-    "label": "리셉션 3개 이상",
-    "prob": 63.7,
-    "odds": null,
-    "implied": null,
-    "edge": null,
-    "status": "Active"
-   },
-   {
-    "rank": 14,
-    "player_id": "00-0039139",
-    "name": "Jahmyr Gibbs",
-    "pos": "RB",
-    "team": "DET",
-    "opp": "ATL",
-    "game_id": "2026_13_DET_ATL",
-    "market": "receptions",
-    "line": 2.5,
-    "label": "리셉션 3개 이상",
-    "prob": 63.7,
-    "odds": null,
-    "implied": null,
-    "edge": null,
-    "status": "Active"
-   },
-   {
-    "rank": 15,
-    "player_id": "00-0041496",
-    "name": "Jonah Coleman",
-    "pos": "RB",
-    "team": "DEN",
-    "opp": "MIA",
-    "game_id": "2026_13_MIA_DEN",
     "market": "receptions",
     "line": 2.5,
     "label": "리셉션 3개 이상",
@@ -4895,23 +4895,6 @@
    },
    {
     "rank": 4,
-    "player_id": "00-0038543",
-    "name": "Jaxon Smith-Njigba",
-    "pos": "WR",
-    "team": "SEA",
-    "opp": "DAL",
-    "game_id": "2026_13_DAL_SEA",
-    "market": "td",
-    "line": null,
-    "label": "애니타임 터치다운",
-    "prob": 57.0,
-    "odds": -180.0,
-    "implied": 64.3,
-    "edge": -7.3,
-    "status": ""
-   },
-   {
-    "rank": 5,
     "player_id": "00-0041496",
     "name": "Jonah Coleman",
     "pos": "RB",
@@ -4926,6 +4909,23 @@
     "implied": 70.6,
     "edge": -14.3,
     "status": "Active"
+   },
+   {
+    "rank": 5,
+    "player_id": "00-0038543",
+    "name": "Jaxon Smith-Njigba",
+    "pos": "WR",
+    "team": "SEA",
+    "opp": "DAL",
+    "game_id": "2026_13_DAL_SEA",
+    "market": "td",
+    "line": null,
+    "label": "애니타임 터치다운",
+    "prob": 55.6,
+    "odds": -180.0,
+    "implied": 64.3,
+    "edge": -8.7,
+    "status": ""
    },
    {
     "rank": 6,
@@ -4972,10 +4972,10 @@
     "market": "td",
     "line": null,
     "label": "애니타임 터치다운",
-    "prob": 51.7,
+    "prob": 51.9,
     "odds": -195.0,
     "implied": 66.1,
-    "edge": -14.4,
+    "edge": -14.2,
     "status": "Active"
    },
    {
@@ -4989,10 +4989,10 @@
     "market": "td",
     "line": null,
     "label": "애니타임 터치다운",
-    "prob": 50.0,
+    "prob": 50.1,
     "odds": -135.0,
     "implied": 57.4,
-    "edge": -7.5,
+    "edge": -7.3,
     "status": "Active"
    },
    {
@@ -5135,6 +5135,23 @@
    },
    {
     "rank": 3,
+    "player_id": "00-0036252",
+    "name": "Michael Pittman",
+    "pos": "WR",
+    "team": "PIT",
+    "opp": "HOU",
+    "game_id": "2026_13_HOU_PIT",
+    "market": "rec_yds",
+    "line": 16.5,
+    "label": "리시빙 16.5야드 이상",
+    "prob": 59.4,
+    "odds": -113.0,
+    "implied": 53.1,
+    "edge": 6.3,
+    "status": "Questionable"
+   },
+   {
+    "rank": 4,
     "player_id": "00-0036555",
     "name": "Chuba Hubbard",
     "pos": "RB",
@@ -5151,7 +5168,7 @@
     "status": ""
    },
    {
-    "rank": 4,
+    "rank": 5,
     "player_id": "00-0037261",
     "name": "Khalil Shakir",
     "pos": "WR",
@@ -5168,7 +5185,7 @@
     "status": "Active"
    },
    {
-    "rank": 5,
+    "rank": 6,
     "player_id": "00-0037614",
     "name": "John Metchie III",
     "pos": "WR",
@@ -5185,7 +5202,7 @@
     "status": "Active"
    },
    {
-    "rank": 6,
+    "rank": 7,
     "player_id": "00-0033526",
     "name": "Samaje Perine",
     "pos": "RB",
@@ -5202,7 +5219,7 @@
     "status": "Active"
    },
    {
-    "rank": 7,
+    "rank": 8,
     "player_id": "00-0038597",
     "name": "Chase Brown",
     "pos": "RB",
@@ -5219,7 +5236,7 @@
     "status": "Active"
    },
    {
-    "rank": 8,
+    "rank": 9,
     "player_id": "00-0040198",
     "name": "Ollie Gordon II",
     "pos": "RB",
@@ -5236,7 +5253,7 @@
     "status": "Active"
    },
    {
-    "rank": 9,
+    "rank": 10,
     "player_id": "00-0041048",
     "name": "Ted Hurst III",
     "pos": "WR",
@@ -5253,7 +5270,7 @@
     "status": "Active"
    },
    {
-    "rank": 10,
+    "rank": 11,
     "player_id": "00-0033921",
     "name": "Chris Godwin Jr.",
     "pos": "WR",
@@ -5270,7 +5287,7 @@
     "status": "Active"
    },
    {
-    "rank": 11,
+    "rank": 12,
     "player_id": "00-0033555",
     "name": "Mack Hollins",
     "pos": "WR",
@@ -5287,7 +5304,7 @@
     "status": "Active"
    },
    {
-    "rank": 12,
+    "rank": 13,
     "player_id": "00-0039894",
     "name": "Xavier Worthy",
     "pos": "WR",
@@ -5304,7 +5321,7 @@
     "status": "Active"
    },
    {
-    "rank": 13,
+    "rank": 14,
     "player_id": "00-0040187",
     "name": "Mitchell Evans",
     "pos": "TE",
@@ -5321,37 +5338,20 @@
     "status": "Active"
    },
    {
-    "rank": 14,
-    "player_id": "00-0039067",
-    "name": "Rashee Rice",
-    "pos": "WR",
-    "team": "KC",
-    "opp": "LA",
-    "game_id": "2026_13_KC_LA",
-    "market": "rec_yds",
-    "line": 43.5,
-    "label": "리시빙 43.5야드 이상",
-    "prob": 55.8,
-    "odds": -113.0,
-    "implied": 53.1,
-    "edge": 2.8,
-    "status": "Active"
-   },
-   {
     "rank": 15,
-    "player_id": "00-0038619",
-    "name": "Andrei Iosivas",
+    "player_id": "00-0033908",
+    "name": "Cooper Kupp",
     "pos": "WR",
-    "team": "CIN",
-    "opp": "CLE",
-    "game_id": "2026_13_CIN_CLE",
+    "team": "SEA",
+    "opp": "DAL",
+    "game_id": "2026_13_DAL_SEA",
     "market": "rec_yds",
-    "line": 11.5,
-    "label": "리시빙 11.5야드 이상",
-    "prob": 55.7,
-    "odds": -113.0,
-    "implied": 53.1,
-    "edge": 2.7,
+    "line": 24.5,
+    "label": "리시빙 24.5야드 이상",
+    "prob": 56.6,
+    "odds": -114.0,
+    "implied": 53.3,
+    "edge": 3.4,
     "status": "Active"
    }
   ]
