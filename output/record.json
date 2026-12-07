@@ -1,73 +1,73 @@
 {
- "updated_at": "2026-12-06 17:14 ET",
+ "updated_at": "2026-12-06 23:00 ET",
  "overall_best15": {
-  "graded": 53,
-  "hits": 42,
-  "rate": 79.2,
-  "avg_prob": 66.2,
+  "graded": 56,
+  "hits": 43,
+  "rate": 76.8,
+  "avg_prob": 66.1,
   "void": 2,
-  "pending": 5
+  "pending": 2
  },
  "td_top15": {
-  "graded": 50,
-  "hits": 32,
-  "rate": 64.0,
-  "avg_prob": 52.6,
+  "graded": 56,
+  "hits": 36,
+  "rate": 64.3,
+  "avg_prob": 52.1,
   "void": 1,
-  "pending": 9
+  "pending": 3
  },
  "edge_list": {
-  "graded": 8,
-  "hits": 3,
-  "rate": 37.5,
-  "avg_prob": 58.0,
+  "graded": 14,
+  "hits": 6,
+  "rate": 42.9,
+  "avg_prob": 57.7,
   "void": 0,
-  "pending": 8
+  "pending": 2
  },
  "game_best15": {
-  "graded": 682,
-  "hits": 370,
-  "rate": 54.3,
+  "graded": 740,
+  "hits": 406,
+  "rate": 54.9,
   "avg_prob": 55.0,
-  "void": 17,
-  "pending": 90
+  "void": 19,
+  "pending": 30
  },
  "calibration": [
   {
    "label": "0–40%",
-   "n": 98,
-   "pred": 30.6,
-   "actual": 33.7
+   "n": 100,
+   "pred": 30.7,
+   "actual": 35.0
   },
   {
    "label": "40–50%",
-   "n": 59,
-   "pred": 45.4,
-   "actual": 50.8
+   "n": 75,
+   "pred": 45.5,
+   "actual": 52.0
   },
   {
    "label": "50–55%",
-   "n": 39,
-   "pred": 53.0,
-   "actual": 56.4
+   "n": 53,
+   "pred": 52.8,
+   "actual": 60.4
   },
   {
    "label": "55–60%",
-   "n": 198,
-   "pred": 57.6,
-   "actual": 54.0
+   "n": 214,
+   "pred": 57.5,
+   "actual": 54.7
   },
   {
    "label": "60–65%",
-   "n": 247,
+   "n": 260,
    "pred": 62.3,
-   "actual": 60.3
+   "actual": 59.6
   },
   {
    "label": "65–70%",
-   "n": 53,
+   "n": 54,
    "pred": 66.9,
-   "actual": 66.0
+   "actual": 66.7
   },
   {
    "label": "70–100%",
@@ -78,50 +78,50 @@
  ],
  "by_market": {
   "pass_tds": {
-   "graded": 36,
-   "hits": 21,
-   "rate": 58.3,
-   "avg_prob": 58.8,
+   "graded": 38,
+   "hits": 23,
+   "rate": 60.5,
+   "avg_prob": 58.7,
    "void": 0,
    "pending": 0
   },
   "pass_yds": {
-   "graded": 61,
-   "hits": 37,
-   "rate": 60.7,
-   "avg_prob": 59.6,
+   "graded": 64,
+   "hits": 39,
+   "rate": 60.9,
+   "avg_prob": 59.5,
    "void": 0,
    "pending": 0
   },
   "rec_yds": {
-   "graded": 173,
-   "hits": 104,
-   "rate": 60.1,
-   "avg_prob": 57.8,
+   "graded": 197,
+   "hits": 119,
+   "rate": 60.4,
+   "avg_prob": 57.2,
    "void": 0,
    "pending": 0
   },
   "receptions": {
-   "graded": 171,
-   "hits": 93,
-   "rate": 54.4,
+   "graded": 184,
+   "hits": 99,
+   "rate": 53.8,
    "avg_prob": 62.9,
    "void": 0,
    "pending": 0
   },
   "rush_yds": {
-   "graded": 93,
-   "hits": 52,
-   "rate": 55.9,
-   "avg_prob": 58.8,
+   "graded": 105,
+   "hits": 59,
+   "rate": 56.2,
+   "avg_prob": 57.7,
    "void": 0,
    "pending": 0
   },
   "td": {
-   "graded": 161,
-   "hits": 70,
-   "rate": 43.5,
-   "avg_prob": 38.3,
+   "graded": 169,
+   "hits": 76,
+   "rate": 45.0,
+   "avg_prob": 38.7,
    "void": 0,
    "pending": 0
   }
@@ -133,12 +133,12 @@
    "lists": {
     "prob": {
      "summary": {
-      "graded": 10,
-      "hits": 9,
-      "rate": 90.0,
-      "avg_prob": 65.6,
+      "graded": 13,
+      "hits": 10,
+      "rate": 76.9,
+      "avg_prob": 65.4,
       "void": 0,
-      "pending": 5
+      "pending": 2
      },
      "picks": [
       {
@@ -214,8 +214,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 13.0
       },
       {
        "rank": 5,
@@ -247,7 +247,7 @@
        "market": "receptions",
        "line": 5.5,
        "label": "리셉션 6개 이상",
-       "prob": 65.5,
+       "prob": 65.7,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -266,7 +266,7 @@
        "market": "receptions",
        "line": 4.5,
        "label": "리셉션 5개 이상",
-       "prob": 65.1,
+       "prob": 65.7,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -309,8 +309,8 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 2.0
       },
       {
        "rank": 10,
@@ -347,8 +347,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 2.0
       },
       {
        "rank": 12,
@@ -430,12 +430,12 @@
     },
     "td": {
      "summary": {
-      "graded": 6,
-      "hits": 3,
-      "rate": 50.0,
-      "avg_prob": 56.1,
+      "graded": 12,
+      "hits": 7,
+      "rate": 58.3,
+      "avg_prob": 52.4,
       "void": 0,
-      "pending": 9
+      "pending": 3
      },
      "picks": [
       {
@@ -492,11 +492,30 @@
        "implied": 63.6,
        "edge": -2.7,
        "status": "Active",
+       "result": "hit",
+       "actual": 1
+      },
+      {
+       "rank": 4,
+       "player_id": "00-0038543",
+       "name": "Jaxon Smith-Njigba",
+       "pos": "WR",
+       "team": "SEA",
+       "opp": "DAL",
+       "game_id": "2026_13_DAL_SEA",
+       "market": "td",
+       "line": null,
+       "label": "애니타임 터치다운",
+       "prob": 58.7,
+       "odds": -180.0,
+       "implied": 64.3,
+       "edge": -5.6,
+       "status": "",
        "result": "pending",
        "actual": null
       },
       {
-       "rank": 4,
+       "rank": 5,
        "player_id": "00-0041496",
        "name": "Jonah Coleman",
        "pos": "RB",
@@ -511,27 +530,8 @@
        "implied": 70.6,
        "edge": -14.3,
        "status": "Active",
-       "result": "pending",
-       "actual": null
-      },
-      {
-       "rank": 5,
-       "player_id": "00-0038543",
-       "name": "Jaxon Smith-Njigba",
-       "pos": "WR",
-       "team": "SEA",
-       "opp": "DAL",
-       "game_id": "2026_13_DAL_SEA",
-       "market": "td",
-       "line": null,
-       "label": "애니타임 터치다운",
-       "prob": 55.6,
-       "odds": -180.0,
-       "implied": 64.3,
-       "edge": -8.7,
-       "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 1
       },
       {
        "rank": 6,
@@ -573,25 +573,6 @@
       },
       {
        "rank": 8,
-       "player_id": "00-0039165",
-       "name": "Zach Charbonnet",
-       "pos": "RB",
-       "team": "SEA",
-       "opp": "DAL",
-       "game_id": "2026_13_DAL_SEA",
-       "market": "td",
-       "line": null,
-       "label": "애니타임 터치다운",
-       "prob": 51.9,
-       "odds": -195.0,
-       "implied": 66.1,
-       "edge": -14.2,
-       "status": "Active",
-       "result": "pending",
-       "actual": null
-      },
-      {
-       "rank": 9,
        "player_id": "00-0036997",
        "name": "Javonte Williams",
        "pos": "RB",
@@ -601,16 +582,16 @@
        "market": "td",
        "line": null,
        "label": "애니타임 터치다운",
-       "prob": 50.1,
+       "prob": 52.7,
        "odds": -135.0,
        "implied": 57.4,
-       "edge": -7.3,
+       "edge": -4.8,
        "status": "Active",
        "result": "pending",
        "actual": null
       },
       {
-       "rank": 10,
+       "rank": 9,
        "player_id": "00-0036275",
        "name": "D'Andre Swift",
        "pos": "RB",
@@ -629,7 +610,7 @@
        "actual": 0
       },
       {
-       "rank": 11,
+       "rank": 10,
        "player_id": "00-0033293",
        "name": "Aaron Jones",
        "pos": "RB",
@@ -644,11 +625,11 @@
        "implied": 45.5,
        "edge": 0.6,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 1
       },
       {
-       "rank": 12,
+       "rank": 11,
        "player_id": "00-0036555",
        "name": "Chuba Hubbard",
        "pos": "RB",
@@ -663,11 +644,11 @@
        "implied": 57.4,
        "edge": -11.6,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0
       },
       {
-       "rank": 13,
+       "rank": 12,
        "player_id": "00-0039738",
        "name": "Blake Corum",
        "pos": "RB",
@@ -686,7 +667,7 @@
        "actual": 0
       },
       {
-       "rank": 14,
+       "rank": 13,
        "player_id": "00-0036322",
        "name": "Justin Jefferson",
        "pos": "WR",
@@ -701,11 +682,11 @@
        "implied": 52.4,
        "edge": -10.9,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 1
       },
       {
-       "rank": 15,
+       "rank": 14,
        "player_id": "00-0036875",
        "name": "Rhamondre Stevenson",
        "pos": "RB",
@@ -720,6 +701,25 @@
        "implied": 52.4,
        "edge": -11.3,
        "status": "",
+       "result": "miss",
+       "actual": 0
+      },
+      {
+       "rank": 15,
+       "player_id": "00-0036358",
+       "name": "CeeDee Lamb",
+       "pos": "WR",
+       "team": "DAL",
+       "opp": "SEA",
+       "game_id": "2026_13_DAL_SEA",
+       "market": "td",
+       "line": null,
+       "label": "애니타임 터치다운",
+       "prob": 36.8,
+       "odds": 110.0,
+       "implied": 47.6,
+       "edge": -10.8,
+       "status": "Active",
        "result": "pending",
        "actual": null
       }
@@ -727,12 +727,12 @@
     },
     "edge": {
      "summary": {
-      "graded": 7,
-      "hits": 3,
-      "rate": 42.9,
-      "avg_prob": 58.1,
+      "graded": 13,
+      "hits": 6,
+      "rate": 46.2,
+      "avg_prob": 57.8,
       "void": 0,
-      "pending": 8
+      "pending": 2
      },
      "picks": [
       {
@@ -808,8 +808,8 @@
        "implied": 53.1,
        "edge": 5.8,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 51.0
       },
       {
        "rank": 5,
@@ -827,8 +827,8 @@
        "implied": 53.1,
        "edge": 5.6,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 90.0
       },
       {
        "rank": 6,
@@ -846,8 +846,8 @@
        "implied": 51.5,
        "edge": 4.6,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 8.0
       },
       {
        "rank": 7,
@@ -903,8 +903,8 @@
        "implied": 53.1,
        "edge": 4.4,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 32.0
       },
       {
        "rank": 10,
@@ -960,8 +960,8 @@
        "implied": 53.1,
        "edge": 3.8,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 42.0
       },
       {
        "rank": 13,
@@ -998,8 +998,8 @@
        "implied": 53.1,
        "edge": 3.7,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 27.0
       },
       {
        "rank": 15,
@@ -1012,10 +1012,10 @@
        "market": "rec_yds",
        "line": 24.5,
        "label": "리시빙 24.5야드 이상",
-       "prob": 56.6,
+       "prob": 56.4,
        "odds": -114.0,
        "implied": 53.3,
-       "edge": 3.4,
+       "edge": 3.1,
        "status": "Active",
        "result": "pending",
        "actual": null
@@ -3429,12 +3429,12 @@
      "home": "ARI",
      "kickoff": "2026-12-06 16:05 ET",
      "summary": {
-      "graded": 0,
-      "hits": 0,
-      "rate": null,
-      "avg_prob": null,
+      "graded": 15,
+      "hits": 8,
+      "rate": 53.3,
+      "avg_prob": 50.7,
       "void": 0,
-      "pending": 15
+      "pending": 0
      },
      "picks": [
       {
@@ -3453,8 +3453,8 @@
        "implied": null,
        "edge": null,
        "status": "Questionable",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 4.0
       },
       {
        "rank": 2,
@@ -3472,8 +3472,8 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 3.0
       },
       {
        "rank": 3,
@@ -3491,8 +3491,8 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 3.0
       },
       {
        "rank": 4,
@@ -3510,8 +3510,8 @@
        "implied": 53.1,
        "edge": 6.2,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 30.0
       },
       {
        "rank": 5,
@@ -3529,8 +3529,8 @@
        "implied": 53.1,
        "edge": 3.7,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 64.0
       },
       {
        "rank": 6,
@@ -3548,8 +3548,8 @@
        "implied": 53.1,
        "edge": 2.1,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0.0
       },
       {
        "rank": 7,
@@ -3567,8 +3567,8 @@
        "implied": 53.1,
        "edge": -0.2,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 31.0
       },
       {
        "rank": 8,
@@ -3586,8 +3586,8 @@
        "implied": 53.1,
        "edge": -1.5,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 21.0
       },
       {
        "rank": 9,
@@ -3605,8 +3605,8 @@
        "implied": 53.1,
        "edge": -5.6,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 6.0
       },
       {
        "rank": 10,
@@ -3624,8 +3624,8 @@
        "implied": 53.1,
        "edge": -6.2,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 14.0
       },
       {
        "rank": 11,
@@ -3643,8 +3643,8 @@
        "implied": 53.1,
        "edge": -6.6,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 100.0
       },
       {
        "rank": 12,
@@ -3662,8 +3662,8 @@
        "implied": 53.1,
        "edge": -11.9,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": -4.0
       },
       {
        "rank": 13,
@@ -3681,8 +3681,8 @@
        "implied": 53.1,
        "edge": -8.4,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 141.0
       },
       {
        "rank": 14,
@@ -3700,8 +3700,8 @@
        "implied": 46.5,
        "edge": -9.0,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 2
       },
       {
        "rank": 15,
@@ -3719,8 +3719,8 @@
        "implied": 50.0,
        "edge": -14.2,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 1
       }
      ]
     },
@@ -3729,12 +3729,12 @@
      "home": "DEN",
      "kickoff": "2026-12-06 16:05 ET",
      "summary": {
-      "graded": 0,
-      "hits": 0,
-      "rate": null,
-      "avg_prob": null,
-      "void": 0,
-      "pending": 15
+      "graded": 14,
+      "hits": 7,
+      "rate": 50.0,
+      "avg_prob": 53.6,
+      "void": 1,
+      "pending": 0
      },
      "picks": [
       {
@@ -3753,8 +3753,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 2.0
       },
       {
        "rank": 2,
@@ -3772,8 +3772,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 1.0
       },
       {
        "rank": 3,
@@ -3791,8 +3791,8 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 4.0
       },
       {
        "rank": 4,
@@ -3810,8 +3810,8 @@
        "implied": 53.1,
        "edge": 4.4,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 32.0
       },
       {
        "rank": 5,
@@ -3829,8 +3829,8 @@
        "implied": 70.6,
        "edge": -14.3,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 1
       },
       {
        "rank": 6,
@@ -3848,8 +3848,8 @@
        "implied": 53.1,
        "edge": 1.9,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0.0
       },
       {
        "rank": 7,
@@ -3867,7 +3867,7 @@
        "implied": 53.1,
        "edge": 1.2,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -3886,8 +3886,8 @@
        "implied": 53.1,
        "edge": -0.9,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 4.0
       },
       {
        "rank": 9,
@@ -3905,8 +3905,8 @@
        "implied": 53.1,
        "edge": -2.4,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 115.0
       },
       {
        "rank": 10,
@@ -3924,8 +3924,8 @@
        "implied": 53.1,
        "edge": -2.5,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 19.0
       },
       {
        "rank": 11,
@@ -3943,8 +3943,8 @@
        "implied": 53.1,
        "edge": -2.5,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 33.0
       },
       {
        "rank": 12,
@@ -3962,8 +3962,8 @@
        "implied": 53.1,
        "edge": -3.0,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 1.0
       },
       {
        "rank": 13,
@@ -3981,8 +3981,8 @@
        "implied": 53.1,
        "edge": -4.7,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 3.0
       },
       {
        "rank": 14,
@@ -4000,8 +4000,8 @@
        "implied": 53.1,
        "edge": -5.2,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 44.0
       },
       {
        "rank": 15,
@@ -4019,8 +4019,8 @@
        "implied": 53.1,
        "edge": -11.0,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 90.0
       }
      ]
     },
@@ -4029,12 +4029,12 @@
      "home": "MIN",
      "kickoff": "2026-12-06 16:25 ET",
      "summary": {
-      "graded": 0,
-      "hits": 0,
-      "rate": null,
-      "avg_prob": null,
+      "graded": 15,
+      "hits": 11,
+      "rate": 73.3,
+      "avg_prob": 56.7,
       "void": 0,
-      "pending": 15
+      "pending": 0
      },
      "picks": [
       {
@@ -4053,8 +4053,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 13.0
       },
       {
        "rank": 2,
@@ -4072,8 +4072,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 4.0
       },
       {
        "rank": 3,
@@ -4091,8 +4091,8 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 1.0
       },
       {
        "rank": 4,
@@ -4110,8 +4110,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 2.0
       },
       {
        "rank": 5,
@@ -4129,8 +4129,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 382.0
       },
       {
        "rank": 6,
@@ -4148,8 +4148,8 @@
        "implied": 53.1,
        "edge": 5.8,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 51.0
       },
       {
        "rank": 7,
@@ -4167,8 +4167,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 5.0
       },
       {
        "rank": 8,
@@ -4186,8 +4186,8 @@
        "implied": 53.1,
        "edge": 3.7,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 27.0
       },
       {
        "rank": 9,
@@ -4205,8 +4205,8 @@
        "implied": 51.5,
        "edge": 4.6,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 8.0
       },
       {
        "rank": 10,
@@ -4224,8 +4224,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 255.0
       },
       {
        "rank": 11,
@@ -4243,8 +4243,8 @@
        "implied": 53.1,
        "edge": 0.5,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 55.0
       },
       {
        "rank": 12,
@@ -4262,8 +4262,8 @@
        "implied": 53.1,
        "edge": -0.7,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 10.0
       },
       {
        "rank": 13,
@@ -4281,8 +4281,8 @@
        "implied": 53.1,
        "edge": -0.8,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 31.0
       },
       {
        "rank": 14,
@@ -4300,8 +4300,8 @@
        "implied": 50.5,
        "edge": -1.4,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 4.0
       },
       {
        "rank": 15,
@@ -4319,8 +4319,8 @@
        "implied": 53.1,
        "edge": -6.1,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 68.0
       }
      ]
     },
@@ -4329,12 +4329,12 @@
      "home": "NE",
      "kickoff": "2026-12-06 16:25 ET",
      "summary": {
-      "graded": 0,
-      "hits": 0,
-      "rate": null,
-      "avg_prob": null,
-      "void": 0,
-      "pending": 15
+      "graded": 14,
+      "hits": 10,
+      "rate": 71.4,
+      "avg_prob": 56.1,
+      "void": 1,
+      "pending": 0
      },
      "picks": [
       {
@@ -4353,8 +4353,8 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 2.0
       },
       {
        "rank": 2,
@@ -4372,8 +4372,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 4.0
       },
       {
        "rank": 3,
@@ -4391,8 +4391,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 5.0
       },
       {
        "rank": 4,
@@ -4410,8 +4410,8 @@
        "implied": 63.6,
        "edge": -2.7,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 1
       },
       {
        "rank": 5,
@@ -4429,8 +4429,8 @@
        "implied": 53.1,
        "edge": 5.6,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 90.0
       },
       {
        "rank": 6,
@@ -4448,8 +4448,8 @@
        "implied": 53.1,
        "edge": 3.8,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 42.0
       },
       {
        "rank": 7,
@@ -4467,8 +4467,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 217.0
       },
       {
        "rank": 8,
@@ -4486,8 +4486,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 2.0
       },
       {
        "rank": 9,
@@ -4505,8 +4505,8 @@
        "implied": 53.1,
        "edge": 1.6,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 33.0
       },
       {
        "rank": 10,
@@ -4524,8 +4524,8 @@
        "implied": 53.1,
        "edge": 0.8,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 20.0
       },
       {
        "rank": 11,
@@ -4543,8 +4543,8 @@
        "implied": 53.1,
        "edge": -0.5,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 61.0
       },
       {
        "rank": 12,
@@ -4562,8 +4562,8 @@
        "implied": 53.1,
        "edge": -1.4,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 76.0
       },
       {
        "rank": 13,
@@ -4581,7 +4581,7 @@
        "implied": 53.1,
        "edge": -1.7,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -4600,8 +4600,8 @@
        "implied": 53.1,
        "edge": -4.3,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 35.0
       },
       {
        "rank": 15,
@@ -4619,8 +4619,8 @@
        "implied": 53.1,
        "edge": -4.5,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 53.0
       }
      ]
     },
@@ -4939,6 +4939,25 @@
      "picks": [
       {
        "rank": 1,
+       "player_id": "00-0034869",
+       "name": "Sam Darnold",
+       "pos": "QB",
+       "team": "SEA",
+       "opp": "DAL",
+       "game_id": "2026_13_DAL_SEA",
+       "market": "pass_yds",
+       "line": 224.5,
+       "label": "패싱 225야드 이상",
+       "prob": 61.8,
+       "odds": null,
+       "implied": null,
+       "edge": null,
+       "status": "Active",
+       "result": "pending",
+       "actual": null
+      },
+      {
+       "rank": 2,
        "player_id": "00-0033077",
        "name": "Dak Prescott",
        "pos": "QB",
@@ -4948,26 +4967,7 @@
        "market": "pass_yds",
        "line": 224.5,
        "label": "패싱 225야드 이상",
-       "prob": 61.8,
-       "odds": null,
-       "implied": null,
-       "edge": null,
-       "status": "",
-       "result": "pending",
-       "actual": null
-      },
-      {
-       "rank": 2,
-       "player_id": "00-0038543",
-       "name": "Jaxon Smith-Njigba",
-       "pos": "WR",
-       "team": "SEA",
-       "opp": "DAL",
-       "game_id": "2026_13_DAL_SEA",
-       "market": "receptions",
-       "line": 5.5,
-       "label": "리셉션 6개 이상",
-       "prob": 65.5,
+       "prob": 61.4,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -4977,6 +4977,25 @@
       },
       {
        "rank": 3,
+       "player_id": "00-0038543",
+       "name": "Jaxon Smith-Njigba",
+       "pos": "WR",
+       "team": "SEA",
+       "opp": "DAL",
+       "game_id": "2026_13_DAL_SEA",
+       "market": "receptions",
+       "line": 5.5,
+       "label": "리셉션 6개 이상",
+       "prob": 65.7,
+       "odds": null,
+       "implied": null,
+       "edge": null,
+       "status": "",
+       "result": "pending",
+       "actual": null
+      },
+      {
+       "rank": 4,
        "player_id": "00-0037247",
        "name": "George Pickens",
        "pos": "WR",
@@ -4986,7 +5005,7 @@
        "market": "receptions",
        "line": 4.5,
        "label": "리셉션 5개 이상",
-       "prob": 65.1,
+       "prob": 65.7,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -4995,7 +5014,7 @@
        "actual": null
       },
       {
-       "rank": 4,
+       "rank": 5,
        "player_id": "00-0039793",
        "name": "AJ Barner",
        "pos": "TE",
@@ -5006,25 +5025,6 @@
        "line": 2.5,
        "label": "리셉션 3개 이상",
        "prob": 63.7,
-       "odds": null,
-       "implied": null,
-       "edge": null,
-       "status": "Active",
-       "result": "pending",
-       "actual": null
-      },
-      {
-       "rank": 5,
-       "player_id": "00-0034869",
-       "name": "Sam Darnold",
-       "pos": "QB",
-       "team": "SEA",
-       "opp": "DAL",
-       "game_id": "2026_13_DAL_SEA",
-       "market": "pass_yds",
-       "line": 224.5,
-       "label": "패싱 225야드 이상",
-       "prob": 56.1,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -5072,6 +5072,25 @@
       },
       {
        "rank": 8,
+       "player_id": "00-0038543",
+       "name": "Jaxon Smith-Njigba",
+       "pos": "WR",
+       "team": "SEA",
+       "opp": "DAL",
+       "game_id": "2026_13_DAL_SEA",
+       "market": "td",
+       "line": null,
+       "label": "애니타임 터치다운",
+       "prob": 58.7,
+       "odds": -180.0,
+       "implied": 64.3,
+       "edge": -5.6,
+       "status": "",
+       "result": "pending",
+       "actual": null
+      },
+      {
+       "rank": 9,
        "player_id": "00-0036358",
        "name": "CeeDee Lamb",
        "pos": "WR",
@@ -5090,7 +5109,7 @@
        "actual": null
       },
       {
-       "rank": 9,
+       "rank": 10,
        "player_id": "00-0033908",
        "name": "Cooper Kupp",
        "pos": "WR",
@@ -5100,30 +5119,11 @@
        "market": "rec_yds",
        "line": 24.5,
        "label": "리시빙 24.5야드 이상",
-       "prob": 56.6,
+       "prob": 56.4,
        "odds": -114.0,
        "implied": 53.3,
-       "edge": 3.4,
+       "edge": 3.1,
        "status": "Active",
-       "result": "pending",
-       "actual": null
-      },
-      {
-       "rank": 10,
-       "player_id": "00-0038543",
-       "name": "Jaxon Smith-Njigba",
-       "pos": "WR",
-       "team": "SEA",
-       "opp": "DAL",
-       "game_id": "2026_13_DAL_SEA",
-       "market": "td",
-       "line": null,
-       "label": "애니타임 터치다운",
-       "prob": 55.6,
-       "odds": -180.0,
-       "implied": 64.3,
-       "edge": -8.7,
-       "status": "",
        "result": "pending",
        "actual": null
       },
@@ -5138,7 +5138,7 @@
        "market": "rush_yds",
        "line": 5.5,
        "label": "러싱 5.5야드 이상",
-       "prob": 50.0,
+       "prob": 50.1,
        "odds": -114.0,
        "implied": 53.3,
        "edge": -3.2,
@@ -5148,6 +5148,44 @@
       },
       {
        "rank": 12,
+       "player_id": "00-0036997",
+       "name": "Javonte Williams",
+       "pos": "RB",
+       "team": "DAL",
+       "opp": "SEA",
+       "game_id": "2026_13_DAL_SEA",
+       "market": "rush_yds",
+       "line": 57.5,
+       "label": "러싱 57.5야드 이상",
+       "prob": 53.7,
+       "odds": -114.0,
+       "implied": 53.3,
+       "edge": 0.5,
+       "status": "Active",
+       "result": "pending",
+       "actual": null
+      },
+      {
+       "rank": 13,
+       "player_id": "00-0036997",
+       "name": "Javonte Williams",
+       "pos": "RB",
+       "team": "DAL",
+       "opp": "SEA",
+       "game_id": "2026_13_DAL_SEA",
+       "market": "td",
+       "line": null,
+       "label": "애니타임 터치다운",
+       "prob": 52.7,
+       "odds": -135.0,
+       "implied": 57.4,
+       "edge": -4.8,
+       "status": "Active",
+       "result": "pending",
+       "actual": null
+      },
+      {
+       "rank": 14,
        "player_id": "00-0039165",
        "name": "Zach Charbonnet",
        "pos": "RB",
@@ -5157,35 +5195,16 @@
        "market": "rec_yds",
        "line": 12.5,
        "label": "리시빙 12.5야드 이상",
-       "prob": 52.5,
+       "prob": 52.1,
        "odds": -114.0,
        "implied": 53.3,
-       "edge": -0.8,
+       "edge": -1.1,
        "status": "Active",
        "result": "pending",
        "actual": null
       },
       {
-       "rank": 13,
-       "player_id": "00-0039165",
-       "name": "Zach Charbonnet",
-       "pos": "RB",
-       "team": "SEA",
-       "opp": "DAL",
-       "game_id": "2026_13_DAL_SEA",
-       "market": "td",
-       "line": null,
-       "label": "애니타임 터치다운",
-       "prob": 51.9,
-       "odds": -195.0,
-       "implied": 66.1,
-       "edge": -14.2,
-       "status": "Active",
-       "result": "pending",
-       "actual": null
-      },
-      {
-       "rank": 14,
+       "rank": 15,
        "player_id": "00-0039793",
        "name": "AJ Barner",
        "pos": "TE",
@@ -5202,36 +5221,17 @@
        "status": "Active",
        "result": "pending",
        "actual": null
-      },
-      {
-       "rank": 15,
-       "player_id": "00-0033077",
-       "name": "Dak Prescott",
-       "pos": "QB",
-       "team": "DAL",
-       "opp": "SEA",
-       "game_id": "2026_13_DAL_SEA",
-       "market": "rush_yds",
-       "line": 7.5,
-       "label": "러싱 7.5야드 이상",
-       "prob": 46.4,
-       "odds": -114.0,
-       "implied": 53.3,
-       "edge": -6.8,
-       "status": "",
-       "result": "pending",
-       "actual": null
       }
      ]
     }
    },
    "games_summary": {
-    "graded": 117,
-    "hits": 68,
-    "rate": 58.1,
-    "avg_prob": 56.8,
-    "void": 3,
-    "pending": 90
+    "graded": 175,
+    "hits": 104,
+    "rate": 59.4,
+    "avg_prob": 56.0,
+    "void": 5,
+    "pending": 30
    }
   },
   {

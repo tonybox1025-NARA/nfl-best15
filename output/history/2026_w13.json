@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 13,
- "updated_at": "2026-12-06 17:14 ET",
+ "updated_at": "2026-12-06 23:00 ET",
  "games": {
   "2026_13_KC_LA": {
    "away": "KC",
@@ -4308,6 +4308,23 @@
    "best15_prob": [
     {
      "rank": 1,
+     "player_id": "00-0034869",
+     "name": "Sam Darnold",
+     "pos": "QB",
+     "team": "SEA",
+     "opp": "DAL",
+     "game_id": "2026_13_DAL_SEA",
+     "market": "pass_yds",
+     "line": 224.5,
+     "label": "패싱 225야드 이상",
+     "prob": 61.8,
+     "odds": null,
+     "implied": null,
+     "edge": null,
+     "status": "Active"
+    },
+    {
+     "rank": 2,
      "player_id": "00-0033077",
      "name": "Dak Prescott",
      "pos": "QB",
@@ -4317,14 +4334,14 @@
      "market": "pass_yds",
      "line": 224.5,
      "label": "패싱 225야드 이상",
-     "prob": 61.8,
+     "prob": 61.4,
      "odds": null,
      "implied": null,
      "edge": null,
      "status": ""
     },
     {
-     "rank": 2,
+     "rank": 3,
      "player_id": "00-0038543",
      "name": "Jaxon Smith-Njigba",
      "pos": "WR",
@@ -4334,14 +4351,14 @@
      "market": "receptions",
      "line": 5.5,
      "label": "리셉션 6개 이상",
-     "prob": 65.5,
+     "prob": 65.7,
      "odds": null,
      "implied": null,
      "edge": null,
      "status": ""
     },
     {
-     "rank": 3,
+     "rank": 4,
      "player_id": "00-0037247",
      "name": "George Pickens",
      "pos": "WR",
@@ -4351,14 +4368,14 @@
      "market": "receptions",
      "line": 4.5,
      "label": "리셉션 5개 이상",
-     "prob": 65.1,
+     "prob": 65.7,
      "odds": null,
      "implied": null,
      "edge": null,
      "status": "Active"
     },
     {
-     "rank": 4,
+     "rank": 5,
      "player_id": "00-0039793",
      "name": "AJ Barner",
      "pos": "TE",
@@ -4369,23 +4386,6 @@
      "line": 2.5,
      "label": "리셉션 3개 이상",
      "prob": 63.7,
-     "odds": null,
-     "implied": null,
-     "edge": null,
-     "status": "Active"
-    },
-    {
-     "rank": 5,
-     "player_id": "00-0034869",
-     "name": "Sam Darnold",
-     "pos": "QB",
-     "team": "SEA",
-     "opp": "DAL",
-     "game_id": "2026_13_DAL_SEA",
-     "market": "pass_yds",
-     "line": 224.5,
-     "label": "패싱 225야드 이상",
-     "prob": 56.1,
      "odds": null,
      "implied": null,
      "edge": null,
@@ -4427,6 +4427,23 @@
     },
     {
      "rank": 8,
+     "player_id": "00-0038543",
+     "name": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "team": "SEA",
+     "opp": "DAL",
+     "game_id": "2026_13_DAL_SEA",
+     "market": "td",
+     "line": null,
+     "label": "애니타임 터치다운",
+     "prob": 58.7,
+     "odds": -180.0,
+     "implied": 64.3,
+     "edge": -5.6,
+     "status": ""
+    },
+    {
+     "rank": 9,
      "player_id": "00-0036358",
      "name": "CeeDee Lamb",
      "pos": "WR",
@@ -4443,7 +4460,7 @@
      "status": "Active"
     },
     {
-     "rank": 9,
+     "rank": 10,
      "player_id": "00-0033908",
      "name": "Cooper Kupp",
      "pos": "WR",
@@ -4453,28 +4470,11 @@
      "market": "rec_yds",
      "line": 24.5,
      "label": "리시빙 24.5야드 이상",
-     "prob": 56.6,
+     "prob": 56.4,
      "odds": -114.0,
      "implied": 53.3,
-     "edge": 3.4,
+     "edge": 3.1,
      "status": "Active"
-    },
-    {
-     "rank": 10,
-     "player_id": "00-0038543",
-     "name": "Jaxon Smith-Njigba",
-     "pos": "WR",
-     "team": "SEA",
-     "opp": "DAL",
-     "game_id": "2026_13_DAL_SEA",
-     "market": "td",
-     "line": null,
-     "label": "애니타임 터치다운",
-     "prob": 55.6,
-     "odds": -180.0,
-     "implied": 64.3,
-     "edge": -8.7,
-     "status": ""
     },
     {
      "rank": 11,
@@ -4487,7 +4487,7 @@
      "market": "rush_yds",
      "line": 5.5,
      "label": "러싱 5.5야드 이상",
-     "prob": 50.0,
+     "prob": 50.1,
      "odds": -114.0,
      "implied": 53.3,
      "edge": -3.2,
@@ -4495,6 +4495,40 @@
     },
     {
      "rank": 12,
+     "player_id": "00-0036997",
+     "name": "Javonte Williams",
+     "pos": "RB",
+     "team": "DAL",
+     "opp": "SEA",
+     "game_id": "2026_13_DAL_SEA",
+     "market": "rush_yds",
+     "line": 57.5,
+     "label": "러싱 57.5야드 이상",
+     "prob": 53.7,
+     "odds": -114.0,
+     "implied": 53.3,
+     "edge": 0.5,
+     "status": "Active"
+    },
+    {
+     "rank": 13,
+     "player_id": "00-0036997",
+     "name": "Javonte Williams",
+     "pos": "RB",
+     "team": "DAL",
+     "opp": "SEA",
+     "game_id": "2026_13_DAL_SEA",
+     "market": "td",
+     "line": null,
+     "label": "애니타임 터치다운",
+     "prob": 52.7,
+     "odds": -135.0,
+     "implied": 57.4,
+     "edge": -4.8,
+     "status": "Active"
+    },
+    {
+     "rank": 14,
      "player_id": "00-0039165",
      "name": "Zach Charbonnet",
      "pos": "RB",
@@ -4504,31 +4538,14 @@
      "market": "rec_yds",
      "line": 12.5,
      "label": "리시빙 12.5야드 이상",
-     "prob": 52.5,
+     "prob": 52.1,
      "odds": -114.0,
      "implied": 53.3,
-     "edge": -0.8,
+     "edge": -1.1,
      "status": "Active"
     },
     {
-     "rank": 13,
-     "player_id": "00-0039165",
-     "name": "Zach Charbonnet",
-     "pos": "RB",
-     "team": "SEA",
-     "opp": "DAL",
-     "game_id": "2026_13_DAL_SEA",
-     "market": "td",
-     "line": null,
-     "label": "애니타임 터치다운",
-     "prob": 51.9,
-     "odds": -195.0,
-     "implied": 66.1,
-     "edge": -14.2,
-     "status": "Active"
-    },
-    {
-     "rank": 14,
+     "rank": 15,
      "player_id": "00-0039793",
      "name": "AJ Barner",
      "pos": "TE",
@@ -4543,23 +4560,6 @@
      "implied": 53.3,
      "edge": -1.7,
      "status": "Active"
-    },
-    {
-     "rank": 15,
-     "player_id": "00-0033077",
-     "name": "Dak Prescott",
-     "pos": "QB",
-     "team": "DAL",
-     "opp": "SEA",
-     "game_id": "2026_13_DAL_SEA",
-     "market": "rush_yds",
-     "line": 7.5,
-     "label": "러싱 7.5야드 이상",
-     "prob": 46.4,
-     "odds": -114.0,
-     "implied": 53.3,
-     "edge": -6.8,
-     "status": ""
     }
    ],
    "best15_edge": [
@@ -4574,10 +4574,27 @@
      "market": "rec_yds",
      "line": 24.5,
      "label": "리시빙 24.5야드 이상",
-     "prob": 56.6,
+     "prob": 56.4,
      "odds": -114.0,
      "implied": 53.3,
-     "edge": 3.4,
+     "edge": 3.1,
+     "status": "Active"
+    },
+    {
+     "rank": 2,
+     "player_id": "00-0036997",
+     "name": "Javonte Williams",
+     "pos": "RB",
+     "team": "DAL",
+     "opp": "SEA",
+     "game_id": "2026_13_DAL_SEA",
+     "market": "rush_yds",
+     "line": 57.5,
+     "label": "러싱 57.5야드 이상",
+     "prob": 53.7,
+     "odds": -114.0,
+     "implied": 53.3,
+     "edge": 0.5,
      "status": "Active"
     }
    ]
@@ -4681,7 +4698,7 @@
     "market": "receptions",
     "line": 5.5,
     "label": "리셉션 6개 이상",
-    "prob": 65.5,
+    "prob": 65.7,
     "odds": null,
     "implied": null,
     "edge": null,
@@ -4698,7 +4715,7 @@
     "market": "receptions",
     "line": 4.5,
     "label": "리셉션 5개 이상",
-    "prob": 65.1,
+    "prob": 65.7,
     "odds": null,
     "implied": null,
     "edge": null,
@@ -4895,6 +4912,23 @@
    },
    {
     "rank": 4,
+    "player_id": "00-0038543",
+    "name": "Jaxon Smith-Njigba",
+    "pos": "WR",
+    "team": "SEA",
+    "opp": "DAL",
+    "game_id": "2026_13_DAL_SEA",
+    "market": "td",
+    "line": null,
+    "label": "애니타임 터치다운",
+    "prob": 58.7,
+    "odds": -180.0,
+    "implied": 64.3,
+    "edge": -5.6,
+    "status": ""
+   },
+   {
+    "rank": 5,
     "player_id": "00-0041496",
     "name": "Jonah Coleman",
     "pos": "RB",
@@ -4909,23 +4943,6 @@
     "implied": 70.6,
     "edge": -14.3,
     "status": "Active"
-   },
-   {
-    "rank": 5,
-    "player_id": "00-0038543",
-    "name": "Jaxon Smith-Njigba",
-    "pos": "WR",
-    "team": "SEA",
-    "opp": "DAL",
-    "game_id": "2026_13_DAL_SEA",
-    "market": "td",
-    "line": null,
-    "label": "애니타임 터치다운",
-    "prob": 55.6,
-    "odds": -180.0,
-    "implied": 64.3,
-    "edge": -8.7,
-    "status": ""
    },
    {
     "rank": 6,
@@ -4963,23 +4980,6 @@
    },
    {
     "rank": 8,
-    "player_id": "00-0039165",
-    "name": "Zach Charbonnet",
-    "pos": "RB",
-    "team": "SEA",
-    "opp": "DAL",
-    "game_id": "2026_13_DAL_SEA",
-    "market": "td",
-    "line": null,
-    "label": "애니타임 터치다운",
-    "prob": 51.9,
-    "odds": -195.0,
-    "implied": 66.1,
-    "edge": -14.2,
-    "status": "Active"
-   },
-   {
-    "rank": 9,
     "player_id": "00-0036997",
     "name": "Javonte Williams",
     "pos": "RB",
@@ -4989,14 +4989,14 @@
     "market": "td",
     "line": null,
     "label": "애니타임 터치다운",
-    "prob": 50.1,
+    "prob": 52.7,
     "odds": -135.0,
     "implied": 57.4,
-    "edge": -7.3,
+    "edge": -4.8,
     "status": "Active"
    },
    {
-    "rank": 10,
+    "rank": 9,
     "player_id": "00-0036275",
     "name": "D'Andre Swift",
     "pos": "RB",
@@ -5013,7 +5013,7 @@
     "status": "Active"
    },
    {
-    "rank": 11,
+    "rank": 10,
     "player_id": "00-0033293",
     "name": "Aaron Jones",
     "pos": "RB",
@@ -5030,7 +5030,7 @@
     "status": "Active"
    },
    {
-    "rank": 12,
+    "rank": 11,
     "player_id": "00-0036555",
     "name": "Chuba Hubbard",
     "pos": "RB",
@@ -5047,7 +5047,7 @@
     "status": ""
    },
    {
-    "rank": 13,
+    "rank": 12,
     "player_id": "00-0039738",
     "name": "Blake Corum",
     "pos": "RB",
@@ -5064,7 +5064,7 @@
     "status": ""
    },
    {
-    "rank": 14,
+    "rank": 13,
     "player_id": "00-0036322",
     "name": "Justin Jefferson",
     "pos": "WR",
@@ -5081,7 +5081,7 @@
     "status": "Active"
    },
    {
-    "rank": 15,
+    "rank": 14,
     "player_id": "00-0036875",
     "name": "Rhamondre Stevenson",
     "pos": "RB",
@@ -5096,6 +5096,23 @@
     "implied": 52.4,
     "edge": -11.3,
     "status": ""
+   },
+   {
+    "rank": 15,
+    "player_id": "00-0036358",
+    "name": "CeeDee Lamb",
+    "pos": "WR",
+    "team": "DAL",
+    "opp": "SEA",
+    "game_id": "2026_13_DAL_SEA",
+    "market": "td",
+    "line": null,
+    "label": "애니타임 터치다운",
+    "prob": 36.8,
+    "odds": 110.0,
+    "implied": 47.6,
+    "edge": -10.8,
+    "status": "Active"
    }
   ],
   "edge": [
@@ -5348,10 +5365,10 @@
     "market": "rec_yds",
     "line": 24.5,
     "label": "리시빙 24.5야드 이상",
-    "prob": 56.6,
+    "prob": 56.4,
     "odds": -114.0,
     "implied": 53.3,
-    "edge": 3.4,
+    "edge": 3.1,
     "status": "Active"
    }
   ]
