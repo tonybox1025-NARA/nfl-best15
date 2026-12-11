@@ -1,11 +1,11 @@
 {
  "season": 2026,
  "week": 14,
- "generated_at": "2026-12-11 01:57 ET",
+ "generated_at": "2026-12-11 06:14 ET",
  "sources": {
-  "injuries": "NFL 공식 리포트 221건 · ESPN 실시간 800건",
+  "injuries": "NFL 공식 리포트 305건 · ESPN 실시간 800건",
   "weather": "날씨 12경기 (야외)",
-  "odds": "FanDuel 배당 624개 (남은 크레딧 164)"
+  "odds": "배당 257분 전 데이터 사용 (크레딧 절약)"
  },
  "has_odds": true,
  "overall": {
@@ -6787,7 +6787,7 @@
    "weather": {
     "temp_f": 57,
     "wind_mph": 5,
-    "precip_pct": 4
+    "precip_pct": 7
    },
    "notes": [
     {
@@ -8961,7 +8961,7 @@
    "weather": {
     "temp_f": 46,
     "wind_mph": 13,
-    "precip_pct": 48
+    "precip_pct": 47
    },
    "notes": [
     {
@@ -12868,7 +12868,7 @@
    "weather": {
     "temp_f": 80,
     "wind_mph": 21,
-    "precip_pct": 5
+    "precip_pct": 7
    },
    "notes": [],
    "scenarios": [
@@ -16817,6 +16817,13 @@
      "injury": ""
     },
     {
+     "player_display_name": "Andrew Ogletree",
+     "team": "IND",
+     "position": "TE",
+     "status": "제한 훈련",
+     "injury": null
+    },
+    {
      "player_display_name": "Will Mallory",
      "team": "IND",
      "position": "TE",
@@ -19984,7 +19991,7 @@
    "weather": {
     "temp_f": 50,
     "wind_mph": 5,
-    "precip_pct": 87
+    "precip_pct": 84
    },
    "notes": [],
    "scenarios": [],
@@ -23760,7 +23767,7 @@
    "weather": {
     "temp_f": 45,
     "wind_mph": 5,
-    "precip_pct": 74
+    "precip_pct": 80
    },
    "notes": [],
    "scenarios": [
@@ -24229,6 +24236,13 @@
      "position": "WR",
      "status": "Active",
      "injury": ""
+    },
+    {
+     "player_display_name": "Irvin Charles",
+     "team": "SEA",
+     "position": "WR",
+     "status": "제한 훈련",
+     "injury": null
     },
     {
      "player_display_name": "Rashid Shaheed",
@@ -29510,7 +29524,7 @@
    "weather": {
     "temp_f": 64,
     "wind_mph": 2,
-    "precip_pct": 56
+    "precip_pct": 54
    },
    "notes": [],
    "scenarios": [
@@ -31639,19 +31653,6 @@
   "David Montgomery",
   "Michael Penix Jr."
  ],
- "seconds": 65.5,
- "changes": [
-  "▲ Carnell Tate 리셉션 4개 이상 새로 진입 (5위, 67.5%)",
-  "▲ Harold Fannin Jr. 리셉션 4개 이상 새로 진입 (8위, 67.0%)",
-  "▲ Garrett Wilson 리셉션 4개 이상 새로 진입 (9위, 66.8%)",
-  "▲ Christian McCaffrey 애니타임 터치다운 새로 진입 (11위, 64.8%)",
-  "▲ Bryce Young 패싱 225야드 이상 새로 진입 (13위, 63.8%)",
-  "▲ Justice Hill 리셉션 3개 이상 새로 진입 (15위, 63.7%)",
-  "▼ Matthew Stafford 패싱 225야드 이상 베스트 15에서 빠짐",
-  "▼ C.J. Stroud 패싱 225야드 이상 베스트 15에서 빠짐",
-  "▼ Chuba Hubbard 리셉션 3개 이상 베스트 15에서 빠짐",
-  "▼ Cade Otton 리셉션 3개 이상 베스트 15에서 빠짐",
-  "▼ Kenneth Walker III 리셉션 3개 이상 베스트 15에서 빠짐",
-  "▼ Chase Brown 리셉션 3개 이상 베스트 15에서 빠짐"
- ]
+ "seconds": 21.3,
+ "changes": []
 }
