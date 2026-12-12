@@ -1,11 +1,11 @@
 {
  "season": 2026,
  "week": 14,
- "generated_at": "2026-12-12 01:56 ET",
+ "generated_at": "2026-12-12 06:35 ET",
  "sources": {
-  "injuries": "NFL 공식 리포트 306건 · ESPN 실시간 800건",
+  "injuries": "NFL 공식 리포트 329건 · ESPN 실시간 800건",
   "weather": "날씨 12경기 (야외)",
-  "odds": "FanDuel 배당 630개 (남은 크레딧 122)"
+  "odds": "배당 279분 전 데이터 사용 (크레딧 절약)"
  },
  "has_odds": true,
  "overall": {
@@ -218,7 +218,7 @@
      "rz_share": 0.246,
      "implied_total": 20.5,
      "spread": -2.5,
-     "wind": 9.0,
+     "wind": 10.0,
      "td_rate": 0.25,
      "role": {
       "kind": "recs",
@@ -458,7 +458,7 @@
      "rz_share": 0.108,
      "implied_total": 22.8,
      "spread": 3.0,
-     "wind": 8.0,
+     "wind": 9.0,
      "td_rate": 0.312,
      "role": {
       "kind": "recs",
@@ -622,7 +622,7 @@
      "rz_share": 0.085,
      "implied_total": 19.8,
      "spread": -3.0,
-     "wind": 10.0,
+     "wind": 11.0,
      "td_rate": 0.375,
      "role": {
       "kind": "recs",
@@ -647,86 +647,6 @@
    },
    {
     "rank": 9,
-    "player_id": "00-0039067",
-    "name": "Rashee Rice",
-    "pos": "WR",
-    "team": "KC",
-    "opp": "CIN",
-    "market": "receptions",
-    "line": 3.5,
-    "label": "리셉션 4개 이상",
-    "prob": 66.7,
-    "status": "Active",
-    "game_id": "2026_14_KC_CIN",
-    "odds": null,
-    "implied": null,
-    "edge": null,
-    "model_prob": null,
-    "market_prob": null,
-    "check": null,
-    "detail": {
-     "recent": [
-      {
-       "wk": 9,
-       "opp": "NYJ",
-       "val": 5.0
-      },
-      {
-       "wk": 10,
-       "opp": "ATL",
-       "val": 5.0
-      },
-      {
-       "wk": 11,
-       "opp": "ARI",
-       "val": 6.0
-      },
-      {
-       "wk": 12,
-       "opp": "BUF",
-       "val": 2.0
-      },
-      {
-       "wk": 13,
-       "opp": "LA",
-       "val": 4.0
-      }
-     ],
-     "need": 4.0,
-     "recent_hits": 4,
-     "mu": 4.7,
-     "def_rank": 14.0,
-     "def_allowed": 10.8,
-     "carry_share": 0.002,
-     "tgt_share": 0.203,
-     "rz_share": 0.137,
-     "implied_total": 25.5,
-     "spread": 2.5,
-     "wind": 5.0,
-     "td_rate": 0.312,
-     "role": {
-      "kind": "recs",
-      "team_pass": 35.6,
-      "share": 0.203,
-      "exp_tgt": 6.9,
-      "ypt": 8.22,
-      "catch": 0.69,
-      "def": 1.03,
-      "role_mu": 4.7,
-      "model_mu": 4.7
-     },
-     "range": [
-      3.0,
-      6.1
-     ],
-     "new_role": false,
-     "qb_ctx": false,
-     "conf": "high",
-     "conf_why": []
-    }
-   },
-   {
-    "rank": 10,
     "player_id": "00-0038543",
     "name": "Jaxon Smith-Njigba",
     "pos": "WR",
@@ -782,7 +702,7 @@
      "rz_share": 0.074,
      "implied_total": 24.5,
      "spread": 9.5,
-     "wind": 3.0,
+     "wind": 4.0,
      "td_rate": 0.625,
      "role": {
       "kind": "recs",
@@ -808,7 +728,7 @@
     }
    },
    {
-    "rank": 11,
+    "rank": 10,
     "player_id": "00-0033280",
     "name": "Christian McCaffrey",
     "pos": "RB",
@@ -875,7 +795,7 @@
     }
    },
    {
-    "rank": 12,
+    "rank": 11,
     "player_id": "00-0039150",
     "name": "Bryce Young",
     "pos": "QB",
@@ -945,7 +865,7 @@
     }
    },
    {
-    "rank": 13,
+    "rank": 12,
     "player_id": "00-0036555",
     "name": "Chuba Hubbard",
     "pos": "RB",
@@ -1025,7 +945,7 @@
     }
    },
    {
-    "rank": 14,
+    "rank": 13,
     "player_id": "00-0038129",
     "name": "Cade Otton",
     "pos": "TE",
@@ -1081,7 +1001,7 @@
      "rz_share": 0.03,
      "implied_total": 20.5,
      "spread": -2.5,
-     "wind": 9.0,
+     "wind": 10.0,
      "td_rate": 0.062,
      "role": {
       "kind": "recs",
@@ -1105,7 +1025,7 @@
     }
    },
    {
-    "rank": 15,
+    "rank": 14,
     "player_id": "00-0038134",
     "name": "Kenneth Walker III",
     "pos": "RB",
@@ -1161,7 +1081,7 @@
      "rz_share": 0.603,
      "implied_total": 25.5,
      "spread": 2.5,
-     "wind": 5.0,
+     "wind": 6.0,
      "td_rate": 0.562,
      "role": {
       "kind": "recs",
@@ -1176,7 +1096,87 @@
      },
      "range": [
       1.9,
-      4.7
+      4.8
+     ],
+     "new_role": false,
+     "qb_ctx": false,
+     "conf": "high",
+     "conf_why": []
+    }
+   },
+   {
+    "rank": 15,
+    "player_id": "00-0038597",
+    "name": "Chase Brown",
+    "pos": "RB",
+    "team": "CIN",
+    "opp": "KC",
+    "market": "receptions",
+    "line": 2.5,
+    "label": "리셉션 3개 이상",
+    "prob": 63.7,
+    "status": "Active",
+    "game_id": "2026_14_KC_CIN",
+    "odds": null,
+    "implied": null,
+    "edge": null,
+    "model_prob": null,
+    "market_prob": null,
+    "check": null,
+    "detail": {
+     "recent": [
+      {
+       "wk": 9,
+       "opp": "ATL",
+       "val": 3.0
+      },
+      {
+       "wk": 10,
+       "opp": "PIT",
+       "val": 8.0
+      },
+      {
+       "wk": 11,
+       "opp": "WAS",
+       "val": 5.0
+      },
+      {
+       "wk": 12,
+       "opp": "NO",
+       "val": 1.0
+      },
+      {
+       "wk": 13,
+       "opp": "CLE",
+       "val": 4.0
+      }
+     ],
+     "need": 3.0,
+     "recent_hits": 4,
+     "mu": 3.6,
+     "def_rank": 20.0,
+     "def_allowed": 3.9,
+     "carry_share": 0.432,
+     "tgt_share": 0.148,
+     "rz_share": 0.118,
+     "implied_total": 23.0,
+     "spread": -2.5,
+     "wind": 6.0,
+     "td_rate": 0.312,
+     "role": {
+      "kind": "recs",
+      "team_pass": 38.8,
+      "share": 0.148,
+      "exp_tgt": 5.4,
+      "ypt": 5.28,
+      "catch": 0.83,
+      "def": 0.98,
+      "role_mu": 4.5,
+      "model_mu": 3.6
+     },
+     "range": [
+      2.1,
+      5.1
      ],
      "new_role": false,
      "qb_ctx": false,
@@ -1243,7 +1243,7 @@
      "rz_share": 0.014,
      "implied_total": 20.5,
      "spread": -2.5,
-     "wind": 9.0,
+     "wind": 10.0,
      "td_rate": 0.312,
      "role": {
       "kind": "rec",
@@ -1268,83 +1268,82 @@
    },
    {
     "rank": 2,
-    "player_id": "00-0036275",
-    "name": "D'Andre Swift",
-    "pos": "RB",
-    "team": "CHI",
-    "opp": "MIA",
-    "market": "rush_yds",
-    "line": 50.5,
-    "label": "러싱 50.5야드 이상",
-    "prob": 59.2,
-    "status": "Questionable",
-    "game_id": "2026_14_CHI_MIA",
+    "player_id": "00-0037261",
+    "name": "Khalil Shakir",
+    "pos": "WR",
+    "team": "BUF",
+    "opp": "GB",
+    "market": "rec_yds",
+    "line": 40.5,
+    "label": "리시빙 40.5야드 이상",
+    "prob": 59.1,
+    "status": "Active",
+    "game_id": "2026_14_BUF_GB",
     "odds": -114.0,
     "implied": 53.3,
     "edge": 5.9,
-    "model_prob": 63.6,
+    "model_prob": 63.5,
     "market_prob": 51.0,
     "check": false,
     "detail": {
      "recent": [
       {
-       "wk": 8,
-       "opp": "SEA",
-       "val": 69.0
+       "wk": 9,
+       "opp": "MIN",
+       "val": 58.0
       },
       {
-       "wk": 9,
-       "opp": "TB",
-       "val": 31.0
+       "wk": 10,
+       "opp": "NYJ",
+       "val": 26.0
       },
       {
        "wk": 11,
-       "opp": "NO",
-       "val": 51.0
+       "opp": "MIA",
+       "val": 101.0
       },
       {
        "wk": 12,
-       "opp": "DET",
-       "val": 65.0
+       "opp": "KC",
+       "val": 33.0
       },
       {
        "wk": 13,
-       "opp": "JAX",
-       "val": 35.0
+       "opp": "NE",
+       "val": 90.0
       }
      ],
-     "need": 51.0,
+     "need": 41.0,
      "recent_hits": 3,
-     "mu": 72.0,
-     "def_rank": 6.0,
-     "def_allowed": 111.5,
-     "carry_share": 0.483,
-     "tgt_share": 0.093,
-     "rz_share": 0.47,
-     "implied_total": 28.0,
-     "spread": 15.5,
-     "wind": 15.0,
-     "td_rate": 0.562,
+     "mu": 56.7,
+     "def_rank": 14.0,
+     "def_allowed": 144.1,
+     "carry_share": 0.019,
+     "tgt_share": 0.212,
+     "rz_share": 0.047,
+     "implied_total": 26.5,
+     "spread": 2.5,
+     "wind": 4.0,
+     "td_rate": 0.125,
      "role": {
-      "kind": "rush",
-      "team_car": 34.5,
-      "share": 0.483,
-      "exp_car": 16.7,
-      "ypc": 4.01,
-      "def": 1.03,
-      "role_mu": 68.7,
-      "model_mu": 72.0
+      "kind": "rec",
+      "team_pass": 29.9,
+      "share": 0.212,
+      "exp_tgt": 6.0,
+      "ypt": 8.67,
+      "catch": 0.72,
+      "def": 0.9,
+      "role_mu": 46.9,
+      "model_mu": 56.7
      },
      "range": [
-      40.0,
-      88.0
+      29.0,
+      82.0
      ],
      "new_role": false,
      "qb_ctx": false,
-     "conf": "mid",
-     "conf_why": [
-      "status"
-     ]
+     "conf": "high",
+     "conf_why": []
     }
    },
    {
@@ -1404,7 +1403,7 @@
      "rz_share": 0.147,
      "implied_total": 19.8,
      "spread": -3.0,
-     "wind": 10.0,
+     "wind": 11.0,
      "td_rate": 0.25,
      "role": {
       "kind": "rush",
@@ -1428,82 +1427,83 @@
    },
    {
     "rank": 4,
-    "player_id": "00-0037261",
-    "name": "Khalil Shakir",
-    "pos": "WR",
-    "team": "BUF",
-    "opp": "GB",
-    "market": "rec_yds",
-    "line": 40.5,
-    "label": "리시빙 40.5야드 이상",
-    "prob": 57.8,
-    "status": "Active",
-    "game_id": "2026_14_BUF_GB",
+    "player_id": "00-0036275",
+    "name": "D'Andre Swift",
+    "pos": "RB",
+    "team": "CHI",
+    "opp": "MIA",
+    "market": "rush_yds",
+    "line": 50.5,
+    "label": "러싱 50.5야드 이상",
+    "prob": 58.7,
+    "status": "Questionable",
+    "game_id": "2026_14_CHI_MIA",
     "odds": -114.0,
     "implied": 53.3,
-    "edge": 4.5,
-    "model_prob": 61.4,
+    "edge": 5.4,
+    "model_prob": 62.8,
     "market_prob": 51.0,
     "check": false,
     "detail": {
      "recent": [
       {
-       "wk": 9,
-       "opp": "MIN",
-       "val": 58.0
+       "wk": 8,
+       "opp": "SEA",
+       "val": 69.0
       },
       {
-       "wk": 10,
-       "opp": "NYJ",
-       "val": 26.0
+       "wk": 9,
+       "opp": "TB",
+       "val": 31.0
       },
       {
        "wk": 11,
-       "opp": "MIA",
-       "val": 101.0
+       "opp": "NO",
+       "val": 51.0
       },
       {
        "wk": 12,
-       "opp": "KC",
-       "val": 33.0
+       "opp": "DET",
+       "val": 65.0
       },
       {
        "wk": 13,
-       "opp": "NE",
-       "val": 90.0
+       "opp": "JAX",
+       "val": 35.0
       }
      ],
-     "need": 41.0,
+     "need": 51.0,
      "recent_hits": 3,
-     "mu": 53.7,
-     "def_rank": 14.0,
-     "def_allowed": 144.1,
-     "carry_share": 0.019,
-     "tgt_share": 0.212,
-     "rz_share": 0.047,
-     "implied_total": 26.5,
-     "spread": 2.5,
-     "wind": 9.0,
-     "td_rate": 0.125,
+     "mu": 70.9,
+     "def_rank": 6.0,
+     "def_allowed": 111.5,
+     "carry_share": 0.483,
+     "tgt_share": 0.093,
+     "rz_share": 0.47,
+     "implied_total": 28.0,
+     "spread": 15.5,
+     "wind": 16.0,
+     "td_rate": 0.562,
      "role": {
-      "kind": "rec",
-      "team_pass": 29.9,
-      "share": 0.212,
-      "exp_tgt": 6.0,
-      "ypt": 8.67,
-      "catch": 0.72,
-      "def": 0.9,
-      "role_mu": 46.9,
-      "model_mu": 53.7
+      "kind": "rush",
+      "team_car": 34.5,
+      "share": 0.483,
+      "exp_car": 16.7,
+      "ypc": 4.01,
+      "def": 1.03,
+      "role_mu": 68.7,
+      "model_mu": 70.9
      },
      "range": [
-      27.0,
-      77.0
+      39.0,
+      87.0
      ],
      "new_role": false,
      "qb_ctx": false,
-     "conf": "high",
-     "conf_why": []
+     "conf": "mid",
+     "conf_why": [
+      "status"
+     ]
     }
    },
    {
@@ -1563,7 +1563,7 @@
      "rz_share": 0.004,
      "implied_total": 19.8,
      "spread": -3.0,
-     "wind": 10.0,
+     "wind": 11.0,
      "td_rate": 0.125,
      "role": {
       "kind": "rec",
@@ -1725,7 +1725,7 @@
      "rz_share": 0.108,
      "implied_total": 22.8,
      "spread": 3.0,
-     "wind": 10.0,
+     "wind": 11.0,
      "td_rate": 0.5,
      "role": {
       "kind": "rush",
@@ -1757,13 +1757,13 @@
     "market": "rec_yds",
     "line": 44.5,
     "label": "리시빙 44.5야드 이상",
-    "prob": 56.8,
+    "prob": 56.7,
     "status": "Active",
     "game_id": "2026_14_KC_CIN",
     "odds": -114.0,
     "implied": 53.3,
     "edge": 3.5,
-    "model_prob": 59.9,
+    "model_prob": 59.8,
     "market_prob": 51.0,
     "check": false,
     "detail": {
@@ -1804,7 +1804,7 @@
      "rz_share": 0.137,
      "implied_total": 25.5,
      "spread": 2.5,
-     "wind": 5.0,
+     "wind": 6.0,
      "td_rate": 0.312,
      "role": {
       "kind": "rec",
@@ -1902,13 +1902,13 @@
     "market": "rec_yds",
     "line": 11.5,
     "label": "리시빙 11.5야드 이상",
-    "prob": 56.4,
+    "prob": 56.3,
     "status": "Active",
     "game_id": "2026_14_KC_CIN",
     "odds": -114.0,
     "implied": 53.3,
-    "edge": 3.1,
-    "model_prob": 59.3,
+    "edge": 3.0,
+    "model_prob": 59.1,
     "market_prob": 51.0,
     "check": false,
     "detail": {
@@ -1941,7 +1941,7 @@
      ],
      "need": 12.0,
      "recent_hits": 4,
-     "mu": 21.8,
+     "mu": 21.6,
      "def_rank": 15.0,
      "def_allowed": 142.6,
      "carry_share": 0.0,
@@ -1949,7 +1949,7 @@
      "rz_share": 0.0,
      "implied_total": 25.5,
      "spread": 2.5,
-     "wind": 5.0,
+     "wind": 6.0,
      "td_rate": 0.091,
      "role": {
       "kind": "rec",
@@ -1960,10 +1960,10 @@
       "catch": 0.58,
       "def": 1.03,
       "role_mu": 21.2,
-      "model_mu": 21.8
+      "model_mu": 21.6
      },
      "range": [
-      5.0,
+      4.0,
       32.0
      ],
      "new_role": false,
@@ -1982,13 +1982,13 @@
     "market": "rush_yds",
     "line": 56.5,
     "label": "러싱 56.5야드 이상",
-    "prob": 56.3,
+    "prob": 56.0,
     "status": "",
     "game_id": "2026_14_IND_PHI",
     "odds": -114.0,
     "implied": 53.3,
-    "edge": 3.0,
-    "model_prob": 59.2,
+    "edge": 2.7,
+    "model_prob": 58.7,
     "market_prob": 51.0,
     "check": false,
     "detail": {
@@ -2021,7 +2021,7 @@
      ],
      "need": 57.0,
      "recent_hits": 2,
-     "mu": 75.5,
+     "mu": 75.1,
      "def_rank": 4.0,
      "def_allowed": 113.8,
      "carry_share": 0.472,
@@ -2029,7 +2029,7 @@
      "rz_share": 0.521,
      "implied_total": 22.8,
      "spread": 3.0,
-     "wind": 8.0,
+     "wind": 9.0,
      "td_rate": 0.5,
      "role": {
       "kind": "rush",
@@ -2039,11 +2039,11 @@
       "ypc": 4.57,
       "def": 1.07,
       "role_mu": 59.2,
-      "model_mu": 75.5
+      "model_mu": 75.1
      },
      "range": [
-      42.0,
-      93.0
+      41.0,
+      92.0
      ],
      "new_role": false,
      "qb_ctx": true,
@@ -2055,86 +2055,6 @@
    },
    {
     "rank": 12,
-    "player_id": "00-0039894",
-    "name": "Xavier Worthy",
-    "pos": "WR",
-    "team": "KC",
-    "opp": "CIN",
-    "market": "rec_yds",
-    "line": 20.5,
-    "label": "리시빙 20.5야드 이상",
-    "prob": 55.6,
-    "status": "Active",
-    "game_id": "2026_14_KC_CIN",
-    "odds": -114.0,
-    "implied": 53.3,
-    "edge": 2.3,
-    "model_prob": 58.1,
-    "market_prob": 51.0,
-    "check": false,
-    "detail": {
-     "recent": [
-      {
-       "wk": 9,
-       "opp": "NYJ",
-       "val": 48.0
-      },
-      {
-       "wk": 10,
-       "opp": "ATL",
-       "val": 0.0
-      },
-      {
-       "wk": 11,
-       "opp": "ARI",
-       "val": 38.0
-      },
-      {
-       "wk": 12,
-       "opp": "BUF",
-       "val": 0.0
-      },
-      {
-       "wk": 13,
-       "opp": "LA",
-       "val": 55.0
-      }
-     ],
-     "need": 21.0,
-     "recent_hits": 3,
-     "mu": 31.6,
-     "def_rank": 15.0,
-     "def_allowed": 142.6,
-     "carry_share": 0.002,
-     "tgt_share": 0.136,
-     "rz_share": 0.03,
-     "implied_total": 25.5,
-     "spread": 2.5,
-     "wind": 5.0,
-     "td_rate": 0.125,
-     "role": {
-      "kind": "rec",
-      "team_pass": 35.6,
-      "share": 0.136,
-      "exp_tgt": 4.6,
-      "ypt": 7.06,
-      "catch": 0.61,
-      "def": 1.03,
-      "role_mu": 33.3,
-      "model_mu": 31.6
-     },
-     "range": [
-      11.0,
-      45.0
-     ],
-     "new_role": false,
-     "qb_ctx": false,
-     "conf": "high",
-     "conf_why": []
-    }
-   },
-   {
-    "rank": 13,
     "player_id": "00-0038120",
     "name": "Breece Hall",
     "pos": "RB",
@@ -2182,7 +2102,7 @@
      ],
      "need": 49.0,
      "recent_hits": 2,
-     "mu": 57.2,
+     "mu": 57.0,
      "def_rank": 15.0,
      "def_allowed": 90.1,
      "carry_share": 0.534,
@@ -2190,7 +2110,7 @@
      "rz_share": 0.335,
      "implied_total": 19.8,
      "spread": -3.0,
-     "wind": 10.0,
+     "wind": 11.0,
      "td_rate": 0.375,
      "role": {
       "kind": "rush",
@@ -2200,11 +2120,91 @@
       "ypc": 3.98,
       "def": 0.99,
       "role_mu": 54.1,
-      "model_mu": 57.2
+      "model_mu": 57.0
      },
      "range": [
       33.0,
-      79.0
+      78.0
+     ],
+     "new_role": false,
+     "qb_ctx": false,
+     "conf": "high",
+     "conf_why": []
+    }
+   },
+   {
+    "rank": 13,
+    "player_id": "00-0039894",
+    "name": "Xavier Worthy",
+    "pos": "WR",
+    "team": "KC",
+    "opp": "CIN",
+    "market": "rec_yds",
+    "line": 20.5,
+    "label": "리시빙 20.5야드 이상",
+    "prob": 55.5,
+    "status": "Active",
+    "game_id": "2026_14_KC_CIN",
+    "odds": -114.0,
+    "implied": 53.3,
+    "edge": 2.3,
+    "model_prob": 58.0,
+    "market_prob": 51.0,
+    "check": false,
+    "detail": {
+     "recent": [
+      {
+       "wk": 9,
+       "opp": "NYJ",
+       "val": 48.0
+      },
+      {
+       "wk": 10,
+       "opp": "ATL",
+       "val": 0.0
+      },
+      {
+       "wk": 11,
+       "opp": "ARI",
+       "val": 38.0
+      },
+      {
+       "wk": 12,
+       "opp": "BUF",
+       "val": 0.0
+      },
+      {
+       "wk": 13,
+       "opp": "LA",
+       "val": 55.0
+      }
+     ],
+     "need": 21.0,
+     "recent_hits": 3,
+     "mu": 31.5,
+     "def_rank": 15.0,
+     "def_allowed": 142.6,
+     "carry_share": 0.002,
+     "tgt_share": 0.136,
+     "rz_share": 0.03,
+     "implied_total": 25.5,
+     "spread": 2.5,
+     "wind": 6.0,
+     "td_rate": 0.125,
+     "role": {
+      "kind": "rec",
+      "team_pass": 35.6,
+      "share": 0.136,
+      "exp_tgt": 4.6,
+      "ypt": 7.06,
+      "catch": 0.61,
+      "def": 1.03,
+      "role_mu": 33.3,
+      "model_mu": 31.5
+     },
+     "range": [
+      11.0,
+      45.0
      ],
      "new_role": false,
      "qb_ctx": false,
@@ -2214,6 +2214,86 @@
    },
    {
     "rank": 14,
+    "player_id": "00-0039901",
+    "name": "Keon Coleman",
+    "pos": "WR",
+    "team": "BUF",
+    "opp": "GB",
+    "market": "rec_yds",
+    "line": 14.5,
+    "label": "리시빙 14.5야드 이상",
+    "prob": 55.5,
+    "status": "Active",
+    "game_id": "2026_14_BUF_GB",
+    "odds": -114.0,
+    "implied": 53.3,
+    "edge": 2.3,
+    "model_prob": 58.0,
+    "market_prob": 51.0,
+    "check": false,
+    "detail": {
+     "recent": [
+      {
+       "wk": 8,
+       "opp": "BAL",
+       "val": 4.0
+      },
+      {
+       "wk": 9,
+       "opp": "MIN",
+       "val": 17.0
+      },
+      {
+       "wk": 10,
+       "opp": "NYJ",
+       "val": 11.0
+      },
+      {
+       "wk": 11,
+       "opp": "MIA",
+       "val": 17.0
+      },
+      {
+       "wk": 12,
+       "opp": "KC",
+       "val": 0.0
+      }
+     ],
+     "need": 15.0,
+     "recent_hits": 2,
+     "mu": 25.0,
+     "def_rank": 14.0,
+     "def_allowed": 144.1,
+     "carry_share": 0.0,
+     "tgt_share": 0.119,
+     "rz_share": 0.047,
+     "implied_total": 26.5,
+     "spread": 2.5,
+     "wind": 4.0,
+     "td_rate": 0.312,
+     "role": {
+      "kind": "rec",
+      "team_pass": 29.9,
+      "share": 0.119,
+      "exp_tgt": 3.4,
+      "ypt": 8.14,
+      "catch": 0.62,
+      "def": 0.9,
+      "role_mu": 24.7,
+      "model_mu": 25.0
+     },
+     "range": [
+      7.0,
+      39.0
+     ],
+     "new_role": false,
+     "qb_ctx": false,
+     "conf": "high",
+     "conf_why": []
+    }
+   },
+   {
+    "rank": 15,
     "player_id": "00-0041116",
     "name": "Jack Endries",
     "pos": "TE",
@@ -2227,7 +2307,7 @@
     "game_id": "2026_14_KC_CIN",
     "odds": -114.0,
     "implied": 53.3,
-    "edge": 2.3,
+    "edge": 2.2,
     "model_prob": 58.0,
     "market_prob": 51.0,
     "check": false,
@@ -2261,7 +2341,7 @@
      ],
      "need": 11.0,
      "recent_hits": 2,
-     "mu": 19.0,
+     "mu": 18.9,
      "def_rank": 19.0,
      "def_allowed": 51.0,
      "carry_share": 0.0,
@@ -2269,7 +2349,7 @@
      "rz_share": 0.03,
      "implied_total": 23.0,
      "spread": -2.5,
-     "wind": 5.0,
+     "wind": 6.0,
      "td_rate": 0.143,
      "role": {
       "kind": "rec",
@@ -2280,91 +2360,11 @@
       "catch": 0.75,
       "def": 0.92,
       "role_mu": 18.7,
-      "model_mu": 19.0
+      "model_mu": 18.9
      },
      "range": [
       4.0,
       28.0
-     ],
-     "new_role": false,
-     "qb_ctx": false,
-     "conf": "high",
-     "conf_why": []
-    }
-   },
-   {
-    "rank": 15,
-    "player_id": "00-0040129",
-    "name": "Emeka Egbuka",
-    "pos": "WR",
-    "team": "TB",
-    "opp": "BAL",
-    "market": "rec_yds",
-    "line": 43.5,
-    "label": "리시빙 43.5야드 이상",
-    "prob": 55.5,
-    "status": "Active",
-    "game_id": "2026_14_TB_BAL",
-    "odds": -114.0,
-    "implied": 53.3,
-    "edge": 2.2,
-    "model_prob": 57.9,
-    "market_prob": 51.0,
-    "check": false,
-    "detail": {
-     "recent": [
-      {
-       "wk": 6,
-       "opp": "PIT",
-       "val": 48.0
-      },
-      {
-       "wk": 9,
-       "opp": "CHI",
-       "val": 38.0
-      },
-      {
-       "wk": 11,
-       "opp": "DET",
-       "val": 18.0
-      },
-      {
-       "wk": 12,
-       "opp": "CAR",
-       "val": 74.0
-      },
-      {
-       "wk": 13,
-       "opp": "LAC",
-       "val": 57.0
-      }
-     ],
-     "need": 44.0,
-     "recent_hits": 3,
-     "mu": 54.1,
-     "def_rank": 8.0,
-     "def_allowed": 162.0,
-     "carry_share": 0.007,
-     "tgt_share": 0.232,
-     "rz_share": 0.246,
-     "implied_total": 20.5,
-     "spread": -2.5,
-     "wind": 9.0,
-     "td_rate": 0.25,
-     "role": {
-      "kind": "rec",
-      "team_pass": 26.1,
-      "share": 0.232,
-      "exp_tgt": 5.8,
-      "ypt": 6.16,
-      "catch": 0.57,
-      "def": 1.19,
-      "role_mu": 42.3,
-      "model_mu": 54.1
-     },
-     "range": [
-      28.0,
-      78.0
      ],
      "new_role": false,
      "qb_ctx": false,
@@ -2587,13 +2587,13 @@
     "market": "td",
     "line": null,
     "label": "애니타임 터치다운",
-    "prob": 58.1,
+    "prob": 57.3,
     "status": "Active",
     "game_id": "2026_14_BUF_GB",
     "odds": -150.0,
     "implied": 60.0,
-    "edge": -1.9,
-    "model_prob": 60.6,
+    "edge": -2.7,
+    "model_prob": 59.3,
     "market_prob": 53.6,
     "check": false,
     "detail": {
@@ -2634,7 +2634,7 @@
      "rz_share": 0.413,
      "implied_total": 26.5,
      "spread": 2.5,
-     "wind": 9.0,
+     "wind": 4.0,
      "td_rate": 0.688,
      "role": null,
      "range": null,
@@ -2654,13 +2654,13 @@
     "market": "td",
     "line": null,
     "label": "애니타임 터치다운",
-    "prob": 54.1,
+    "prob": 54.4,
     "status": "Active",
     "game_id": "2026_14_KC_CIN",
     "odds": -195.0,
     "implied": 66.1,
-    "edge": -12.0,
-    "model_prob": 51.5,
+    "edge": -11.7,
+    "model_prob": 51.9,
     "market_prob": 59.0,
     "check": false,
     "detail": {
@@ -2701,7 +2701,7 @@
      "rz_share": 0.603,
      "implied_total": 25.5,
      "spread": 2.5,
-     "wind": 5.0,
+     "wind": 6.0,
      "td_rate": 0.562,
      "role": null,
      "range": null,
@@ -2768,7 +2768,7 @@
      "rz_share": 0.348,
      "implied_total": 22.8,
      "spread": 3.0,
-     "wind": 10.0,
+     "wind": 11.0,
      "td_rate": 0.556,
      "role": null,
      "range": null,
@@ -2835,7 +2835,7 @@
      "rz_share": 0.47,
      "implied_total": 28.0,
      "spread": 15.5,
-     "wind": 15.0,
+     "wind": 16.0,
      "td_rate": 0.562,
      "role": null,
      "range": null,
@@ -2991,13 +2991,13 @@
     "market": "td",
     "line": null,
     "label": "애니타임 터치다운",
-    "prob": 50.1,
+    "prob": 50.7,
     "status": "Active",
     "game_id": "2026_14_NYG_SEA",
     "odds": -145.0,
     "implied": 59.2,
-    "edge": -9.0,
-    "model_prob": 48.7,
+    "edge": -8.5,
+    "model_prob": 49.6,
     "market_prob": 52.8,
     "check": false,
     "detail": {
@@ -3038,7 +3038,7 @@
      "rz_share": 0.318,
      "implied_total": 24.5,
      "spread": 9.5,
-     "wind": 3.0,
+     "wind": 4.0,
      "td_rate": 0.438,
      "role": null,
      "range": null,
@@ -3107,7 +3107,7 @@
      "rz_share": 0.56,
      "implied_total": 23.0,
      "spread": 2.5,
-     "wind": 9.0,
+     "wind": 10.0,
      "td_rate": 0.625,
      "role": null,
      "range": null,
@@ -3129,13 +3129,13 @@
     "market": "td",
     "line": null,
     "label": "애니타임 터치다운",
-    "prob": 46.5,
+    "prob": 46.4,
     "status": "",
     "game_id": "2026_14_IND_PHI",
     "odds": -110.0,
     "implied": 52.4,
-    "edge": -5.9,
-    "model_prob": 46.3,
+    "edge": -6.0,
+    "model_prob": 46.2,
     "market_prob": 46.8,
     "check": false,
     "detail": {
@@ -3176,7 +3176,7 @@
      "rz_share": 0.521,
      "implied_total": 22.8,
      "spread": 3.0,
-     "wind": 8.0,
+     "wind": 9.0,
      "td_rate": 0.5,
      "role": null,
      "range": null,
@@ -3198,13 +3198,13 @@
     "market": "td",
     "line": null,
     "label": "애니타임 터치다운",
-    "prob": 45.3,
+    "prob": 45.2,
     "status": "Active",
     "game_id": "2026_14_NYG_SEA",
     "odds": -115.0,
     "implied": 53.5,
-    "edge": -8.2,
-    "model_prob": 44.0,
+    "edge": -8.3,
+    "model_prob": 43.9,
     "market_prob": 47.8,
     "check": false,
     "detail": {
@@ -3245,7 +3245,7 @@
      "rz_share": 0.074,
      "implied_total": 24.5,
      "spread": 9.5,
-     "wind": 3.0,
+     "wind": 4.0,
      "td_rate": 0.625,
      "role": null,
      "range": null,
@@ -3314,7 +3314,7 @@
      "rz_share": 0.467,
      "implied_total": 20.5,
      "spread": -2.5,
-     "wind": 9.0,
+     "wind": 10.0,
      "td_rate": 0.5,
      "role": null,
      "range": null,
@@ -3442,7 +3442,7 @@
      ],
      "need": 10.0,
      "recent_hits": 4,
-     "mu": 54.4,
+     "mu": 54.5,
      "def_rank": 11.0,
      "def_allowed": 92.0,
      "carry_share": 0.385,
@@ -3450,7 +3450,7 @@
      "rz_share": 0.276,
      "implied_total": 25.5,
      "spread": 2.5,
-     "wind": 5.0,
+     "wind": 6.0,
      "td_rate": 0.385,
      "role": {
       "kind": "rush",
@@ -3460,7 +3460,7 @@
       "ypc": 4.32,
       "def": 1.02,
       "role_mu": 46.8,
-      "model_mu": 54.4
+      "model_mu": 54.5
      },
      "range": [
       32.0,
@@ -3531,7 +3531,7 @@
      "rz_share": 0.521,
      "implied_total": 22.8,
      "spread": 3.0,
-     "wind": 8.0,
+     "wind": 9.0,
      "td_rate": 0.5,
      "role": {
       "kind": "rec",
@@ -3566,13 +3566,13 @@
     "market": "rush_yds",
     "line": 6.5,
     "label": "러싱 6.5야드 이상",
-    "prob": 70.9,
+    "prob": 70.8,
     "status": "Active",
     "game_id": "2026_14_BUF_GB",
     "odds": -114.0,
     "implied": 53.3,
     "edge": 17.6,
-    "model_prob": 81.6,
+    "model_prob": 81.5,
     "market_prob": 51.0,
     "check": true,
     "detail": {
@@ -3605,7 +3605,7 @@
      ],
      "need": 7.0,
      "recent_hits": 4,
-     "mu": 32.4,
+     "mu": 32.3,
      "def_rank": 23.0,
      "def_allowed": 74.6,
      "carry_share": 0.338,
@@ -3613,7 +3613,7 @@
      "rz_share": 0.157,
      "implied_total": 24.0,
      "spread": -2.5,
-     "wind": 9.0,
+     "wind": 4.0,
      "td_rate": 0.062,
      "role": {
       "kind": "rush",
@@ -3623,7 +3623,7 @@
       "ypc": 3.72,
       "def": 0.99,
       "role_mu": 26.6,
-      "model_mu": 32.4
+      "model_mu": 32.3
      },
      "range": [
       10.0,
@@ -3648,13 +3648,13 @@
     "market": "rush_yds",
     "line": 42.5,
     "label": "러싱 42.5야드 이상",
-    "prob": 31.6,
+    "prob": 31.8,
     "status": "Active",
     "game_id": "2026_14_IND_PHI",
     "odds": -114.0,
     "implied": 53.3,
-    "edge": -21.7,
-    "model_prob": 21.1,
+    "edge": -21.5,
+    "model_prob": 21.5,
     "market_prob": 51.0,
     "check": true,
     "detail": {
@@ -3687,7 +3687,7 @@
      ],
      "need": 43.0,
      "recent_hits": 1,
-     "mu": 24.8,
+     "mu": 25.0,
      "def_rank": 7.0,
      "def_allowed": 19.1,
      "carry_share": 0.188,
@@ -3695,7 +3695,7 @@
      "rz_share": 0.219,
      "implied_total": 19.8,
      "spread": -3.0,
-     "wind": 8.0,
+     "wind": 9.0,
      "td_rate": 0.375,
      "role": {
       "kind": "rush",
@@ -3705,7 +3705,7 @@
       "ypc": 4.98,
       "def": 0.95,
       "role_mu": 23.8,
-      "model_mu": 24.8
+      "model_mu": 25.0
      },
      "range": [
       6.0,
@@ -3777,7 +3777,7 @@
      "rz_share": 0.006,
      "implied_total": 19.8,
      "spread": -3.0,
-     "wind": 10.0,
+     "wind": 11.0,
      "td_rate": 0.0,
      "role": {
       "kind": "rush",
@@ -3858,7 +3858,7 @@
      "rz_share": 0.416,
      "implied_total": 19.8,
      "spread": -3.0,
-     "wind": 8.0,
+     "wind": 9.0,
      "td_rate": 0.5,
      "role": {
       "kind": "rush",
@@ -3893,13 +3893,13 @@
     "market": "rush_yds",
     "line": 61.5,
     "label": "러싱 61.5야드 이상",
-    "prob": 33.8,
+    "prob": 33.7,
     "status": "Active",
     "game_id": "2026_14_CHI_MIA",
     "odds": -114.0,
     "implied": 53.3,
-    "edge": -19.5,
-    "model_prob": 24.6,
+    "edge": -19.6,
+    "model_prob": 24.4,
     "market_prob": 51.0,
     "check": true,
     "detail": {
@@ -3932,7 +3932,7 @@
      ],
      "need": 62.0,
      "recent_hits": 1,
-     "mu": 42.2,
+     "mu": 42.0,
      "def_rank": 6.0,
      "def_allowed": 111.5,
      "carry_share": 0.361,
@@ -3940,7 +3940,7 @@
      "rz_share": 0.288,
      "implied_total": 28.0,
      "spread": 15.5,
-     "wind": 15.0,
+     "wind": 16.0,
      "td_rate": 0.312,
      "role": {
       "kind": "rush",
@@ -3950,7 +3950,7 @@
       "ypc": 4.4,
       "def": 1.03,
       "role_mu": 56.3,
-      "model_mu": 42.2
+      "model_mu": 42.0
      },
      "range": [
       17.0,
@@ -4021,7 +4021,7 @@
      "rz_share": 0.001,
      "implied_total": 16.2,
      "spread": -3.0,
-     "wind": 7.0,
+     "wind": 10.0,
      "td_rate": 0.0,
      "role": {
       "kind": "rush",
@@ -4138,13 +4138,13 @@
     "market": "rec_yds",
     "line": 62.5,
     "label": "리시빙 62.5야드 이상",
-    "prob": 34.6,
+    "prob": 34.9,
     "status": "Active",
     "game_id": "2026_14_NYG_SEA",
     "odds": -114.0,
     "implied": 53.3,
-    "edge": -18.7,
-    "model_prob": 25.8,
+    "edge": -18.3,
+    "model_prob": 26.3,
     "market_prob": 51.0,
     "check": true,
     "detail": {
@@ -4177,7 +4177,7 @@
      ],
      "need": 63.0,
      "recent_hits": 1,
-     "mu": 43.2,
+     "mu": 43.6,
      "def_rank": 28.0,
      "def_allowed": 104.4,
      "carry_share": 0.0,
@@ -4185,7 +4185,7 @@
      "rz_share": 0.085,
      "implied_total": 15.0,
      "spread": -9.5,
-     "wind": 3.0,
+     "wind": 4.0,
      "td_rate": 0.25,
      "role": {
       "kind": "rec",
@@ -4196,11 +4196,11 @@
       "catch": 0.62,
       "def": 0.84,
       "role_mu": 55.6,
-      "model_mu": 43.2
+      "model_mu": 43.6
      },
      "range": [
       18.0,
-      63.0
+      64.0
      ],
      "new_role": false,
      "qb_ctx": false,
@@ -4267,7 +4267,7 @@
      "rz_share": 0.179,
      "implied_total": 19.2,
      "spread": 3.0,
-     "wind": 7.0,
+     "wind": 10.0,
      "td_rate": 0.071,
      "role": {
       "kind": "rush",
@@ -4383,13 +4383,13 @@
     "market": "rec_yds",
     "line": 99.5,
     "label": "리시빙 99.5야드 이상",
-    "prob": 36.4,
+    "prob": 36.3,
     "status": "Active",
     "game_id": "2026_14_NYG_SEA",
     "odds": -114.0,
     "implied": 53.3,
-    "edge": -16.9,
-    "model_prob": 28.5,
+    "edge": -17.0,
+    "model_prob": 28.3,
     "market_prob": 51.0,
     "check": true,
     "detail": {
@@ -4422,7 +4422,7 @@
      ],
      "need": 100.0,
      "recent_hits": 3,
-     "mu": 79.1,
+     "mu": 78.8,
      "def_rank": 19.0,
      "def_allowed": 136.0,
      "carry_share": 0.005,
@@ -4430,7 +4430,7 @@
      "rz_share": 0.074,
      "implied_total": 24.5,
      "spread": 9.5,
-     "wind": 3.0,
+     "wind": 4.0,
      "td_rate": 0.625,
      "role": {
       "kind": "rec",
@@ -4441,7 +4441,7 @@
       "catch": 0.7,
       "def": 0.93,
       "role_mu": 81.3,
-      "model_mu": 76.9
+      "model_mu": 76.3
      },
      "range": [
       42.0,
@@ -4457,87 +4457,6 @@
    },
    {
     "rank": 14,
-    "player_id": "00-0039165",
-    "name": "Zach Charbonnet",
-    "pos": "RB",
-    "team": "SEA",
-    "opp": "NYG",
-    "market": "rush_yds",
-    "line": 72.5,
-    "label": "러싱 72.5야드 이상",
-    "prob": 36.5,
-    "status": "Active",
-    "game_id": "2026_14_NYG_SEA",
-    "odds": -114.0,
-    "implied": 53.3,
-    "edge": -16.7,
-    "model_prob": 28.8,
-    "market_prob": 51.0,
-    "check": true,
-    "detail": {
-     "recent": [
-      {
-       "wk": 8,
-       "opp": "CHI",
-       "val": 23.0
-      },
-      {
-       "wk": 9,
-       "opp": "ARI",
-       "val": 77.0
-      },
-      {
-       "wk": 10,
-       "opp": "LV",
-       "val": 94.0
-      },
-      {
-       "wk": 12,
-       "opp": "SF",
-       "val": 58.0
-      },
-      {
-       "wk": 13,
-       "opp": "DAL",
-       "val": 111.0
-      }
-     ],
-     "need": 73.0,
-     "recent_hits": 3,
-     "mu": 55.3,
-     "def_rank": 12.0,
-     "def_allowed": 91.1,
-     "carry_share": 0.473,
-     "tgt_share": 0.09,
-     "rz_share": 0.318,
-     "implied_total": 24.5,
-     "spread": 9.5,
-     "wind": 3.0,
-     "td_rate": 0.438,
-     "role": {
-      "kind": "rush",
-      "team_car": 36.9,
-      "share": 0.473,
-      "exp_car": 17.5,
-      "ypc": 4.55,
-      "def": 1.01,
-      "role_mu": 80.5,
-      "model_mu": 55.3
-     },
-     "range": [
-      32.0,
-      76.0
-     ],
-     "new_role": false,
-     "qb_ctx": true,
-     "conf": "low",
-     "conf_why": [
-      "market"
-     ]
-    }
-   },
-   {
-    "rank": 15,
     "player_id": "00-0039150",
     "name": "Bryce Young",
     "pos": "QB",
@@ -4616,6 +4535,87 @@
       "market"
      ]
     }
+   },
+   {
+    "rank": 15,
+    "player_id": "00-0039165",
+    "name": "Zach Charbonnet",
+    "pos": "RB",
+    "team": "SEA",
+    "opp": "NYG",
+    "market": "rush_yds",
+    "line": 72.5,
+    "label": "러싱 72.5야드 이상",
+    "prob": 36.7,
+    "status": "Active",
+    "game_id": "2026_14_NYG_SEA",
+    "odds": -114.0,
+    "implied": 53.3,
+    "edge": -16.6,
+    "model_prob": 29.0,
+    "market_prob": 51.0,
+    "check": true,
+    "detail": {
+     "recent": [
+      {
+       "wk": 8,
+       "opp": "CHI",
+       "val": 23.0
+      },
+      {
+       "wk": 9,
+       "opp": "ARI",
+       "val": 77.0
+      },
+      {
+       "wk": 10,
+       "opp": "LV",
+       "val": 94.0
+      },
+      {
+       "wk": 12,
+       "opp": "SF",
+       "val": 58.0
+      },
+      {
+       "wk": 13,
+       "opp": "DAL",
+       "val": 111.0
+      }
+     ],
+     "need": 73.0,
+     "recent_hits": 3,
+     "mu": 55.7,
+     "def_rank": 12.0,
+     "def_allowed": 91.1,
+     "carry_share": 0.473,
+     "tgt_share": 0.09,
+     "rz_share": 0.318,
+     "implied_total": 24.5,
+     "spread": 9.5,
+     "wind": 4.0,
+     "td_rate": 0.438,
+     "role": {
+      "kind": "rush",
+      "team_car": 36.9,
+      "share": 0.473,
+      "exp_car": 17.5,
+      "ypc": 4.55,
+      "def": 1.01,
+      "role_mu": 80.5,
+      "model_mu": 55.7
+     },
+     "range": [
+      32.0,
+      77.0
+     ],
+     "new_role": false,
+     "qb_ctx": true,
+     "conf": "low",
+     "conf_why": [
+      "market"
+     ]
+    }
    }
   ]
  },
@@ -4635,8 +4635,8 @@
    },
    "weather": {
     "temp_f": 55,
-    "wind_mph": 9,
-    "precip_pct": 0
+    "wind_mph": 10,
+    "precip_pct": 2
    },
    "notes": [
     {
@@ -4879,7 +4879,7 @@
         "label": "리시빙 80.5야드 이상",
         "market": "rec_yds",
         "prob_out": 53.3,
-        "prob_play": 47.9
+        "prob_play": 47.7
        },
        {
         "label": "애니타임 터치다운",
@@ -4888,8 +4888,8 @@
         "prob_play": 27.7
        }
       ],
-      "mu_play": 85.2,
-      "mu_out": 98.6,
+      "mu_play": 84.9,
+      "mu_out": 98.5,
       "stat": "rec_yds"
      }
     }
@@ -5131,7 +5131,7 @@
       "rz_share": 0.246,
       "implied_total": 20.5,
       "spread": -2.5,
-      "wind": 9.0,
+      "wind": 10.0,
       "td_rate": 0.25,
       "role": {
        "kind": "recs",
@@ -5211,7 +5211,7 @@
       "rz_share": 0.03,
       "implied_total": 20.5,
       "spread": -2.5,
-      "wind": 9.0,
+      "wind": 10.0,
       "td_rate": 0.062,
       "role": {
        "kind": "recs",
@@ -5283,7 +5283,7 @@
       ],
       "need": 200.0,
       "recent_hits": 4,
-      "mu": 204.9,
+      "mu": 205.2,
       "def_rank": 11.0,
       "def_allowed": 244.4,
       "carry_share": 0.128,
@@ -5291,7 +5291,7 @@
       "rz_share": 0.048,
       "implied_total": 23.0,
       "spread": 2.5,
-      "wind": 9.0,
+      "wind": 10.0,
       "td_rate": 0.062,
       "role": null,
       "range": [
@@ -5361,7 +5361,7 @@
       "rz_share": 0.014,
       "implied_total": 20.5,
       "spread": -2.5,
-      "wind": 9.0,
+      "wind": 10.0,
       "td_rate": 0.312,
       "role": {
        "kind": "rec",
@@ -5441,7 +5441,7 @@
       "rz_share": 0.069,
       "implied_total": 23.0,
       "spread": 2.5,
-      "wind": 9.0,
+      "wind": 10.0,
       "td_rate": 0.062,
       "role": {
        "kind": "recs",
@@ -5523,7 +5523,7 @@
       "rz_share": 0.065,
       "implied_total": 23.0,
       "spread": 2.5,
-      "wind": 9.0,
+      "wind": 10.0,
       "td_rate": 0.25,
       "role": {
        "kind": "recs",
@@ -5558,7 +5558,7 @@
      "market": "pass_yds",
      "line": 199.5,
      "label": "패싱 200야드 이상",
-     "prob": 57.7,
+     "prob": 55.7,
      "status": "Active",
      "game_id": "2026_14_TB_BAL",
      "odds": null,
@@ -5597,7 +5597,7 @@
       ],
       "need": 200.0,
       "recent_hits": 3,
-      "mu": 202.6,
+      "mu": 201.7,
       "def_rank": 8.0,
       "def_allowed": 248.8,
       "carry_share": 0.13,
@@ -5605,12 +5605,12 @@
       "rz_share": 0.05,
       "implied_total": 20.5,
       "spread": -2.5,
-      "wind": 9.0,
+      "wind": 10.0,
       "td_rate": 0.125,
       "role": null,
       "range": [
-       164.0,
-       263.0
+       162.0,
+       262.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -5675,7 +5675,7 @@
       "rz_share": 0.246,
       "implied_total": 20.5,
       "spread": -2.5,
-      "wind": 9.0,
+      "wind": 10.0,
       "td_rate": 0.25,
       "role": {
        "kind": "rec",
@@ -5755,7 +5755,7 @@
       "rz_share": 0.055,
       "implied_total": 23.0,
       "spread": 2.5,
-      "wind": 9.0,
+      "wind": 10.0,
       "td_rate": 0.5,
       "role": {
        "kind": "recs",
@@ -5837,7 +5837,7 @@
       "rz_share": 0.11,
       "implied_total": 23.0,
       "spread": 2.5,
-      "wind": 9.0,
+      "wind": 10.0,
       "td_rate": 0.0,
       "role": {
        "kind": "rec",
@@ -5920,7 +5920,7 @@
       "rz_share": 0.009,
       "implied_total": 23.0,
       "spread": 2.5,
-      "wind": 9.0,
+      "wind": 10.0,
       "td_rate": 0.111,
       "role": {
        "kind": "rec",
@@ -6002,7 +6002,7 @@
       "rz_share": 0.03,
       "implied_total": 20.5,
       "spread": -2.5,
-      "wind": 9.0,
+      "wind": 10.0,
       "td_rate": 0.062,
       "role": {
        "kind": "rec",
@@ -6082,7 +6082,7 @@
       "rz_share": 0.032,
       "implied_total": 23.0,
       "spread": 2.5,
-      "wind": 9.0,
+      "wind": 10.0,
       "td_rate": 0.1,
       "role": {
        "kind": "rec",
@@ -6165,7 +6165,7 @@
       "rz_share": 0.065,
       "implied_total": 23.0,
       "spread": 2.5,
-      "wind": 9.0,
+      "wind": 10.0,
       "td_rate": 0.25,
       "role": {
        "kind": "rush",
@@ -6238,7 +6238,7 @@
       ],
       "need": 61.0,
       "recent_hits": 2,
-      "mu": 78.7,
+      "mu": 78.8,
       "def_rank": 20.0,
       "def_allowed": 86.5,
       "carry_share": 0.617,
@@ -6246,7 +6246,7 @@
       "rz_share": 0.56,
       "implied_total": 23.0,
       "spread": 2.5,
-      "wind": 9.0,
+      "wind": 10.0,
       "td_rate": 0.625,
       "role": {
        "kind": "rush",
@@ -6256,7 +6256,7 @@
        "ypc": 4.71,
        "def": 1.01,
        "role_mu": 76.8,
-       "model_mu": 78.7
+       "model_mu": 78.8
       },
       "range": [
        43.0,
@@ -6329,7 +6329,7 @@
       "rz_share": 0.014,
       "implied_total": 20.5,
       "spread": -2.5,
-      "wind": 9.0,
+      "wind": 10.0,
       "td_rate": 0.312,
       "role": {
        "kind": "rec",
@@ -6409,7 +6409,7 @@
       "rz_share": 0.246,
       "implied_total": 20.5,
       "spread": -2.5,
-      "wind": 9.0,
+      "wind": 10.0,
       "td_rate": 0.25,
       "role": {
        "kind": "rec",
@@ -6489,7 +6489,7 @@
       "rz_share": 0.009,
       "implied_total": 23.0,
       "spread": 2.5,
-      "wind": 9.0,
+      "wind": 10.0,
       "td_rate": 0.111,
       "role": {
        "kind": "rec",
@@ -6571,7 +6571,7 @@
       "rz_share": 0.03,
       "implied_total": 20.5,
       "spread": -2.5,
-      "wind": 9.0,
+      "wind": 10.0,
       "td_rate": 0.062,
       "role": {
        "kind": "rec",
@@ -6651,7 +6651,7 @@
       "rz_share": 0.032,
       "implied_total": 23.0,
       "spread": 2.5,
-      "wind": 9.0,
+      "wind": 10.0,
       "td_rate": 0.1,
       "role": {
        "kind": "rec",
@@ -6734,7 +6734,7 @@
       "rz_share": 0.065,
       "implied_total": 23.0,
       "spread": 2.5,
-      "wind": 9.0,
+      "wind": 10.0,
       "td_rate": 0.25,
       "role": {
        "kind": "rush",
@@ -6807,7 +6807,7 @@
       ],
       "need": 61.0,
       "recent_hits": 2,
-      "mu": 78.7,
+      "mu": 78.8,
       "def_rank": 20.0,
       "def_allowed": 86.5,
       "carry_share": 0.617,
@@ -6815,7 +6815,7 @@
       "rz_share": 0.56,
       "implied_total": 23.0,
       "spread": 2.5,
-      "wind": 9.0,
+      "wind": 10.0,
       "td_rate": 0.625,
       "role": {
        "kind": "rush",
@@ -6825,7 +6825,7 @@
        "ypc": 4.71,
        "def": 1.01,
        "role_mu": 76.8,
-       "model_mu": 78.7
+       "model_mu": 78.8
       },
       "range": [
        43.0,
@@ -6854,8 +6854,8 @@
      "game_id": "2026_14_TB_BAL",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": 0.1,
-     "model_prob": 54.6,
+     "edge": 0.0,
+     "model_prob": 54.5,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -6888,7 +6888,7 @@
       ],
       "need": 81.0,
       "recent_hits": 2,
-      "mu": 98.6,
+      "mu": 98.5,
       "def_rank": 4.0,
       "def_allowed": 167.9,
       "carry_share": 0.034,
@@ -6896,7 +6896,7 @@
       "rz_share": 0.055,
       "implied_total": 23.0,
       "spread": 2.5,
-      "wind": 9.0,
+      "wind": 10.0,
       "td_rate": 0.5,
       "role": {
        "kind": "rec",
@@ -6907,7 +6907,7 @@
        "catch": 0.7,
        "def": 1.07,
        "role_mu": 106.6,
-       "model_mu": 70.2
+       "model_mu": 69.6
       },
       "range": [
        52.0,
@@ -9064,9 +9064,9 @@
     "home": 19.2
    },
    "weather": {
-    "temp_f": 43,
-    "wind_mph": 7,
-    "precip_pct": 70
+    "temp_f": 46,
+    "wind_mph": 10,
+    "precip_pct": 17
    },
    "notes": [
     {
@@ -9111,11 +9111,11 @@
       },
       {
        "label": "리시빙 21.5야드 이상",
-       "prob": 62.1
+       "prob": 62.0
       },
       {
        "label": "애니타임 터치다운",
-       "prob": 14.1
+       "prob": 13.6
       }
      ],
      "effects": [
@@ -9127,15 +9127,6 @@
        "line": 4.5,
        "prob_play": 61.6,
        "prob_out": 66.9
-      },
-      {
-       "player_id": "00-0038542",
-       "name": "Bijan Robinson",
-       "label": "리셉션 4개 이상",
-       "market": "receptions",
-       "line": 3.5,
-       "prob_play": 61.6,
-       "prob_out": 66.7
       },
       {
        "player_id": "00-0038542",
@@ -9161,8 +9152,17 @@
        "label": "리시빙 21.5야드 이상",
        "market": "rec_yds",
        "line": 21.5,
-       "prob_play": 50.7,
+       "prob_play": 50.6,
        "prob_out": 54.5
+      },
+      {
+       "player_id": "00-0038542",
+       "name": "Bijan Robinson",
+       "label": "리셉션 4개 이상",
+       "market": "receptions",
+       "line": 3.5,
+       "prob_play": 61.6,
+       "prob_out": 63.7
       },
       {
        "player_id": "00-0037238",
@@ -9247,7 +9247,7 @@
        "label": "러싱 48.5야드 이상",
        "market": "rush_yds",
        "line": 48.5,
-       "prob_play": 26.7,
+       "prob_play": 26.5,
        "prob_out": 44.8
       },
       {
@@ -9265,8 +9265,8 @@
        "label": "애니타임 터치다운",
        "market": "td",
        "line": null,
-       "prob_play": 23.1,
-       "prob_out": 30.2
+       "prob_play": 23.6,
+       "prob_out": 31.1
       },
       {
        "player_id": "00-0040466",
@@ -9274,8 +9274,8 @@
        "label": "애니타임 터치다운",
        "market": "td",
        "line": null,
-       "prob_play": 16.8,
-       "prob_out": 23.3
+       "prob_play": 17.1,
+       "prob_out": 23.8
       },
       {
        "player_id": "00-0041547",
@@ -9283,8 +9283,8 @@
        "label": "리시빙 34.5야드 이상",
        "market": "rec_yds",
        "line": 34.5,
-       "prob_play": 52.1,
-       "prob_out": 58.3
+       "prob_play": 51.9,
+       "prob_out": 58.2
       },
       {
        "player_id": "00-0040663",
@@ -9293,7 +9293,7 @@
        "market": "receptions",
        "line": 4.5,
        "prob_play": 55.9,
-       "prob_out": 58.9
+       "prob_out": 58.8
       }
      ],
      "replacement": {
@@ -9344,23 +9344,23 @@
         "label": "리시빙 17.5야드 이상",
         "market": "rec_yds",
         "prob_out": 54.5,
-        "prob_play": 51.7
+        "prob_play": 51.6
        },
        {
         "label": "러싱 48.5야드 이상",
         "market": "rush_yds",
         "prob_out": 44.8,
-        "prob_play": 26.7
+        "prob_play": 26.5
        },
        {
         "label": "애니타임 터치다운",
         "market": "td",
-        "prob_out": 30.2,
-        "prob_play": 23.1
+        "prob_out": 31.1,
+        "prob_play": 23.6
        }
       ],
-      "mu_play": 22.3,
-      "mu_out": 44.6,
+      "mu_play": 22.2,
+      "mu_out": 44.4,
       "stat": "rush_yds"
      }
     }
@@ -9608,7 +9608,7 @@
       "rz_share": 0.105,
       "implied_total": 16.2,
       "spread": -3.0,
-      "wind": 7.0,
+      "wind": 10.0,
       "td_rate": 0.312,
       "role": {
        "kind": "recs",
@@ -9692,7 +9692,7 @@
       "rz_share": 0.135,
       "implied_total": 16.2,
       "spread": -3.0,
-      "wind": 7.0,
+      "wind": 10.0,
       "td_rate": 0.188,
       "role": {
        "kind": "recs",
@@ -9775,7 +9775,7 @@
       "rz_share": 0.28,
       "implied_total": 16.2,
       "spread": -3.0,
-      "wind": 7.0,
+      "wind": 10.0,
       "td_rate": 0.562,
       "role": {
        "kind": "recs",
@@ -9786,7 +9786,7 @@
        "catch": 0.74,
        "def": 1.02,
        "role_mu": 5.1,
-       "model_mu": 3.3
+       "model_mu": 3.2
       },
       "range": [
        2.7,
@@ -9816,8 +9816,8 @@
      "game_id": "2026_14_ATL_CLE",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": 7.2,
-     "model_prob": 65.5,
+     "edge": 7.1,
+     "model_prob": 65.4,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -9850,7 +9850,7 @@
       ],
       "need": 41.0,
       "recent_hits": 5,
-      "mu": 60.3,
+      "mu": 60.2,
       "def_rank": 12.0,
       "def_allowed": 52.0,
       "carry_share": 0.009,
@@ -9858,7 +9858,7 @@
       "rz_share": 0.035,
       "implied_total": 19.2,
       "spread": 3.0,
-      "wind": 7.0,
+      "wind": 10.0,
       "td_rate": 0.375,
       "role": {
        "kind": "rec",
@@ -9869,11 +9869,11 @@
        "catch": 0.69,
        "def": 1.03,
        "role_mu": 60.4,
-       "model_mu": 56.3
+       "model_mu": 56.0
       },
       "range": [
        32.0,
-       80.0
+       79.0
       ],
       "new_role": true,
       "qb_ctx": true,
@@ -9893,7 +9893,7 @@
      "market": "receptions",
      "line": 4.5,
      "label": "리셉션 5개 이상",
-     "prob": 58.9,
+     "prob": 58.8,
      "status": "Active",
      "game_id": "2026_14_ATL_CLE",
      "odds": null,
@@ -9940,7 +9940,7 @@
       "rz_share": 0.035,
       "implied_total": 19.2,
       "spread": 3.0,
-      "wind": 7.0,
+      "wind": 10.0,
       "td_rate": 0.375,
       "role": {
        "kind": "recs",
@@ -9975,13 +9975,13 @@
      "market": "rec_yds",
      "line": 34.5,
      "label": "리시빙 34.5야드 이상",
-     "prob": 58.3,
+     "prob": 58.2,
      "status": "Active",
      "game_id": "2026_14_ATL_CLE",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": 5.0,
-     "model_prob": 62.2,
+     "edge": 4.9,
+     "model_prob": 62.0,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -10014,7 +10014,7 @@
       ],
       "need": 35.0,
       "recent_hits": 4,
-      "mu": 46.4,
+      "mu": 46.2,
       "def_rank": 20.0,
       "def_allowed": 134.9,
       "carry_share": 0.032,
@@ -10022,7 +10022,7 @@
       "rz_share": 0.066,
       "implied_total": 19.2,
       "spread": 3.0,
-      "wind": 7.0,
+      "wind": 10.0,
       "td_rate": 0.231,
       "role": {
        "kind": "rec",
@@ -10033,10 +10033,10 @@
        "catch": 0.64,
        "def": 1.09,
        "role_mu": 48.1,
-       "model_mu": 38.7
+       "model_mu": 38.1
       },
       "range": [
-       24.0,
+       23.0,
        67.0
       ],
       "new_role": true,
@@ -10062,7 +10062,7 @@
      "game_id": "2026_14_ATL_CLE",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": 1.3,
+     "edge": 1.2,
      "model_prob": 56.4,
      "market_prob": 51.0,
      "check": false,
@@ -10096,7 +10096,7 @@
       ],
       "need": 18.0,
       "recent_hits": 4,
-      "mu": 28.4,
+      "mu": 28.3,
       "def_rank": 4.0,
       "def_allowed": 43.9,
       "carry_share": 0.163,
@@ -10104,7 +10104,7 @@
       "rz_share": 0.009,
       "implied_total": 19.2,
       "spread": 3.0,
-      "wind": 7.0,
+      "wind": 10.0,
       "td_rate": 0.125,
       "role": {
        "kind": "rec",
@@ -10115,7 +10115,7 @@
        "catch": 0.74,
        "def": 1.18,
        "role_mu": 30.9,
-       "model_mu": 19.5
+       "model_mu": 19.3
       },
       "range": [
        8.0,
@@ -10139,13 +10139,13 @@
      "market": "rec_yds",
      "line": 33.5,
      "label": "리시빙 33.5야드 이상",
-     "prob": 51.9,
+     "prob": 51.8,
      "status": "Active",
      "game_id": "2026_14_ATL_CLE",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": -1.4,
-     "model_prob": 52.4,
+     "edge": -1.5,
+     "model_prob": 52.2,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -10178,7 +10178,7 @@
       ],
       "need": 34.0,
       "recent_hits": 2,
-      "mu": 40.3,
+      "mu": 40.2,
       "def_rank": 20.0,
       "def_allowed": 134.9,
       "carry_share": 0.0,
@@ -10186,7 +10186,7 @@
       "rz_share": 0.13,
       "implied_total": 19.2,
       "spread": 3.0,
-      "wind": 7.0,
+      "wind": 10.0,
       "td_rate": 0.25,
       "role": {
        "kind": "rec",
@@ -10197,7 +10197,7 @@
        "catch": 0.57,
        "def": 1.09,
        "role_mu": 40.9,
-       "model_mu": 36.1
+       "model_mu": 35.8
       },
       "range": [
        17.0,
@@ -10226,8 +10226,8 @@
      "game_id": "2026_14_ATL_CLE",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": -1.6,
-     "model_prob": 52.0,
+     "edge": -1.5,
+     "model_prob": 52.2,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -10268,7 +10268,7 @@
       "rz_share": 0.135,
       "implied_total": 16.2,
       "spread": -3.0,
-      "wind": 7.0,
+      "wind": 10.0,
       "td_rate": 0.188,
       "role": {
        "kind": "rec",
@@ -10279,7 +10279,7 @@
        "catch": 0.62,
        "def": 0.87,
        "role_mu": 84.1,
-       "model_mu": 42.9
+       "model_mu": 43.0
       },
       "range": [
        35.0,
@@ -10304,13 +10304,13 @@
      "market": "rec_yds",
      "line": 21.5,
      "label": "리시빙 21.5야드 이상",
-     "prob": 50.7,
+     "prob": 50.6,
      "status": "Active",
      "game_id": "2026_14_ATL_CLE",
      "odds": -114.0,
      "implied": 53.3,
      "edge": -2.6,
-     "model_prob": 50.5,
+     "model_prob": 50.4,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -10343,7 +10343,7 @@
       ],
       "need": 22.0,
       "recent_hits": 3,
-      "mu": 28.1,
+      "mu": 28.0,
       "def_rank": 21.0,
       "def_allowed": 133.2,
       "carry_share": 0.0,
@@ -10351,7 +10351,7 @@
       "rz_share": 0.014,
       "implied_total": 16.2,
       "spread": -3.0,
-      "wind": 7.0,
+      "wind": 10.0,
       "td_rate": 0.125,
       "role": {
        "kind": "rec",
@@ -10362,7 +10362,7 @@
        "catch": 0.52,
        "def": 0.87,
        "role_mu": 32.7,
-       "model_mu": 26.0
+       "model_mu": 25.8
       },
       "range": [
        8.0,
@@ -10393,8 +10393,8 @@
      "game_id": "2026_14_ATL_CLE",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": -3.1,
-     "model_prob": 49.7,
+     "edge": -3.0,
+     "model_prob": 49.8,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -10435,7 +10435,7 @@
       "rz_share": 0.28,
       "implied_total": 16.2,
       "spread": -3.0,
-      "wind": 7.0,
+      "wind": 10.0,
       "td_rate": 0.562,
       "role": {
        "kind": "rec",
@@ -10510,7 +10510,7 @@
       ],
       "need": 49.0,
       "recent_hits": 0,
-      "mu": 44.6,
+      "mu": 44.4,
       "def_rank": 1.0,
       "def_allowed": 134.6,
       "carry_share": 0.163,
@@ -10518,7 +10518,7 @@
       "rz_share": 0.009,
       "implied_total": 19.2,
       "spread": 3.0,
-      "wind": 7.0,
+      "wind": 10.0,
       "td_rate": 0.125,
       "role": {
        "kind": "rush",
@@ -10528,7 +10528,7 @@
        "ypc": 3.83,
        "def": 1.12,
        "role_mu": 44.4,
-       "model_mu": 22.3
+       "model_mu": 22.2
       },
       "range": [
        24.0,
@@ -10599,7 +10599,7 @@
       "rz_share": 0.048,
       "implied_total": 19.2,
       "spread": 3.0,
-      "wind": 7.0,
+      "wind": 10.0,
       "td_rate": 0.083,
       "role": {
        "kind": "rush",
@@ -10633,13 +10633,13 @@
      "market": "rush_yds",
      "line": 86.5,
      "label": "러싱 86.5야드 이상",
-     "prob": 42.4,
+     "prob": 42.2,
      "status": "",
      "game_id": "2026_14_ATL_CLE",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": -10.9,
-     "model_prob": 37.7,
+     "edge": -11.0,
+     "model_prob": 37.5,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -10672,7 +10672,7 @@
       ],
       "need": 87.0,
       "recent_hits": 2,
-      "mu": 85.4,
+      "mu": 85.2,
       "def_rank": 10.0,
       "def_allowed": 102.0,
       "carry_share": 0.719,
@@ -10680,7 +10680,7 @@
       "rz_share": 0.28,
       "implied_total": 16.2,
       "spread": -3.0,
-      "wind": 7.0,
+      "wind": 10.0,
       "td_rate": 0.562,
       "role": {
        "kind": "rush",
@@ -10690,11 +10690,11 @@
        "ypc": 4.98,
        "def": 1.03,
        "role_mu": 93.0,
-       "model_mu": 85.4
+       "model_mu": 85.2
       },
       "range": [
        47.0,
-       105.0
+       104.0
       ],
       "new_role": true,
       "qb_ctx": true,
@@ -10715,13 +10715,13 @@
      "market": "td",
      "line": null,
      "label": "애니타임 터치다운",
-     "prob": 40.9,
+     "prob": 40.0,
      "status": "",
      "game_id": "2026_14_ATL_CLE",
      "odds": -110.0,
      "implied": 52.4,
-     "edge": -11.5,
-     "model_prob": 37.7,
+     "edge": -12.4,
+     "model_prob": 36.3,
      "market_prob": 46.8,
      "check": false,
      "detail": {
@@ -10762,7 +10762,7 @@
       "rz_share": 0.28,
       "implied_total": 16.2,
       "spread": -3.0,
-      "wind": 7.0,
+      "wind": 10.0,
       "td_rate": 0.562,
       "role": null,
       "range": null,
@@ -10792,8 +10792,8 @@
      "game_id": "2026_14_ATL_CLE",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": 7.2,
-     "model_prob": 65.5,
+     "edge": 7.1,
+     "model_prob": 65.4,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -10826,7 +10826,7 @@
       ],
       "need": 41.0,
       "recent_hits": 5,
-      "mu": 60.3,
+      "mu": 60.2,
       "def_rank": 12.0,
       "def_allowed": 52.0,
       "carry_share": 0.009,
@@ -10834,7 +10834,7 @@
       "rz_share": 0.035,
       "implied_total": 19.2,
       "spread": 3.0,
-      "wind": 7.0,
+      "wind": 10.0,
       "td_rate": 0.375,
       "role": {
        "kind": "rec",
@@ -10845,11 +10845,11 @@
        "catch": 0.69,
        "def": 1.03,
        "role_mu": 60.4,
-       "model_mu": 56.3
+       "model_mu": 56.0
       },
       "range": [
        32.0,
-       80.0
+       79.0
       ],
       "new_role": true,
       "qb_ctx": true,
@@ -10869,13 +10869,13 @@
      "market": "rec_yds",
      "line": 34.5,
      "label": "리시빙 34.5야드 이상",
-     "prob": 58.3,
+     "prob": 58.2,
      "status": "Active",
      "game_id": "2026_14_ATL_CLE",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": 5.0,
-     "model_prob": 62.2,
+     "edge": 4.9,
+     "model_prob": 62.0,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -10908,7 +10908,7 @@
       ],
       "need": 35.0,
       "recent_hits": 4,
-      "mu": 46.4,
+      "mu": 46.2,
       "def_rank": 20.0,
       "def_allowed": 134.9,
       "carry_share": 0.032,
@@ -10916,7 +10916,7 @@
       "rz_share": 0.066,
       "implied_total": 19.2,
       "spread": 3.0,
-      "wind": 7.0,
+      "wind": 10.0,
       "td_rate": 0.231,
       "role": {
        "kind": "rec",
@@ -10927,10 +10927,10 @@
        "catch": 0.64,
        "def": 1.09,
        "role_mu": 48.1,
-       "model_mu": 38.7
+       "model_mu": 38.1
       },
       "range": [
-       24.0,
+       23.0,
        67.0
       ],
       "new_role": true,
@@ -10956,7 +10956,7 @@
      "game_id": "2026_14_ATL_CLE",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": 1.3,
+     "edge": 1.2,
      "model_prob": 56.4,
      "market_prob": 51.0,
      "check": false,
@@ -10990,7 +10990,7 @@
       ],
       "need": 18.0,
       "recent_hits": 4,
-      "mu": 28.4,
+      "mu": 28.3,
       "def_rank": 4.0,
       "def_allowed": 43.9,
       "carry_share": 0.163,
@@ -10998,7 +10998,7 @@
       "rz_share": 0.009,
       "implied_total": 19.2,
       "spread": 3.0,
-      "wind": 7.0,
+      "wind": 10.0,
       "td_rate": 0.125,
       "role": {
        "kind": "rec",
@@ -11009,7 +11009,7 @@
        "catch": 0.74,
        "def": 1.18,
        "role_mu": 30.9,
-       "model_mu": 19.5
+       "model_mu": 19.3
       },
       "range": [
        8.0,
@@ -12496,9 +12496,9 @@
     "home": 12.5
    },
    "weather": {
-    "temp_f": 82,
-    "wind_mph": 15,
-    "precip_pct": 6
+    "temp_f": 81,
+    "wind_mph": 16,
+    "precip_pct": 8
    },
    "notes": [
     {
@@ -12523,7 +12523,7 @@
      "own_picks": [
       {
        "label": "러싱 50.5야드 이상",
-       "prob": 59.2
+       "prob": 58.7
       },
       {
        "label": "애니타임 터치다운",
@@ -12541,7 +12541,7 @@
        "label": "리시빙 19.5야드 이상",
        "market": "rec_yds",
        "line": 19.5,
-       "prob_play": 49.9,
+       "prob_play": 49.8,
        "prob_out": 56.5
       },
       {
@@ -12550,8 +12550,8 @@
        "label": "리셉션 4개 이상",
        "market": "receptions",
        "line": 3.5,
-       "prob_play": 58.8,
-       "prob_out": 54.3
+       "prob_play": 58.6,
+       "prob_out": 54.2
       },
       {
        "player_id": "00-0039919",
@@ -12559,7 +12559,7 @@
        "label": "리시빙 51.5야드 이상",
        "market": "rec_yds",
        "line": 51.5,
-       "prob_play": 53.2,
+       "prob_play": 53.0,
        "prob_out": 55.7
       },
       {
@@ -12619,8 +12619,8 @@
        {
         "label": "러싱 61.5야드 이상",
         "market": "rush_yds",
-        "prob_out": 53.7,
-        "prob_play": 33.8
+        "prob_out": 53.6,
+        "prob_play": 33.7
        },
        {
         "label": "애니타임 터치다운",
@@ -12635,8 +12635,8 @@
         "prob_play": 46.2
        }
       ],
-      "mu_play": 42.2,
-      "mu_out": 77.4,
+      "mu_play": 42.0,
+      "mu_out": 77.2,
       "stat": "rush_yds"
      }
     },
@@ -13004,7 +13004,7 @@
       "rz_share": 0.299,
       "implied_total": 12.5,
       "spread": -15.5,
-      "wind": 15.0,
+      "wind": 16.0,
       "td_rate": 0.1,
       "role": {
        "kind": "recs",
@@ -13039,7 +13039,7 @@
      "market": "receptions",
      "line": 3.5,
      "label": "리셉션 4개 이상",
-     "prob": 62.7,
+     "prob": 62.3,
      "status": "Active",
      "game_id": "2026_14_CHI_MIA",
      "odds": null,
@@ -13086,7 +13086,7 @@
       "rz_share": 0.032,
       "implied_total": 28.0,
       "spread": 15.5,
-      "wind": 15.0,
+      "wind": 16.0,
       "td_rate": 0.312,
       "role": {
        "kind": "recs",
@@ -13119,7 +13119,7 @@
      "market": "pass_yds",
      "line": 224.5,
      "label": "패싱 225야드 이상",
-     "prob": 59.4,
+     "prob": 59.8,
      "status": "Active",
      "game_id": "2026_14_CHI_MIA",
      "odds": null,
@@ -13158,7 +13158,7 @@
       ],
       "need": 225.0,
       "recent_hits": 4,
-      "mu": 239.8,
+      "mu": 235.6,
       "def_rank": 19.0,
       "def_allowed": 221.6,
       "carry_share": 0.136,
@@ -13166,12 +13166,12 @@
       "rz_share": 0.062,
       "implied_total": 28.0,
       "spread": 15.5,
-      "wind": 15.0,
+      "wind": 16.0,
       "td_rate": 0.062,
       "role": null,
       "range": [
-       197.0,
-       293.0
+       196.0,
+       294.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -13181,167 +13181,6 @@
     },
     {
      "rank": 4,
-     "player_id": "00-0036275",
-     "name": "D'Andre Swift",
-     "pos": "RB",
-     "team": "CHI",
-     "opp": "MIA",
-     "market": "rush_yds",
-     "line": 50.5,
-     "label": "러싱 50.5야드 이상",
-     "prob": 59.2,
-     "status": "Questionable",
-     "game_id": "2026_14_CHI_MIA",
-     "odds": -114.0,
-     "implied": 53.3,
-     "edge": 5.9,
-     "model_prob": 63.6,
-     "market_prob": 51.0,
-     "check": false,
-     "detail": {
-      "recent": [
-       {
-        "wk": 8,
-        "opp": "SEA",
-        "val": 69.0
-       },
-       {
-        "wk": 9,
-        "opp": "TB",
-        "val": 31.0
-       },
-       {
-        "wk": 11,
-        "opp": "NO",
-        "val": 51.0
-       },
-       {
-        "wk": 12,
-        "opp": "DET",
-        "val": 65.0
-       },
-       {
-        "wk": 13,
-        "opp": "JAX",
-        "val": 35.0
-       }
-      ],
-      "need": 51.0,
-      "recent_hits": 3,
-      "mu": 72.0,
-      "def_rank": 6.0,
-      "def_allowed": 111.5,
-      "carry_share": 0.483,
-      "tgt_share": 0.093,
-      "rz_share": 0.47,
-      "implied_total": 28.0,
-      "spread": 15.5,
-      "wind": 15.0,
-      "td_rate": 0.562,
-      "role": {
-       "kind": "rush",
-       "team_car": 34.5,
-       "share": 0.483,
-       "exp_car": 16.7,
-       "ypc": 4.01,
-       "def": 1.03,
-       "role_mu": 68.7,
-       "model_mu": 72.0
-      },
-      "range": [
-       40.0,
-       88.0
-      ],
-      "new_role": false,
-      "qb_ctx": false,
-      "conf": "mid",
-      "conf_why": [
-       "status"
-      ]
-     }
-    },
-    {
-     "rank": 5,
-     "player_id": "00-0039919",
-     "name": "Rome Odunze",
-     "pos": "WR",
-     "team": "CHI",
-     "opp": "MIA",
-     "market": "receptions",
-     "line": 3.5,
-     "label": "리셉션 4개 이상",
-     "prob": 58.8,
-     "status": "Active",
-     "game_id": "2026_14_CHI_MIA",
-     "odds": null,
-     "implied": null,
-     "edge": null,
-     "model_prob": null,
-     "market_prob": null,
-     "check": null,
-     "detail": {
-      "recent": [
-       {
-        "wk": 8,
-        "opp": "SEA",
-        "val": 4.0
-       },
-       {
-        "wk": 9,
-        "opp": "TB",
-        "val": 4.0
-       },
-       {
-        "wk": 11,
-        "opp": "NO",
-        "val": 4.0
-       },
-       {
-        "wk": 12,
-        "opp": "DET",
-        "val": 6.0
-       },
-       {
-        "wk": 13,
-        "opp": "JAX",
-        "val": 5.0
-       }
-      ],
-      "need": 4.0,
-      "recent_hits": 5,
-      "mu": 3.9,
-      "def_rank": 17.0,
-      "def_allowed": 10.5,
-      "carry_share": 0.0,
-      "tgt_share": 0.198,
-      "rz_share": 0.081,
-      "implied_total": 28.0,
-      "spread": 15.5,
-      "wind": 15.0,
-      "td_rate": 0.188,
-      "role": {
-       "kind": "recs",
-       "team_pass": 29.4,
-       "share": 0.198,
-       "exp_tgt": 5.5,
-       "ypt": 9.2,
-       "catch": 0.58,
-       "def": 1.21,
-       "role_mu": 3.2,
-       "model_mu": 3.9
-      },
-      "range": [
-       2.5,
-       5.3
-      ],
-      "new_role": false,
-      "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
-     }
-    },
-    {
-     "rank": 6,
      "player_id": "00-0037252",
      "name": "Greg Dulcich",
      "pos": "TE",
@@ -13397,7 +13236,7 @@
       "rz_share": 0.142,
       "implied_total": 12.5,
       "spread": -15.5,
-      "wind": 15.0,
+      "wind": 16.0,
       "td_rate": 0.125,
       "role": {
        "kind": "recs",
@@ -13420,6 +13259,167 @@
       "conf_why": [
        "role"
       ]
+     }
+    },
+    {
+     "rank": 5,
+     "player_id": "00-0036275",
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "team": "CHI",
+     "opp": "MIA",
+     "market": "rush_yds",
+     "line": 50.5,
+     "label": "러싱 50.5야드 이상",
+     "prob": 58.7,
+     "status": "Questionable",
+     "game_id": "2026_14_CHI_MIA",
+     "odds": -114.0,
+     "implied": 53.3,
+     "edge": 5.4,
+     "model_prob": 62.8,
+     "market_prob": 51.0,
+     "check": false,
+     "detail": {
+      "recent": [
+       {
+        "wk": 8,
+        "opp": "SEA",
+        "val": 69.0
+       },
+       {
+        "wk": 9,
+        "opp": "TB",
+        "val": 31.0
+       },
+       {
+        "wk": 11,
+        "opp": "NO",
+        "val": 51.0
+       },
+       {
+        "wk": 12,
+        "opp": "DET",
+        "val": 65.0
+       },
+       {
+        "wk": 13,
+        "opp": "JAX",
+        "val": 35.0
+       }
+      ],
+      "need": 51.0,
+      "recent_hits": 3,
+      "mu": 70.9,
+      "def_rank": 6.0,
+      "def_allowed": 111.5,
+      "carry_share": 0.483,
+      "tgt_share": 0.093,
+      "rz_share": 0.47,
+      "implied_total": 28.0,
+      "spread": 15.5,
+      "wind": 16.0,
+      "td_rate": 0.562,
+      "role": {
+       "kind": "rush",
+       "team_car": 34.5,
+       "share": 0.483,
+       "exp_car": 16.7,
+       "ypc": 4.01,
+       "def": 1.03,
+       "role_mu": 68.7,
+       "model_mu": 70.9
+      },
+      "range": [
+       39.0,
+       87.0
+      ],
+      "new_role": false,
+      "qb_ctx": false,
+      "conf": "mid",
+      "conf_why": [
+       "status"
+      ]
+     }
+    },
+    {
+     "rank": 6,
+     "player_id": "00-0039919",
+     "name": "Rome Odunze",
+     "pos": "WR",
+     "team": "CHI",
+     "opp": "MIA",
+     "market": "receptions",
+     "line": 3.5,
+     "label": "리셉션 4개 이상",
+     "prob": 58.6,
+     "status": "Active",
+     "game_id": "2026_14_CHI_MIA",
+     "odds": null,
+     "implied": null,
+     "edge": null,
+     "model_prob": null,
+     "market_prob": null,
+     "check": null,
+     "detail": {
+      "recent": [
+       {
+        "wk": 8,
+        "opp": "SEA",
+        "val": 4.0
+       },
+       {
+        "wk": 9,
+        "opp": "TB",
+        "val": 4.0
+       },
+       {
+        "wk": 11,
+        "opp": "NO",
+        "val": 4.0
+       },
+       {
+        "wk": 12,
+        "opp": "DET",
+        "val": 6.0
+       },
+       {
+        "wk": 13,
+        "opp": "JAX",
+        "val": 5.0
+       }
+      ],
+      "need": 4.0,
+      "recent_hits": 5,
+      "mu": 3.9,
+      "def_rank": 17.0,
+      "def_allowed": 10.5,
+      "carry_share": 0.0,
+      "tgt_share": 0.198,
+      "rz_share": 0.081,
+      "implied_total": 28.0,
+      "spread": 15.5,
+      "wind": 16.0,
+      "td_rate": 0.188,
+      "role": {
+       "kind": "recs",
+       "team_pass": 29.4,
+       "share": 0.198,
+       "exp_tgt": 5.5,
+       "ypt": 9.2,
+       "catch": 0.58,
+       "def": 1.21,
+       "role_mu": 3.2,
+       "model_mu": 3.9
+      },
+      "range": [
+       2.5,
+       5.3
+      ],
+      "new_role": false,
+      "qb_ctx": false,
+      "conf": "high",
+      "conf_why": []
      }
     },
     {
@@ -13479,7 +13479,7 @@
       "rz_share": 0.062,
       "implied_total": 28.0,
       "spread": 15.5,
-      "wind": 15.0,
+      "wind": 16.0,
       "td_rate": 0.062,
       "role": null,
       "range": [
@@ -13549,7 +13549,7 @@
       "rz_share": 0.299,
       "implied_total": 12.5,
       "spread": -15.5,
-      "wind": 15.0,
+      "wind": 16.0,
       "td_rate": 0.1,
       "role": {
        "kind": "rec",
@@ -13584,13 +13584,13 @@
      "market": "rec_yds",
      "line": 51.5,
      "label": "리시빙 51.5야드 이상",
-     "prob": 53.2,
+     "prob": 53.0,
      "status": "Active",
      "game_id": "2026_14_CHI_MIA",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": -0.1,
-     "model_prob": 54.4,
+     "edge": -0.3,
+     "model_prob": 54.1,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -13623,7 +13623,7 @@
       ],
       "need": 52.0,
       "recent_hits": 4,
-      "mu": 62.9,
+      "mu": 62.7,
       "def_rank": 11.0,
       "def_allowed": 152.4,
       "carry_share": 0.0,
@@ -13631,7 +13631,7 @@
       "rz_share": 0.081,
       "implied_total": 28.0,
       "spread": 15.5,
-      "wind": 15.0,
+      "wind": 16.0,
       "td_rate": 0.188,
       "role": {
        "kind": "rec",
@@ -13642,7 +13642,7 @@
        "catch": 0.58,
        "def": 1.21,
        "role_mu": 61.6,
-       "model_mu": 62.9
+       "model_mu": 62.7
       },
       "range": [
        33.0,
@@ -13711,7 +13711,7 @@
       "rz_share": 0.47,
       "implied_total": 28.0,
       "spread": 15.5,
-      "wind": 15.0,
+      "wind": 16.0,
       "td_rate": 0.562,
       "role": null,
       "range": null,
@@ -13780,7 +13780,7 @@
       "rz_share": 0.142,
       "implied_total": 12.5,
       "spread": -15.5,
-      "wind": 15.0,
+      "wind": 16.0,
       "td_rate": 0.125,
       "role": {
        "kind": "rec",
@@ -13862,7 +13862,7 @@
       "rz_share": 0.47,
       "implied_total": 28.0,
       "spread": 15.5,
-      "wind": 15.0,
+      "wind": 16.0,
       "td_rate": 0.562,
       "role": {
        "kind": "rec",
@@ -13897,13 +13897,13 @@
      "market": "rec_yds",
      "line": 19.5,
      "label": "리시빙 19.5야드 이상",
-     "prob": 49.9,
+     "prob": 49.8,
      "status": "Active",
      "game_id": "2026_14_CHI_MIA",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": -3.4,
-     "model_prob": 49.2,
+     "edge": -3.5,
+     "model_prob": 49.1,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -13936,7 +13936,7 @@
       ],
       "need": 20.0,
       "recent_hits": 2,
-      "mu": 24.4,
+      "mu": 24.3,
       "def_rank": 11.0,
       "def_allowed": 152.4,
       "carry_share": 0.004,
@@ -13944,7 +13944,7 @@
       "rz_share": 0.004,
       "implied_total": 28.0,
       "spread": 15.5,
-      "wind": 15.0,
+      "wind": 16.0,
       "td_rate": 0.125,
       "role": {
        "kind": "rec",
@@ -13955,7 +13955,7 @@
        "catch": 0.69,
        "def": 1.21,
        "role_mu": 33.3,
-       "model_mu": 24.4
+       "model_mu": 24.3
       },
       "range": [
        7.0,
@@ -14024,7 +14024,7 @@
       "rz_share": 0.049,
       "implied_total": 12.5,
       "spread": -15.5,
-      "wind": 15.0,
+      "wind": 16.0,
       "td_rate": 0.125,
       "role": {
        "kind": "rush",
@@ -14058,13 +14058,13 @@
      "market": "rec_yds",
      "line": 56.5,
      "label": "리시빙 56.5야드 이상",
-     "prob": 48.4,
+     "prob": 48.3,
      "status": "Active",
      "game_id": "2026_14_CHI_MIA",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": -4.8,
-     "model_prob": 47.1,
+     "edge": -4.9,
+     "model_prob": 46.9,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -14097,7 +14097,7 @@
       ],
       "need": 57.0,
       "recent_hits": 1,
-      "mu": 57.6,
+      "mu": 57.3,
       "def_rank": 11.0,
       "def_allowed": 152.4,
       "carry_share": 0.023,
@@ -14105,7 +14105,7 @@
       "rz_share": 0.032,
       "implied_total": 28.0,
       "spread": 15.5,
-      "wind": 15.0,
+      "wind": 16.0,
       "td_rate": 0.312,
       "role": {
        "kind": "rec",
@@ -14116,7 +14116,7 @@
        "catch": 0.68,
        "def": 1.21,
        "role_mu": 58.6,
-       "model_mu": 57.6
+       "model_mu": 57.3
       },
       "range": [
        29.0,
@@ -14140,13 +14140,13 @@
      "market": "rush_yds",
      "line": 50.5,
      "label": "러싱 50.5야드 이상",
-     "prob": 59.2,
+     "prob": 58.7,
      "status": "Questionable",
      "game_id": "2026_14_CHI_MIA",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": 5.9,
-     "model_prob": 63.6,
+     "edge": 5.4,
+     "model_prob": 62.8,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -14179,7 +14179,7 @@
       ],
       "need": 51.0,
       "recent_hits": 3,
-      "mu": 72.0,
+      "mu": 70.9,
       "def_rank": 6.0,
       "def_allowed": 111.5,
       "carry_share": 0.483,
@@ -14187,7 +14187,7 @@
       "rz_share": 0.47,
       "implied_total": 28.0,
       "spread": 15.5,
-      "wind": 15.0,
+      "wind": 16.0,
       "td_rate": 0.562,
       "role": {
        "kind": "rush",
@@ -14197,11 +14197,11 @@
        "ypc": 4.01,
        "def": 1.03,
        "role_mu": 68.7,
-       "model_mu": 72.0
+       "model_mu": 70.9
       },
       "range": [
-       40.0,
-       88.0
+       39.0,
+       87.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -14268,7 +14268,7 @@
       "rz_share": 0.049,
       "implied_total": 12.5,
       "spread": -15.5,
-      "wind": 15.0,
+      "wind": 16.0,
       "td_rate": 0.125,
       "role": {
        "kind": "rush",
@@ -14308,9 +14308,9 @@
     "home": 19.8
    },
    "weather": {
-    "temp_f": 54,
-    "wind_mph": 10,
-    "precip_pct": 0
+    "temp_f": 53,
+    "wind_mph": 11,
+    "precip_pct": 2
    },
    "notes": [],
    "scenarios": [],
@@ -14567,7 +14567,7 @@
       "rz_share": 0.085,
       "implied_total": 19.8,
       "spread": -3.0,
-      "wind": 10.0,
+      "wind": 11.0,
       "td_rate": 0.375,
       "role": {
        "kind": "recs",
@@ -14647,7 +14647,7 @@
       "rz_share": 0.108,
       "implied_total": 22.8,
       "spread": 3.0,
-      "wind": 10.0,
+      "wind": 11.0,
       "td_rate": 0.5,
       "role": {
        "kind": "recs",
@@ -14680,7 +14680,7 @@
      "market": "pass_yds",
      "line": 224.5,
      "label": "패싱 225야드 이상",
-     "prob": 60.2,
+     "prob": 59.4,
      "status": "Active",
      "game_id": "2026_14_DEN_NYJ",
      "odds": null,
@@ -14719,7 +14719,7 @@
       ],
       "need": 225.0,
       "recent_hits": 3,
-      "mu": 241.2,
+      "mu": 240.7,
       "def_rank": 26.0,
       "def_allowed": 204.0,
       "carry_share": 0.131,
@@ -14727,12 +14727,12 @@
       "rz_share": 0.115,
       "implied_total": 22.8,
       "spread": 3.0,
-      "wind": 10.0,
+      "wind": 11.0,
       "td_rate": 0.188,
       "role": null,
       "range": [
        198.0,
-       295.0
+       294.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -14797,7 +14797,7 @@
       "rz_share": 0.147,
       "implied_total": 19.8,
       "spread": -3.0,
-      "wind": 10.0,
+      "wind": 11.0,
       "td_rate": 0.25,
       "role": {
        "kind": "rush",
@@ -14876,7 +14876,7 @@
       "rz_share": 0.004,
       "implied_total": 19.8,
       "spread": -3.0,
-      "wind": 10.0,
+      "wind": 11.0,
       "td_rate": 0.125,
       "role": {
        "kind": "rec",
@@ -14956,7 +14956,7 @@
       "rz_share": 0.108,
       "implied_total": 22.8,
       "spread": 3.0,
-      "wind": 10.0,
+      "wind": 11.0,
       "td_rate": 0.5,
       "role": {
        "kind": "rush",
@@ -15030,7 +15030,7 @@
       "rz_share": 0.068,
       "implied_total": 19.8,
       "spread": -3.0,
-      "wind": 10.0,
+      "wind": 11.0,
       "td_rate": 0.4,
       "role": {
        "kind": "recs",
@@ -15112,7 +15112,7 @@
       "rz_share": 0.006,
       "implied_total": 19.8,
       "spread": -3.0,
-      "wind": 10.0,
+      "wind": 11.0,
       "td_rate": 0.0,
       "role": null,
       "range": [
@@ -15174,7 +15174,7 @@
       ],
       "need": 49.0,
       "recent_hits": 2,
-      "mu": 57.2,
+      "mu": 57.0,
       "def_rank": 15.0,
       "def_allowed": 90.1,
       "carry_share": 0.534,
@@ -15182,7 +15182,7 @@
       "rz_share": 0.335,
       "implied_total": 19.8,
       "spread": -3.0,
-      "wind": 10.0,
+      "wind": 11.0,
       "td_rate": 0.375,
       "role": {
        "kind": "rush",
@@ -15192,11 +15192,11 @@
        "ypc": 3.98,
        "def": 0.99,
        "role_mu": 54.1,
-       "model_mu": 57.2
+       "model_mu": 57.0
       },
       "range": [
        33.0,
-       79.0
+       78.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -15214,13 +15214,13 @@
      "market": "rec_yds",
      "line": 33.5,
      "label": "리시빙 33.5야드 이상",
-     "prob": 58.5,
+     "prob": 59.0,
      "status": "Active",
      "game_id": "2026_14_DEN_NYJ",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": 5.2,
-     "model_prob": 62.6,
+     "edge": 5.7,
+     "model_prob": 63.3,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -15248,7 +15248,7 @@
       ],
       "need": 34.0,
       "recent_hits": 3,
-      "mu": 45.4,
+      "mu": 46.7,
       "def_rank": 22.0,
       "def_allowed": 132.1,
       "carry_share": 0.0,
@@ -15256,7 +15256,7 @@
       "rz_share": 0.068,
       "implied_total": 19.8,
       "spread": -3.0,
-      "wind": 10.0,
+      "wind": 11.0,
       "td_rate": 0.4,
       "role": {
        "kind": "rec",
@@ -15267,11 +15267,11 @@
        "catch": 0.71,
        "def": 0.93,
        "role_mu": 63.0,
-       "model_mu": 45.4
+       "model_mu": 46.7
       },
       "range": [
-       23.0,
-       65.0
+       24.0,
+       67.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -15283,86 +15283,6 @@
     },
     {
      "rank": 11,
-     "player_id": "00-0040134",
-     "name": "Pat Bryant",
-     "pos": "WR",
-     "team": "DEN",
-     "opp": "NYJ",
-     "market": "rec_yds",
-     "line": 33.5,
-     "label": "리시빙 33.5야드 이상",
-     "prob": 53.1,
-     "status": "Active",
-     "game_id": "2026_14_DEN_NYJ",
-     "odds": -114.0,
-     "implied": 53.3,
-     "edge": -0.1,
-     "model_prob": 54.3,
-     "market_prob": 51.0,
-     "check": false,
-     "detail": {
-      "recent": [
-       {
-        "wk": 4,
-        "opp": "SF",
-        "val": 47.0
-       },
-       {
-        "wk": 9,
-        "opp": "CAR",
-        "val": 56.0
-       },
-       {
-        "wk": 11,
-        "opp": "LV",
-        "val": 32.0
-       },
-       {
-        "wk": 12,
-        "opp": "PIT",
-        "val": 42.0
-       },
-       {
-        "wk": 13,
-        "opp": "MIA",
-        "val": 115.0
-       }
-      ],
-      "need": 34.0,
-      "recent_hits": 4,
-      "mu": 42.4,
-      "def_rank": 26.0,
-      "def_allowed": 109.1,
-      "carry_share": 0.003,
-      "tgt_share": 0.16,
-      "rz_share": 0.146,
-      "implied_total": 22.8,
-      "spread": 3.0,
-      "wind": 10.0,
-      "td_rate": 0.188,
-      "role": {
-       "kind": "rec",
-       "team_pass": 32.7,
-       "share": 0.16,
-       "exp_tgt": 5.0,
-       "ypt": 9.05,
-       "catch": 0.71,
-       "def": 0.93,
-       "role_mu": 41.8,
-       "model_mu": 42.4
-      },
-      "range": [
-       18.0,
-       62.0
-      ],
-      "new_role": false,
-      "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
-     }
-    },
-    {
-     "rank": 12,
      "player_id": "00-0041496",
      "name": "Jonah Coleman",
      "pos": "RB",
@@ -15418,7 +15338,7 @@
       "rz_share": 0.348,
       "implied_total": 22.8,
       "spread": 3.0,
-      "wind": 10.0,
+      "wind": 11.0,
       "td_rate": 0.556,
       "role": {
        "kind": "rec",
@@ -15442,7 +15362,7 @@
      }
     },
     {
-     "rank": 13,
+     "rank": 12,
      "player_id": "00-0041496",
      "name": "Jonah Coleman",
      "pos": "RB",
@@ -15498,7 +15418,7 @@
       "rz_share": 0.348,
       "implied_total": 22.8,
       "spread": 3.0,
-      "wind": 10.0,
+      "wind": 11.0,
       "td_rate": 0.556,
       "role": null,
       "range": null,
@@ -15509,78 +15429,78 @@
      }
     },
     {
-     "rank": 14,
-     "player_id": "00-0034348",
-     "name": "Courtland Sutton",
+     "rank": 13,
+     "player_id": "00-0040134",
+     "name": "Pat Bryant",
      "pos": "WR",
      "team": "DEN",
      "opp": "NYJ",
      "market": "rec_yds",
-     "line": 22.5,
-     "label": "리시빙 22.5야드 이상",
-     "prob": 51.2,
+     "line": 33.5,
+     "label": "리시빙 33.5야드 이상",
+     "prob": 52.6,
      "status": "Active",
      "game_id": "2026_14_DEN_NYJ",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": -2.0,
-     "model_prob": 51.4,
+     "edge": -0.6,
+     "model_prob": 53.5,
      "market_prob": 51.0,
      "check": false,
      "detail": {
       "recent": [
        {
-        "wk": 7,
-        "opp": "ARI",
-        "val": 45.0
-       },
-       {
-        "wk": 8,
-        "opp": "KC",
-        "val": 53.0
+        "wk": 4,
+        "opp": "SF",
+        "val": 47.0
        },
        {
         "wk": 9,
         "opp": "CAR",
-        "val": 45.0
+        "val": 56.0
        },
        {
         "wk": 11,
         "opp": "LV",
-        "val": 0.0
+        "val": 32.0
        },
        {
         "wk": 12,
         "opp": "PIT",
-        "val": 4.0
+        "val": 42.0
+       },
+       {
+        "wk": 13,
+        "opp": "MIA",
+        "val": 115.0
        }
       ],
-      "need": 23.0,
-      "recent_hits": 3,
-      "mu": 28.8,
+      "need": 34.0,
+      "recent_hits": 4,
+      "mu": 41.8,
       "def_rank": 26.0,
       "def_allowed": 109.1,
-      "carry_share": 0.0,
-      "tgt_share": 0.169,
-      "rz_share": 0.08,
+      "carry_share": 0.003,
+      "tgt_share": 0.16,
+      "rz_share": 0.146,
       "implied_total": 22.8,
       "spread": 3.0,
-      "wind": 10.0,
-      "td_rate": 0.25,
+      "wind": 11.0,
+      "td_rate": 0.188,
       "role": {
        "kind": "rec",
        "team_pass": 32.7,
-       "share": 0.169,
-       "exp_tgt": 5.2,
-       "ypt": 5.73,
-       "catch": 0.5,
+       "share": 0.16,
+       "exp_tgt": 5.0,
+       "ypt": 9.05,
+       "catch": 0.71,
        "def": 0.93,
-       "role_mu": 27.9,
-       "model_mu": 28.8
+       "role_mu": 41.8,
+       "model_mu": 41.8
       },
       "range": [
-       10.0,
-       41.0
+       17.0,
+       61.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -15589,7 +15509,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "player_id": "00-0037740",
      "name": "Garrett Wilson",
      "pos": "WR",
@@ -15645,7 +15565,7 @@
       "rz_share": 0.085,
       "implied_total": 19.8,
       "spread": -3.0,
-      "wind": 10.0,
+      "wind": 11.0,
       "td_rate": 0.375,
       "role": {
        "kind": "rec",
@@ -15661,6 +15581,86 @@
       "range": [
        33.0,
        81.0
+      ],
+      "new_role": false,
+      "qb_ctx": false,
+      "conf": "high",
+      "conf_why": []
+     }
+    },
+    {
+     "rank": 15,
+     "player_id": "00-0034348",
+     "name": "Courtland Sutton",
+     "pos": "WR",
+     "team": "DEN",
+     "opp": "NYJ",
+     "market": "rec_yds",
+     "line": 22.5,
+     "label": "리시빙 22.5야드 이상",
+     "prob": 50.3,
+     "status": "Active",
+     "game_id": "2026_14_DEN_NYJ",
+     "odds": -114.0,
+     "implied": 53.3,
+     "edge": -3.0,
+     "model_prob": 49.9,
+     "market_prob": 51.0,
+     "check": false,
+     "detail": {
+      "recent": [
+       {
+        "wk": 7,
+        "opp": "ARI",
+        "val": 45.0
+       },
+       {
+        "wk": 8,
+        "opp": "KC",
+        "val": 53.0
+       },
+       {
+        "wk": 9,
+        "opp": "CAR",
+        "val": 45.0
+       },
+       {
+        "wk": 11,
+        "opp": "LV",
+        "val": 0.0
+       },
+       {
+        "wk": 12,
+        "opp": "PIT",
+        "val": 4.0
+       }
+      ],
+      "need": 23.0,
+      "recent_hits": 3,
+      "mu": 28.6,
+      "def_rank": 26.0,
+      "def_allowed": 109.1,
+      "carry_share": 0.0,
+      "tgt_share": 0.169,
+      "rz_share": 0.08,
+      "implied_total": 22.8,
+      "spread": 3.0,
+      "wind": 11.0,
+      "td_rate": 0.25,
+      "role": {
+       "kind": "rec",
+       "team_pass": 32.7,
+       "share": 0.169,
+       "exp_tgt": 5.2,
+       "ypt": 5.73,
+       "catch": 0.5,
+       "def": 0.93,
+       "role_mu": 27.9,
+       "model_mu": 28.6
+      },
+      "range": [
+       8.0,
+       45.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -15727,7 +15727,7 @@
       "rz_share": 0.147,
       "implied_total": 19.8,
       "spread": -3.0,
-      "wind": 10.0,
+      "wind": 11.0,
       "td_rate": 0.25,
       "role": {
        "kind": "rush",
@@ -15806,7 +15806,7 @@
       "rz_share": 0.004,
       "implied_total": 19.8,
       "spread": -3.0,
-      "wind": 10.0,
+      "wind": 11.0,
       "td_rate": 0.125,
       "role": {
        "kind": "rec",
@@ -15886,7 +15886,7 @@
       "rz_share": 0.108,
       "implied_total": 22.8,
       "spread": 3.0,
-      "wind": 10.0,
+      "wind": 11.0,
       "td_rate": 0.5,
       "role": {
        "kind": "rush",
@@ -15957,7 +15957,7 @@
       ],
       "need": 49.0,
       "recent_hits": 2,
-      "mu": 57.2,
+      "mu": 57.0,
       "def_rank": 15.0,
       "def_allowed": 90.1,
       "carry_share": 0.534,
@@ -15965,7 +15965,7 @@
       "rz_share": 0.335,
       "implied_total": 19.8,
       "spread": -3.0,
-      "wind": 10.0,
+      "wind": 11.0,
       "td_rate": 0.375,
       "role": {
        "kind": "rush",
@@ -15975,11 +15975,11 @@
        "ypc": 3.98,
        "def": 0.99,
        "role_mu": 54.1,
-       "model_mu": 57.2
+       "model_mu": 57.0
       },
       "range": [
        33.0,
-       79.0
+       78.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -15997,13 +15997,13 @@
      "market": "rec_yds",
      "line": 33.5,
      "label": "리시빙 33.5야드 이상",
-     "prob": 58.5,
+     "prob": 59.0,
      "status": "Active",
      "game_id": "2026_14_DEN_NYJ",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": 5.2,
-     "model_prob": 62.6,
+     "edge": 5.7,
+     "model_prob": 63.3,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -16031,7 +16031,7 @@
       ],
       "need": 34.0,
       "recent_hits": 3,
-      "mu": 45.4,
+      "mu": 46.7,
       "def_rank": 22.0,
       "def_allowed": 132.1,
       "carry_share": 0.0,
@@ -16039,7 +16039,7 @@
       "rz_share": 0.068,
       "implied_total": 19.8,
       "spread": -3.0,
-      "wind": 10.0,
+      "wind": 11.0,
       "td_rate": 0.4,
       "role": {
        "kind": "rec",
@@ -16050,11 +16050,11 @@
        "catch": 0.71,
        "def": 0.93,
        "role_mu": 63.0,
-       "model_mu": 45.4
+       "model_mu": 46.7
       },
       "range": [
-       23.0,
-       65.0
+       24.0,
+       67.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -16080,9 +16080,9 @@
     "home": 22.8
    },
    "weather": {
-    "temp_f": 53,
-    "wind_mph": 8,
-    "precip_pct": 0
+    "temp_f": 52,
+    "wind_mph": 9,
+    "precip_pct": 2
    },
    "notes": [],
    "scenarios": [
@@ -16303,8 +16303,8 @@
      "player_display_name": "Andrew Ogletree",
      "team": "IND",
      "position": "TE",
-     "status": "제한 훈련",
-     "injury": null
+     "status": "Questionable",
+     "injury": "Knee"
     },
     {
      "player_display_name": "Will Mallory",
@@ -16414,7 +16414,7 @@
       "rz_share": 0.108,
       "implied_total": 22.8,
       "spread": 3.0,
-      "wind": 8.0,
+      "wind": 9.0,
       "td_rate": 0.312,
       "role": {
        "kind": "recs",
@@ -16496,7 +16496,7 @@
       "rz_share": 0.055,
       "implied_total": 19.8,
       "spread": -3.0,
-      "wind": 8.0,
+      "wind": 9.0,
       "td_rate": 0.25,
       "role": {
        "kind": "recs",
@@ -16531,13 +16531,13 @@
      "market": "rush_yds",
      "line": 56.5,
      "label": "러싱 56.5야드 이상",
-     "prob": 56.3,
+     "prob": 56.0,
      "status": "",
      "game_id": "2026_14_IND_PHI",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": 3.0,
-     "model_prob": 59.2,
+     "edge": 2.7,
+     "model_prob": 58.7,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -16570,7 +16570,7 @@
       ],
       "need": 57.0,
       "recent_hits": 2,
-      "mu": 75.5,
+      "mu": 75.1,
       "def_rank": 4.0,
       "def_allowed": 113.8,
       "carry_share": 0.472,
@@ -16578,7 +16578,7 @@
       "rz_share": 0.521,
       "implied_total": 22.8,
       "spread": 3.0,
-      "wind": 8.0,
+      "wind": 9.0,
       "td_rate": 0.5,
       "role": {
        "kind": "rush",
@@ -16588,11 +16588,11 @@
        "ypc": 4.57,
        "def": 1.07,
        "role_mu": 59.2,
-       "model_mu": 75.5
+       "model_mu": 75.1
       },
       "range": [
-       42.0,
-       93.0
+       41.0,
+       92.0
       ],
       "new_role": false,
       "qb_ctx": true,
@@ -16617,7 +16617,7 @@
      "game_id": "2026_14_IND_PHI",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": 0.4,
+     "edge": 0.3,
      "model_prob": 55.0,
      "market_prob": 51.0,
      "check": false,
@@ -16651,7 +16651,7 @@
       ],
       "need": 28.0,
       "recent_hits": 2,
-      "mu": 35.7,
+      "mu": 35.6,
       "def_rank": 16.0,
       "def_allowed": 142.1,
       "carry_share": 0.0,
@@ -16659,7 +16659,7 @@
       "rz_share": 0.017,
       "implied_total": 22.8,
       "spread": 3.0,
-      "wind": 8.0,
+      "wind": 9.0,
       "td_rate": 0.25,
       "role": {
        "kind": "rec",
@@ -16694,13 +16694,13 @@
      "market": "rec_yds",
      "line": 35.5,
      "label": "리시빙 35.5야드 이상",
-     "prob": 50.2,
+     "prob": 50.1,
      "status": "",
      "game_id": "2026_14_IND_PHI",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": -3.1,
-     "model_prob": 49.7,
+     "edge": -3.2,
+     "model_prob": 49.6,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -16733,7 +16733,7 @@
       ],
       "need": 36.0,
       "recent_hits": 3,
-      "mu": 40.5,
+      "mu": 40.4,
       "def_rank": 16.0,
       "def_allowed": 142.1,
       "carry_share": 0.001,
@@ -16741,7 +16741,7 @@
       "rz_share": 0.011,
       "implied_total": 22.8,
       "spread": 3.0,
-      "wind": 8.0,
+      "wind": 9.0,
       "td_rate": 0.154,
       "role": {
        "kind": "rec",
@@ -16752,7 +16752,7 @@
        "catch": 0.67,
        "def": 1.1,
        "role_mu": 36.4,
-       "model_mu": 44.7
+       "model_mu": 44.5
       },
       "range": [
        17.0,
@@ -16823,7 +16823,7 @@
       "rz_share": 0.055,
       "implied_total": 19.8,
       "spread": -3.0,
-      "wind": 8.0,
+      "wind": 9.0,
       "td_rate": 0.25,
       "role": {
        "kind": "rec",
@@ -16897,7 +16897,7 @@
       ],
       "need": 71.0,
       "recent_hits": 2,
-      "mu": 75.5,
+      "mu": 75.6,
       "def_rank": 16.0,
       "def_allowed": 142.1,
       "carry_share": 0.0,
@@ -16905,7 +16905,7 @@
       "rz_share": 0.108,
       "implied_total": 22.8,
       "spread": 3.0,
-      "wind": 8.0,
+      "wind": 9.0,
       "td_rate": 0.312,
       "role": {
        "kind": "rec",
@@ -16916,7 +16916,7 @@
        "catch": 0.61,
        "def": 1.1,
        "role_mu": 96.0,
-       "model_mu": 55.0
+       "model_mu": 55.2
       },
       "range": [
        40.0,
@@ -16982,7 +16982,7 @@
       "rz_share": 0.0,
       "implied_total": 22.8,
       "spread": 3.0,
-      "wind": 8.0,
+      "wind": 9.0,
       "td_rate": 0.0,
       "role": {
        "kind": "rec",
@@ -17017,13 +17017,13 @@
      "market": "td",
      "line": null,
      "label": "애니타임 터치다운",
-     "prob": 46.5,
+     "prob": 46.4,
      "status": "",
      "game_id": "2026_14_IND_PHI",
      "odds": -110.0,
      "implied": 52.4,
-     "edge": -5.9,
-     "model_prob": 46.3,
+     "edge": -6.0,
+     "model_prob": 46.2,
      "market_prob": 46.8,
      "check": false,
      "detail": {
@@ -17064,7 +17064,7 @@
       "rz_share": 0.521,
       "implied_total": 22.8,
       "spread": 3.0,
-      "wind": 8.0,
+      "wind": 9.0,
       "td_rate": 0.5,
       "role": null,
       "range": null,
@@ -17133,7 +17133,7 @@
       "rz_share": 0.091,
       "implied_total": 22.8,
       "spread": 3.0,
-      "wind": 8.0,
+      "wind": 9.0,
       "td_rate": 0.2,
       "role": {
        "kind": "rush",
@@ -17212,7 +17212,7 @@
       "rz_share": 0.416,
       "implied_total": 19.8,
       "spread": -3.0,
-      "wind": 8.0,
+      "wind": 9.0,
       "td_rate": 0.5,
       "role": {
        "kind": "rec",
@@ -17286,7 +17286,7 @@
       ],
       "need": 18.0,
       "recent_hits": 3,
-      "mu": 20.3,
+      "mu": 20.2,
       "def_rank": 2.0,
       "def_allowed": 197.5,
       "carry_share": 0.0,
@@ -17294,7 +17294,7 @@
       "rz_share": 0.0,
       "implied_total": 19.8,
       "spread": -3.0,
-      "wind": 8.0,
+      "wind": 9.0,
       "td_rate": 0.0,
       "role": {
        "kind": "rec",
@@ -17376,7 +17376,7 @@
       "rz_share": 0.06,
       "implied_total": 19.8,
       "spread": -3.0,
-      "wind": 8.0,
+      "wind": 9.0,
       "td_rate": 0.062,
       "role": {
        "kind": "rec",
@@ -17458,7 +17458,7 @@
       "rz_share": 0.0,
       "implied_total": 19.8,
       "spread": -3.0,
-      "wind": 8.0,
+      "wind": 9.0,
       "td_rate": 0.0,
       "role": {
        "kind": "rec",
@@ -17473,7 +17473,7 @@
       },
       "range": [
        0.0,
-       20.0
+       19.0
       ],
       "new_role": false,
       "qb_ctx": true,
@@ -17498,8 +17498,8 @@
      "game_id": "2026_14_IND_PHI",
      "odds": 135.0,
      "implied": 42.6,
-     "edge": -7.8,
-     "model_prob": 33.0,
+     "edge": -7.7,
+     "model_prob": 33.1,
      "market_prob": 38.0,
      "check": false,
      "detail": {
@@ -17540,7 +17540,7 @@
       "rz_share": 0.108,
       "implied_total": 22.8,
       "spread": 3.0,
-      "wind": 8.0,
+      "wind": 9.0,
       "td_rate": 0.312,
       "role": null,
       "range": null,
@@ -17564,13 +17564,13 @@
      "market": "rush_yds",
      "line": 56.5,
      "label": "러싱 56.5야드 이상",
-     "prob": 56.3,
+     "prob": 56.0,
      "status": "",
      "game_id": "2026_14_IND_PHI",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": 3.0,
-     "model_prob": 59.2,
+     "edge": 2.7,
+     "model_prob": 58.7,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -17603,7 +17603,7 @@
       ],
       "need": 57.0,
       "recent_hits": 2,
-      "mu": 75.5,
+      "mu": 75.1,
       "def_rank": 4.0,
       "def_allowed": 113.8,
       "carry_share": 0.472,
@@ -17611,7 +17611,7 @@
       "rz_share": 0.521,
       "implied_total": 22.8,
       "spread": 3.0,
-      "wind": 8.0,
+      "wind": 9.0,
       "td_rate": 0.5,
       "role": {
        "kind": "rush",
@@ -17621,11 +17621,11 @@
        "ypc": 4.57,
        "def": 1.07,
        "role_mu": 59.2,
-       "model_mu": 75.5
+       "model_mu": 75.1
       },
       "range": [
-       42.0,
-       93.0
+       41.0,
+       92.0
       ],
       "new_role": false,
       "qb_ctx": true,
@@ -17650,7 +17650,7 @@
      "game_id": "2026_14_IND_PHI",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": 0.4,
+     "edge": 0.3,
      "model_prob": 55.0,
      "market_prob": 51.0,
      "check": false,
@@ -17684,7 +17684,7 @@
       ],
       "need": 28.0,
       "recent_hits": 2,
-      "mu": 35.7,
+      "mu": 35.6,
       "def_rank": 16.0,
       "def_allowed": 142.1,
       "carry_share": 0.0,
@@ -17692,7 +17692,7 @@
       "rz_share": 0.017,
       "implied_total": 22.8,
       "spread": 3.0,
-      "wind": 8.0,
+      "wind": 9.0,
       "td_rate": 0.25,
       "role": {
        "kind": "rec",
@@ -17774,7 +17774,7 @@
       "rz_share": 0.055,
       "implied_total": 19.8,
       "spread": -3.0,
-      "wind": 8.0,
+      "wind": 9.0,
       "td_rate": 0.25,
       "role": {
        "kind": "rec",
@@ -17815,9 +17815,9 @@
     "home": 21.2
    },
    "weather": {
-    "temp_f": 55,
-    "wind_mph": 9,
-    "precip_pct": 0
+    "temp_f": 56,
+    "wind_mph": 11,
+    "precip_pct": 2
    },
    "notes": [],
    "scenarios": [
@@ -17833,11 +17833,11 @@
      "own_picks": [
       {
        "label": "리시빙 33.5야드 이상",
-       "prob": 50.1
+       "prob": 49.5
       },
       {
        "label": "애니타임 터치다운",
-       "prob": 21.4
+       "prob": 21.1
       }
      ],
      "effects": [
@@ -17856,7 +17856,7 @@
        "label": "리시빙 20.5야드 이상",
        "market": "rec_yds",
        "line": 20.5,
-       "prob_play": 46.9,
+       "prob_play": 47.1,
        "prob_out": 51.7
       },
       {
@@ -17865,8 +17865,8 @@
        "label": "리시빙 62.5야드 이상",
        "market": "rec_yds",
        "line": 62.5,
-       "prob_play": 45.4,
-       "prob_out": 49.7
+       "prob_play": 45.6,
+       "prob_out": 49.8
       },
       {
        "player_id": "00-0041472",
@@ -17874,17 +17874,8 @@
        "label": "리시빙 11.5야드 이상",
        "market": "rec_yds",
        "line": 11.5,
-       "prob_play": 52.2,
+       "prob_play": 52.1,
        "prob_out": 55.0
-      },
-      {
-       "player_id": "00-0039849",
-       "name": "Marvin Harrison Jr.",
-       "label": "리시빙 28.5야드 이상",
-       "market": "rec_yds",
-       "line": 28.5,
-       "prob_play": 49.7,
-       "prob_out": 52.5
       },
       {
        "player_id": "00-0040583",
@@ -17894,6 +17885,15 @@
        "line": 15.5,
        "prob_play": 42.8,
        "prob_out": 44.7
+      },
+      {
+       "player_id": "00-0038618",
+       "name": "Xavier Hutchinson",
+       "label": "리시빙 32.5야드 이상",
+       "market": "rec_yds",
+       "line": 32.5,
+       "prob_play": 50.4,
+       "prob_out": 52.2
       }
      ],
      "replacement": {
@@ -17949,18 +17949,18 @@
        {
         "label": "리시빙 62.5야드 이상",
         "market": "rec_yds",
-        "prob_out": 49.7,
-        "prob_play": 45.4
+        "prob_out": 49.8,
+        "prob_play": 45.6
        },
        {
         "label": "애니타임 터치다운",
         "market": "td",
-        "prob_out": 37.2,
-        "prob_play": 35.2
+        "prob_out": 36.1,
+        "prob_play": 34.2
        }
       ],
-      "mu_play": 62.4,
-      "mu_out": 69.7,
+      "mu_play": 62.7,
+      "mu_out": 69.9,
       "stat": "rec_yds"
      }
     }
@@ -18165,146 +18165,6 @@
    "best15_prob": [
     {
      "rank": 1,
-     "player_id": "00-0039163",
-     "name": "C.J. Stroud",
-     "pos": "QB",
-     "team": "HOU",
-     "opp": "WAS",
-     "market": "pass_yds",
-     "line": 249.5,
-     "label": "패싱 250야드 이상",
-     "prob": 62.4,
-     "status": "Active",
-     "game_id": "2026_14_HOU_WAS",
-     "odds": null,
-     "implied": null,
-     "edge": null,
-     "model_prob": null,
-     "market_prob": null,
-     "check": null,
-     "detail": {
-      "recent": [
-       {
-        "wk": 9,
-        "opp": "LAC",
-        "val": 384.0
-       },
-       {
-        "wk": 10,
-        "opp": "CLE",
-        "val": 211.0
-       },
-       {
-        "wk": 11,
-        "opp": "IND",
-        "val": 194.0
-       },
-       {
-        "wk": 12,
-        "opp": "BAL",
-        "val": 346.0
-       },
-       {
-        "wk": 13,
-        "opp": "PIT",
-        "val": 238.0
-       }
-      ],
-      "need": 250.0,
-      "recent_hits": 2,
-      "mu": 293.3,
-      "def_rank": 3.0,
-      "def_allowed": 259.0,
-      "carry_share": 0.126,
-      "tgt_share": 0.0,
-      "rz_share": 0.034,
-      "implied_total": 24.2,
-      "spread": 3.0,
-      "wind": 9.0,
-      "td_rate": 0.125,
-      "role": null,
-      "range": [
-       222.0,
-       328.0
-      ],
-      "new_role": false,
-      "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
-     }
-    },
-    {
-     "rank": 2,
-     "player_id": "00-0039163",
-     "name": "C.J. Stroud",
-     "pos": "QB",
-     "team": "HOU",
-     "opp": "WAS",
-     "market": "pass_tds",
-     "line": 1.5,
-     "label": "패싱 TD 2개 이상",
-     "prob": 61.6,
-     "status": "Active",
-     "game_id": "2026_14_HOU_WAS",
-     "odds": null,
-     "implied": null,
-     "edge": null,
-     "model_prob": null,
-     "market_prob": null,
-     "check": null,
-     "detail": {
-      "recent": [
-       {
-        "wk": 9,
-        "opp": "LAC",
-        "val": 5.0
-       },
-       {
-        "wk": 10,
-        "opp": "CLE",
-        "val": 3.0
-       },
-       {
-        "wk": 11,
-        "opp": "IND",
-        "val": 3.0
-       },
-       {
-        "wk": 12,
-        "opp": "BAL",
-        "val": 2.0
-       },
-       {
-        "wk": 13,
-        "opp": "PIT",
-        "val": 1.0
-       }
-      ],
-      "need": 2.0,
-      "recent_hits": 4,
-      "mu": 2.2,
-      "def_rank": 13.0,
-      "def_allowed": 1.5,
-      "carry_share": 0.126,
-      "tgt_share": 0.0,
-      "rz_share": 0.034,
-      "implied_total": 24.2,
-      "spread": 3.0,
-      "wind": 9.0,
-      "td_rate": 0.125,
-      "role": null,
-      "range": [
-       1.0,
-       2.9
-      ],
-      "new_role": false,
-      "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
-     }
-    },
-    {
-     "rank": 3,
      "player_id": "00-0036554",
      "name": "Nico Collins",
      "pos": "WR",
@@ -18360,7 +18220,7 @@
       "rz_share": 0.051,
       "implied_total": 24.2,
       "spread": 3.0,
-      "wind": 9.0,
+      "wind": 11.0,
       "td_rate": 0.438,
       "role": {
        "kind": "recs",
@@ -18376,6 +18236,146 @@
       "range": [
        2.9,
        6.0
+      ],
+      "new_role": false,
+      "qb_ctx": false,
+      "conf": "high",
+      "conf_why": []
+     }
+    },
+    {
+     "rank": 2,
+     "player_id": "00-0039163",
+     "name": "C.J. Stroud",
+     "pos": "QB",
+     "team": "HOU",
+     "opp": "WAS",
+     "market": "pass_yds",
+     "line": 249.5,
+     "label": "패싱 250야드 이상",
+     "prob": 61.1,
+     "status": "Active",
+     "game_id": "2026_14_HOU_WAS",
+     "odds": null,
+     "implied": null,
+     "edge": null,
+     "model_prob": null,
+     "market_prob": null,
+     "check": null,
+     "detail": {
+      "recent": [
+       {
+        "wk": 9,
+        "opp": "LAC",
+        "val": 384.0
+       },
+       {
+        "wk": 10,
+        "opp": "CLE",
+        "val": 211.0
+       },
+       {
+        "wk": 11,
+        "opp": "IND",
+        "val": 194.0
+       },
+       {
+        "wk": 12,
+        "opp": "BAL",
+        "val": 346.0
+       },
+       {
+        "wk": 13,
+        "opp": "PIT",
+        "val": 238.0
+       }
+      ],
+      "need": 250.0,
+      "recent_hits": 2,
+      "mu": 289.5,
+      "def_rank": 3.0,
+      "def_allowed": 259.0,
+      "carry_share": 0.126,
+      "tgt_share": 0.0,
+      "rz_share": 0.034,
+      "implied_total": 24.2,
+      "spread": 3.0,
+      "wind": 11.0,
+      "td_rate": 0.125,
+      "role": null,
+      "range": [
+       219.0,
+       324.0
+      ],
+      "new_role": false,
+      "qb_ctx": false,
+      "conf": "high",
+      "conf_why": []
+     }
+    },
+    {
+     "rank": 3,
+     "player_id": "00-0039163",
+     "name": "C.J. Stroud",
+     "pos": "QB",
+     "team": "HOU",
+     "opp": "WAS",
+     "market": "pass_tds",
+     "line": 1.5,
+     "label": "패싱 TD 2개 이상",
+     "prob": 60.6,
+     "status": "Active",
+     "game_id": "2026_14_HOU_WAS",
+     "odds": null,
+     "implied": null,
+     "edge": null,
+     "model_prob": null,
+     "market_prob": null,
+     "check": null,
+     "detail": {
+      "recent": [
+       {
+        "wk": 9,
+        "opp": "LAC",
+        "val": 5.0
+       },
+       {
+        "wk": 10,
+        "opp": "CLE",
+        "val": 3.0
+       },
+       {
+        "wk": 11,
+        "opp": "IND",
+        "val": 3.0
+       },
+       {
+        "wk": 12,
+        "opp": "BAL",
+        "val": 2.0
+       },
+       {
+        "wk": 13,
+        "opp": "PIT",
+        "val": 1.0
+       }
+      ],
+      "need": 2.0,
+      "recent_hits": 4,
+      "mu": 2.1,
+      "def_rank": 13.0,
+      "def_allowed": 1.5,
+      "carry_share": 0.126,
+      "tgt_share": 0.0,
+      "rz_share": 0.034,
+      "implied_total": 24.2,
+      "spread": 3.0,
+      "wind": 11.0,
+      "td_rate": 0.125,
+      "role": null,
+      "range": [
+       1.0,
+       2.7
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -18440,7 +18440,7 @@
       "rz_share": 0.016,
       "implied_total": 21.2,
       "spread": -3.0,
-      "wind": 9.0,
+      "wind": 11.0,
       "td_rate": 0.125,
       "role": {
        "kind": "recs",
@@ -18522,7 +18522,7 @@
       "rz_share": 0.094,
       "implied_total": 21.2,
       "spread": -3.0,
-      "wind": 9.0,
+      "wind": 11.0,
       "td_rate": 0.375,
       "role": {
        "kind": "recs",
@@ -18557,13 +18557,13 @@
      "market": "rec_yds",
      "line": 11.5,
      "label": "리시빙 11.5야드 이상",
-     "prob": 52.2,
+     "prob": 52.1,
      "status": "Active",
      "game_id": "2026_14_HOU_WAS",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": -1.1,
-     "model_prob": 52.9,
+     "edge": -1.2,
+     "model_prob": 52.6,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -18591,7 +18591,7 @@
       ],
       "need": 12.0,
       "recent_hits": 4,
-      "mu": 18.4,
+      "mu": 18.2,
       "def_rank": 1.0,
       "def_allowed": 81.4,
       "carry_share": 0.0,
@@ -18599,7 +18599,7 @@
       "rz_share": 0.342,
       "implied_total": 24.2,
       "spread": 3.0,
-      "wind": 9.0,
+      "wind": 11.0,
       "td_rate": 0.4,
       "role": {
        "kind": "rec",
@@ -18610,7 +18610,7 @@
        "catch": 0.77,
        "def": 1.05,
        "role_mu": 16.9,
-       "model_mu": 18.4
+       "model_mu": 18.2
       },
       "range": [
        2.0,
@@ -18679,7 +18679,7 @@
       "rz_share": 0.048,
       "implied_total": 24.2,
       "spread": 3.0,
-      "wind": 9.0,
+      "wind": 11.0,
       "td_rate": 0.188,
       "role": {
        "kind": "rec",
@@ -18704,88 +18704,6 @@
     },
     {
      "rank": 8,
-     "player_id": "00-0038977",
-     "name": "Tank Dell",
-     "pos": "WR",
-     "team": "HOU",
-     "opp": "WAS",
-     "market": "rec_yds",
-     "line": 33.5,
-     "label": "리시빙 33.5야드 이상",
-     "prob": 50.1,
-     "status": "Questionable",
-     "game_id": "2026_14_HOU_WAS",
-     "odds": -114.0,
-     "implied": 53.3,
-     "edge": -3.2,
-     "model_prob": 49.6,
-     "market_prob": 51.0,
-     "check": false,
-     "detail": {
-      "recent": [
-       {
-        "wk": 9,
-        "opp": "LAC",
-        "val": 105.0
-       },
-       {
-        "wk": 10,
-        "opp": "CLE",
-        "val": 21.0
-       },
-       {
-        "wk": 11,
-        "opp": "IND",
-        "val": 27.0
-       },
-       {
-        "wk": 12,
-        "opp": "BAL",
-        "val": 64.0
-       },
-       {
-        "wk": 13,
-        "opp": "PIT",
-        "val": 25.0
-       }
-      ],
-      "need": 34.0,
-      "recent_hits": 2,
-      "mu": 38.2,
-      "def_rank": 18.0,
-      "def_allowed": 137.6,
-      "carry_share": 0.018,
-      "tgt_share": 0.15,
-      "rz_share": 0.012,
-      "implied_total": 24.2,
-      "spread": 3.0,
-      "wind": 9.0,
-      "td_rate": 0.25,
-      "role": {
-       "kind": "rec",
-       "team_pass": 34.1,
-       "share": 0.15,
-       "exp_tgt": 4.9,
-       "ypt": 8.86,
-       "catch": 0.64,
-       "def": 0.97,
-       "role_mu": 41.6,
-       "model_mu": 38.2
-      },
-      "range": [
-       16.0,
-       56.0
-      ],
-      "new_role": false,
-      "qb_ctx": false,
-      "conf": "mid",
-      "conf_why": [
-       "status"
-      ]
-     }
-    },
-    {
-     "rank": 9,
      "player_id": "00-0039849",
      "name": "Marvin Harrison Jr.",
      "pos": "WR",
@@ -18841,7 +18759,7 @@
       "rz_share": 0.043,
       "implied_total": 24.2,
       "spread": 3.0,
-      "wind": 9.0,
+      "wind": 11.0,
       "td_rate": 0.312,
       "role": {
        "kind": "rec",
@@ -18865,6 +18783,88 @@
      }
     },
     {
+     "rank": 9,
+     "player_id": "00-0038977",
+     "name": "Tank Dell",
+     "pos": "WR",
+     "team": "HOU",
+     "opp": "WAS",
+     "market": "rec_yds",
+     "line": 33.5,
+     "label": "리시빙 33.5야드 이상",
+     "prob": 49.5,
+     "status": "Questionable",
+     "game_id": "2026_14_HOU_WAS",
+     "odds": -114.0,
+     "implied": 53.3,
+     "edge": -3.8,
+     "model_prob": 48.6,
+     "market_prob": 51.0,
+     "check": false,
+     "detail": {
+      "recent": [
+       {
+        "wk": 9,
+        "opp": "LAC",
+        "val": 105.0
+       },
+       {
+        "wk": 10,
+        "opp": "CLE",
+        "val": 21.0
+       },
+       {
+        "wk": 11,
+        "opp": "IND",
+        "val": 27.0
+       },
+       {
+        "wk": 12,
+        "opp": "BAL",
+        "val": 64.0
+       },
+       {
+        "wk": 13,
+        "opp": "PIT",
+        "val": 25.0
+       }
+      ],
+      "need": 34.0,
+      "recent_hits": 2,
+      "mu": 37.5,
+      "def_rank": 18.0,
+      "def_allowed": 137.6,
+      "carry_share": 0.018,
+      "tgt_share": 0.15,
+      "rz_share": 0.012,
+      "implied_total": 24.2,
+      "spread": 3.0,
+      "wind": 11.0,
+      "td_rate": 0.25,
+      "role": {
+       "kind": "rec",
+       "team_pass": 34.1,
+       "share": 0.15,
+       "exp_tgt": 4.9,
+       "ypt": 8.86,
+       "catch": 0.64,
+       "def": 0.97,
+       "role_mu": 41.6,
+       "model_mu": 37.5
+      },
+      "range": [
+       16.0,
+       55.0
+      ],
+      "new_role": false,
+      "qb_ctx": false,
+      "conf": "mid",
+      "conf_why": [
+       "status"
+      ]
+     }
+    },
+    {
      "rank": 10,
      "player_id": "00-0033699",
      "name": "Austin Ekeler",
@@ -18874,13 +18874,13 @@
      "market": "rush_yds",
      "line": 14.5,
      "label": "러싱 14.5야드 이상",
-     "prob": 52.6,
+     "prob": 52.4,
      "status": "Active",
      "game_id": "2026_14_HOU_WAS",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": -0.7,
-     "model_prob": 53.4,
+     "edge": -0.9,
+     "model_prob": 53.1,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -18913,7 +18913,7 @@
       ],
       "need": 15.0,
       "recent_hits": 4,
-      "mu": 22.5,
+      "mu": 22.2,
       "def_rank": 17.0,
       "def_allowed": 90.0,
       "carry_share": 0.217,
@@ -18921,7 +18921,7 @@
       "rz_share": 0.04,
       "implied_total": 21.2,
       "spread": -3.0,
-      "wind": 9.0,
+      "wind": 11.0,
       "td_rate": 0.0,
       "role": {
        "kind": "rush",
@@ -18931,11 +18931,11 @@
        "ypc": 3.83,
        "def": 0.97,
        "role_mu": 20.1,
-       "model_mu": 22.5
+       "model_mu": 22.2
       },
       "range": [
        5.0,
-       33.0
+       32.0
       ],
       "new_role": false,
       "qb_ctx": true,
@@ -18955,13 +18955,13 @@
      "market": "rec_yds",
      "line": 20.5,
      "label": "리시빙 20.5야드 이상",
-     "prob": 46.9,
+     "prob": 47.1,
      "status": "Active",
      "game_id": "2026_14_HOU_WAS",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": -6.4,
-     "model_prob": 44.6,
+     "edge": -6.2,
+     "model_prob": 45.0,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -18994,7 +18994,7 @@
       ],
       "need": 21.0,
       "recent_hits": 2,
-      "mu": 22.7,
+      "mu": 22.9,
       "def_rank": 1.0,
       "def_allowed": 81.4,
       "carry_share": 0.0,
@@ -19002,7 +19002,7 @@
       "rz_share": 0.087,
       "implied_total": 24.2,
       "spread": 3.0,
-      "wind": 9.0,
+      "wind": 11.0,
       "td_rate": 0.125,
       "role": {
        "kind": "rec",
@@ -19013,7 +19013,7 @@
        "catch": 0.74,
        "def": 1.05,
        "role_mu": 27.7,
-       "model_mu": 22.7
+       "model_mu": 22.9
       },
       "range": [
        6.0,
@@ -19082,7 +19082,7 @@
       "rz_share": 0.034,
       "implied_total": 24.2,
       "spread": 3.0,
-      "wind": 9.0,
+      "wind": 11.0,
       "td_rate": 0.125,
       "role": {
        "kind": "rush",
@@ -19114,13 +19114,13 @@
      "market": "rec_yds",
      "line": 62.5,
      "label": "리시빙 62.5야드 이상",
-     "prob": 45.4,
+     "prob": 45.6,
      "status": "Active",
      "game_id": "2026_14_HOU_WAS",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": -7.8,
-     "model_prob": 42.4,
+     "edge": -7.7,
+     "model_prob": 42.7,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -19153,7 +19153,7 @@
       ],
       "need": 63.0,
       "recent_hits": 2,
-      "mu": 62.4,
+      "mu": 62.7,
       "def_rank": 18.0,
       "def_allowed": 137.6,
       "carry_share": 0.003,
@@ -19161,7 +19161,7 @@
       "rz_share": 0.051,
       "implied_total": 24.2,
       "spread": 3.0,
-      "wind": 9.0,
+      "wind": 11.0,
       "td_rate": 0.438,
       "role": {
        "kind": "rec",
@@ -19172,11 +19172,11 @@
        "catch": 0.61,
        "def": 0.97,
        "role_mu": 62.4,
-       "model_mu": 62.4
+       "model_mu": 62.7
       },
       "range": [
        33.0,
-       82.0
+       83.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -19241,7 +19241,7 @@
       "rz_share": 0.094,
       "implied_total": 21.2,
       "spread": -3.0,
-      "wind": 9.0,
+      "wind": 11.0,
       "td_rate": 0.375,
       "role": {
        "kind": "rec",
@@ -19323,7 +19323,7 @@
       "rz_share": 0.306,
       "implied_total": 24.2,
       "spread": 3.0,
-      "wind": 9.0,
+      "wind": 11.0,
       "td_rate": 0.188,
       "role": {
        "kind": "rec",
@@ -19364,8 +19364,8 @@
    },
    "weather": {
     "temp_f": 48,
-    "wind_mph": 5,
-    "precip_pct": 85
+    "wind_mph": 6,
+    "precip_pct": 34
    },
    "notes": [],
    "scenarios": [],
@@ -19574,86 +19574,6 @@
    "best15_prob": [
     {
      "rank": 1,
-     "player_id": "00-0039067",
-     "name": "Rashee Rice",
-     "pos": "WR",
-     "team": "KC",
-     "opp": "CIN",
-     "market": "receptions",
-     "line": 3.5,
-     "label": "리셉션 4개 이상",
-     "prob": 66.7,
-     "status": "Active",
-     "game_id": "2026_14_KC_CIN",
-     "odds": null,
-     "implied": null,
-     "edge": null,
-     "model_prob": null,
-     "market_prob": null,
-     "check": null,
-     "detail": {
-      "recent": [
-       {
-        "wk": 9,
-        "opp": "NYJ",
-        "val": 5.0
-       },
-       {
-        "wk": 10,
-        "opp": "ATL",
-        "val": 5.0
-       },
-       {
-        "wk": 11,
-        "opp": "ARI",
-        "val": 6.0
-       },
-       {
-        "wk": 12,
-        "opp": "BUF",
-        "val": 2.0
-       },
-       {
-        "wk": 13,
-        "opp": "LA",
-        "val": 4.0
-       }
-      ],
-      "need": 4.0,
-      "recent_hits": 4,
-      "mu": 4.7,
-      "def_rank": 14.0,
-      "def_allowed": 10.8,
-      "carry_share": 0.002,
-      "tgt_share": 0.203,
-      "rz_share": 0.137,
-      "implied_total": 25.5,
-      "spread": 2.5,
-      "wind": 5.0,
-      "td_rate": 0.312,
-      "role": {
-       "kind": "recs",
-       "team_pass": 35.6,
-       "share": 0.203,
-       "exp_tgt": 6.9,
-       "ypt": 8.22,
-       "catch": 0.69,
-       "def": 1.03,
-       "role_mu": 4.7,
-       "model_mu": 4.7
-      },
-      "range": [
-       3.0,
-       6.1
-      ],
-      "new_role": false,
-      "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
-     }
-    },
-    {
-     "rank": 2,
      "player_id": "00-0038134",
      "name": "Kenneth Walker III",
      "pos": "RB",
@@ -19709,7 +19629,7 @@
       "rz_share": 0.603,
       "implied_total": 25.5,
       "spread": 2.5,
-      "wind": 5.0,
+      "wind": 6.0,
       "td_rate": 0.562,
       "role": {
        "kind": "recs",
@@ -19724,7 +19644,7 @@
       },
       "range": [
        1.9,
-       4.7
+       4.8
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -19733,7 +19653,7 @@
      }
     },
     {
-     "rank": 3,
+     "rank": 2,
      "player_id": "00-0038597",
      "name": "Chase Brown",
      "pos": "RB",
@@ -19789,7 +19709,7 @@
       "rz_share": 0.118,
       "implied_total": 23.0,
       "spread": -2.5,
-      "wind": 5.0,
+      "wind": 6.0,
       "td_rate": 0.312,
       "role": {
        "kind": "recs",
@@ -19803,7 +19723,7 @@
        "model_mu": 3.6
       },
       "range": [
-       2.0,
+       2.1,
        5.1
       ],
       "new_role": false,
@@ -19813,16 +19733,16 @@
      }
     },
     {
-     "rank": 4,
-     "player_id": "00-0033873",
-     "name": "Patrick Mahomes",
-     "pos": "QB",
+     "rank": 3,
+     "player_id": "00-0039067",
+     "name": "Rashee Rice",
+     "pos": "WR",
      "team": "KC",
      "opp": "CIN",
-     "market": "pass_yds",
-     "line": 224.5,
-     "label": "패싱 225야드 이상",
-     "prob": 61.4,
+     "market": "receptions",
+     "line": 3.5,
+     "label": "리셉션 4개 이상",
+     "prob": 62.7,
      "status": "Active",
      "game_id": "2026_14_KC_CIN",
      "odds": null,
@@ -19836,45 +19756,55 @@
        {
         "wk": 9,
         "opp": "NYJ",
-        "val": 242.0
+        "val": 5.0
        },
        {
         "wk": 10,
         "opp": "ATL",
-        "val": 348.0
+        "val": 5.0
        },
        {
         "wk": 11,
         "opp": "ARI",
-        "val": 324.0
+        "val": 6.0
        },
        {
         "wk": 12,
         "opp": "BUF",
-        "val": 174.0
+        "val": 2.0
        },
        {
         "wk": 13,
         "opp": "LA",
-        "val": 315.0
+        "val": 4.0
        }
       ],
-      "need": 225.0,
+      "need": 4.0,
       "recent_hits": 4,
-      "mu": 245.0,
-      "def_rank": 18.0,
-      "def_allowed": 222.8,
-      "carry_share": 0.113,
-      "tgt_share": 0.0,
-      "rz_share": 0.02,
+      "mu": 4.6,
+      "def_rank": 14.0,
+      "def_allowed": 10.8,
+      "carry_share": 0.002,
+      "tgt_share": 0.203,
+      "rz_share": 0.137,
       "implied_total": 25.5,
       "spread": 2.5,
-      "wind": 5.0,
-      "td_rate": 0.125,
-      "role": null,
+      "wind": 6.0,
+      "td_rate": 0.312,
+      "role": {
+       "kind": "recs",
+       "team_pass": 35.6,
+       "share": 0.203,
+       "exp_tgt": 6.9,
+       "ypt": 8.22,
+       "catch": 0.69,
+       "def": 1.03,
+       "role_mu": 4.7,
+       "model_mu": 4.6
+      },
       "range": [
-       201.0,
-       300.0
+       3.0,
+       6.2
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -19883,7 +19813,7 @@
      }
     },
     {
-     "rank": 5,
+     "rank": 4,
      "player_id": "00-0030506",
      "name": "Travis Kelce",
      "pos": "TE",
@@ -19892,7 +19822,7 @@
      "market": "receptions",
      "line": 3.5,
      "label": "리셉션 4개 이상",
-     "prob": 59.8,
+     "prob": 59.4,
      "status": "Active",
      "game_id": "2026_14_KC_CIN",
      "odds": null,
@@ -19931,7 +19861,7 @@
       ],
       "need": 4.0,
       "recent_hits": 3,
-      "mu": 4.0,
+      "mu": 3.9,
       "def_rank": 20.0,
       "def_allowed": 4.4,
       "carry_share": 0.003,
@@ -19939,7 +19869,7 @@
       "rz_share": 0.056,
       "implied_total": 25.5,
       "spread": 2.5,
-      "wind": 5.0,
+      "wind": 6.0,
       "td_rate": 0.25,
       "role": {
        "kind": "recs",
@@ -19950,10 +19880,10 @@
        "catch": 0.68,
        "def": 0.98,
        "role_mu": 4.2,
-       "model_mu": 4.0
+       "model_mu": 3.9
       },
       "range": [
-       2.6,
+       2.5,
        5.3
       ],
       "new_role": false,
@@ -19963,7 +19893,7 @@
      }
     },
     {
-     "rank": 6,
+     "rank": 5,
      "player_id": "00-0036900",
      "name": "Ja'Marr Chase",
      "pos": "WR",
@@ -19972,7 +19902,7 @@
      "market": "receptions",
      "line": 5.5,
      "label": "리셉션 6개 이상",
-     "prob": 59.5,
+     "prob": 59.1,
      "status": "Active",
      "game_id": "2026_14_KC_CIN",
      "odds": null,
@@ -20011,7 +19941,7 @@
       ],
       "need": 6.0,
       "recent_hits": 3,
-      "mu": 6.4,
+      "mu": 6.3,
       "def_rank": 28.0,
       "def_allowed": 8.5,
       "carry_share": 0.0,
@@ -20019,7 +19949,7 @@
       "rz_share": 0.143,
       "implied_total": 23.0,
       "spread": -2.5,
-      "wind": 5.0,
+      "wind": 6.0,
       "td_rate": 0.5,
       "role": {
        "kind": "recs",
@@ -20030,11 +19960,81 @@
        "catch": 0.67,
        "def": 0.86,
        "role_mu": 8.3,
-       "model_mu": 6.4
+       "model_mu": 6.3
       },
       "range": [
        4.0,
-       8.3
+       8.2
+      ],
+      "new_role": false,
+      "qb_ctx": false,
+      "conf": "high",
+      "conf_why": []
+     }
+    },
+    {
+     "rank": 6,
+     "player_id": "00-0033873",
+     "name": "Patrick Mahomes",
+     "pos": "QB",
+     "team": "KC",
+     "opp": "CIN",
+     "market": "pass_yds",
+     "line": 224.5,
+     "label": "패싱 225야드 이상",
+     "prob": 58.9,
+     "status": "Active",
+     "game_id": "2026_14_KC_CIN",
+     "odds": null,
+     "implied": null,
+     "edge": null,
+     "model_prob": null,
+     "market_prob": null,
+     "check": null,
+     "detail": {
+      "recent": [
+       {
+        "wk": 9,
+        "opp": "NYJ",
+        "val": 242.0
+       },
+       {
+        "wk": 10,
+        "opp": "ATL",
+        "val": 348.0
+       },
+       {
+        "wk": 11,
+        "opp": "ARI",
+        "val": 324.0
+       },
+       {
+        "wk": 12,
+        "opp": "BUF",
+        "val": 174.0
+       },
+       {
+        "wk": 13,
+        "opp": "LA",
+        "val": 315.0
+       }
+      ],
+      "need": 225.0,
+      "recent_hits": 4,
+      "mu": 238.4,
+      "def_rank": 18.0,
+      "def_allowed": 222.8,
+      "carry_share": 0.113,
+      "tgt_share": 0.0,
+      "rz_share": 0.02,
+      "implied_total": 25.5,
+      "spread": 2.5,
+      "wind": 6.0,
+      "td_rate": 0.125,
+      "role": null,
+      "range": [
+       196.0,
+       292.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -20052,7 +20052,7 @@
      "market": "receptions",
      "line": 3.5,
      "label": "리셉션 4개 이상",
-     "prob": 62.6,
+     "prob": 62.3,
      "status": "Active",
      "game_id": "2026_14_KC_CIN",
      "odds": null,
@@ -20099,7 +20099,7 @@
       "rz_share": 0.07,
       "implied_total": 23.0,
       "spread": -2.5,
-      "wind": 5.0,
+      "wind": 6.0,
       "td_rate": 0.562,
       "role": {
        "kind": "recs",
@@ -20134,13 +20134,13 @@
      "market": "rec_yds",
      "line": 44.5,
      "label": "리시빙 44.5야드 이상",
-     "prob": 56.8,
+     "prob": 56.7,
      "status": "Active",
      "game_id": "2026_14_KC_CIN",
      "odds": -114.0,
      "implied": 53.3,
      "edge": 3.5,
-     "model_prob": 59.9,
+     "model_prob": 59.8,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -20181,7 +20181,7 @@
       "rz_share": 0.137,
       "implied_total": 25.5,
       "spread": 2.5,
-      "wind": 5.0,
+      "wind": 6.0,
       "td_rate": 0.312,
       "role": {
        "kind": "rec",
@@ -20206,76 +20206,6 @@
     },
     {
      "rank": 9,
-     "player_id": "00-0036442",
-     "name": "Joe Burrow",
-     "pos": "QB",
-     "team": "CIN",
-     "opp": "KC",
-     "market": "pass_yds",
-     "line": 249.5,
-     "label": "패싱 250야드 이상",
-     "prob": 56.5,
-     "status": "Active",
-     "game_id": "2026_14_KC_CIN",
-     "odds": null,
-     "implied": null,
-     "edge": null,
-     "model_prob": null,
-     "market_prob": null,
-     "check": null,
-     "detail": {
-      "recent": [
-       {
-        "wk": 9,
-        "opp": "ATL",
-        "val": 271.0
-       },
-       {
-        "wk": 10,
-        "opp": "PIT",
-        "val": 409.0
-       },
-       {
-        "wk": 11,
-        "opp": "WAS",
-        "val": 300.0
-       },
-       {
-        "wk": 12,
-        "opp": "NO",
-        "val": 141.0
-       },
-       {
-        "wk": 13,
-        "opp": "CLE",
-        "val": 306.0
-       }
-      ],
-      "need": 250.0,
-      "recent_hits": 4,
-      "mu": 271.3,
-      "def_rank": 27.0,
-      "def_allowed": 187.0,
-      "carry_share": 0.123,
-      "tgt_share": 0.0,
-      "rz_share": 0.163,
-      "implied_total": 23.0,
-      "spread": -2.5,
-      "wind": 5.0,
-      "td_rate": 0.25,
-      "role": null,
-      "range": [
-       204.0,
-       310.0
-      ],
-      "new_role": false,
-      "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
-     }
-    },
-    {
-     "rank": 10,
      "player_id": "00-0040890",
      "name": "Cyrus Allen",
      "pos": "WR",
@@ -20284,13 +20214,13 @@
      "market": "rec_yds",
      "line": 11.5,
      "label": "리시빙 11.5야드 이상",
-     "prob": 56.4,
+     "prob": 56.3,
      "status": "Active",
      "game_id": "2026_14_KC_CIN",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": 3.1,
-     "model_prob": 59.3,
+     "edge": 3.0,
+     "model_prob": 59.1,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -20323,7 +20253,7 @@
       ],
       "need": 12.0,
       "recent_hits": 4,
-      "mu": 21.8,
+      "mu": 21.6,
       "def_rank": 15.0,
       "def_allowed": 142.6,
       "carry_share": 0.0,
@@ -20331,7 +20261,7 @@
       "rz_share": 0.0,
       "implied_total": 25.5,
       "spread": 2.5,
-      "wind": 5.0,
+      "wind": 6.0,
       "td_rate": 0.091,
       "role": {
        "kind": "rec",
@@ -20342,10 +20272,10 @@
        "catch": 0.58,
        "def": 1.03,
        "role_mu": 21.2,
-       "model_mu": 21.8
+       "model_mu": 21.6
       },
       "range": [
-       5.0,
+       4.0,
        32.0
       ],
       "new_role": false,
@@ -20355,7 +20285,7 @@
      }
     },
     {
-     "rank": 11,
+     "rank": 10,
      "player_id": "00-0036442",
      "name": "Joe Burrow",
      "pos": "QB",
@@ -20411,7 +20341,7 @@
       "rz_share": 0.163,
       "implied_total": 23.0,
       "spread": -2.5,
-      "wind": 5.0,
+      "wind": 6.0,
       "td_rate": 0.25,
       "role": null,
       "range": [
@@ -20425,7 +20355,7 @@
      }
     },
     {
-     "rank": 12,
+     "rank": 11,
      "player_id": "00-0039894",
      "name": "Xavier Worthy",
      "pos": "WR",
@@ -20434,13 +20364,13 @@
      "market": "rec_yds",
      "line": 20.5,
      "label": "리시빙 20.5야드 이상",
-     "prob": 55.6,
+     "prob": 55.5,
      "status": "Active",
      "game_id": "2026_14_KC_CIN",
      "odds": -114.0,
      "implied": 53.3,
      "edge": 2.3,
-     "model_prob": 58.1,
+     "model_prob": 58.0,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -20473,7 +20403,7 @@
       ],
       "need": 21.0,
       "recent_hits": 3,
-      "mu": 31.6,
+      "mu": 31.5,
       "def_rank": 15.0,
       "def_allowed": 142.6,
       "carry_share": 0.002,
@@ -20481,7 +20411,7 @@
       "rz_share": 0.03,
       "implied_total": 25.5,
       "spread": 2.5,
-      "wind": 5.0,
+      "wind": 6.0,
       "td_rate": 0.125,
       "role": {
        "kind": "rec",
@@ -20492,7 +20422,7 @@
        "catch": 0.61,
        "def": 1.03,
        "role_mu": 33.3,
-       "model_mu": 31.6
+       "model_mu": 31.5
       },
       "range": [
        11.0,
@@ -20505,7 +20435,7 @@
      }
     },
     {
-     "rank": 13,
+     "rank": 12,
      "player_id": "00-0041116",
      "name": "Jack Endries",
      "pos": "TE",
@@ -20519,7 +20449,7 @@
      "game_id": "2026_14_KC_CIN",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": 2.3,
+     "edge": 2.2,
      "model_prob": 58.0,
      "market_prob": 51.0,
      "check": false,
@@ -20553,7 +20483,7 @@
       ],
       "need": 11.0,
       "recent_hits": 2,
-      "mu": 19.0,
+      "mu": 18.9,
       "def_rank": 19.0,
       "def_allowed": 51.0,
       "carry_share": 0.0,
@@ -20561,7 +20491,7 @@
       "rz_share": 0.03,
       "implied_total": 23.0,
       "spread": -2.5,
-      "wind": 5.0,
+      "wind": 6.0,
       "td_rate": 0.143,
       "role": {
        "kind": "rec",
@@ -20572,11 +20502,81 @@
        "catch": 0.75,
        "def": 0.92,
        "role_mu": 18.7,
-       "model_mu": 19.0
+       "model_mu": 18.9
       },
       "range": [
        4.0,
        28.0
+      ],
+      "new_role": false,
+      "qb_ctx": false,
+      "conf": "high",
+      "conf_why": []
+     }
+    },
+    {
+     "rank": 13,
+     "player_id": "00-0036442",
+     "name": "Joe Burrow",
+     "pos": "QB",
+     "team": "CIN",
+     "opp": "KC",
+     "market": "pass_yds",
+     "line": 249.5,
+     "label": "패싱 250야드 이상",
+     "prob": 55.3,
+     "status": "Active",
+     "game_id": "2026_14_KC_CIN",
+     "odds": null,
+     "implied": null,
+     "edge": null,
+     "model_prob": null,
+     "market_prob": null,
+     "check": null,
+     "detail": {
+      "recent": [
+       {
+        "wk": 9,
+        "opp": "ATL",
+        "val": 271.0
+       },
+       {
+        "wk": 10,
+        "opp": "PIT",
+        "val": 409.0
+       },
+       {
+        "wk": 11,
+        "opp": "WAS",
+        "val": 300.0
+       },
+       {
+        "wk": 12,
+        "opp": "NO",
+        "val": 141.0
+       },
+       {
+        "wk": 13,
+        "opp": "CLE",
+        "val": 306.0
+       }
+      ],
+      "need": 250.0,
+      "recent_hits": 4,
+      "mu": 269.4,
+      "def_rank": 27.0,
+      "def_allowed": 187.0,
+      "carry_share": 0.123,
+      "tgt_share": 0.0,
+      "rz_share": 0.163,
+      "implied_total": 23.0,
+      "spread": -2.5,
+      "wind": 6.0,
+      "td_rate": 0.25,
+      "role": null,
+      "range": [
+       203.0,
+       307.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -20594,13 +20594,13 @@
      "market": "td",
      "line": null,
      "label": "애니타임 터치다운",
-     "prob": 54.1,
+     "prob": 54.4,
      "status": "Active",
      "game_id": "2026_14_KC_CIN",
      "odds": -195.0,
      "implied": 66.1,
-     "edge": -12.0,
-     "model_prob": 51.5,
+     "edge": -11.7,
+     "model_prob": 51.9,
      "market_prob": 59.0,
      "check": false,
      "detail": {
@@ -20641,7 +20641,7 @@
       "rz_share": 0.603,
       "implied_total": 25.5,
       "spread": 2.5,
-      "wind": 5.0,
+      "wind": 6.0,
       "td_rate": 0.562,
       "role": null,
       "range": null,
@@ -20661,13 +20661,13 @@
      "market": "rec_yds",
      "line": 15.5,
      "label": "리시빙 15.5야드 이상",
-     "prob": 52.9,
+     "prob": 52.8,
      "status": "Active",
      "game_id": "2026_14_KC_CIN",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": -0.4,
-     "model_prob": 53.9,
+     "edge": -0.5,
+     "model_prob": 53.8,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -20700,7 +20700,7 @@
       ],
       "need": 16.0,
       "recent_hits": 4,
-      "mu": 23.3,
+      "mu": 23.2,
       "def_rank": 18.0,
       "def_allowed": 28.6,
       "carry_share": 0.385,
@@ -20708,7 +20708,7 @@
       "rz_share": 0.276,
       "implied_total": 25.5,
       "spread": 2.5,
-      "wind": 5.0,
+      "wind": 6.0,
       "td_rate": 0.385,
       "role": {
        "kind": "rec",
@@ -20719,10 +20719,10 @@
        "catch": 0.85,
        "def": 0.9,
        "role_mu": 27.9,
-       "model_mu": 23.3
+       "model_mu": 23.2
       },
       "range": [
-       7.0,
+       6.0,
        36.0
       ],
       "new_role": false,
@@ -20743,13 +20743,13 @@
      "market": "rec_yds",
      "line": 44.5,
      "label": "리시빙 44.5야드 이상",
-     "prob": 56.8,
+     "prob": 56.7,
      "status": "Active",
      "game_id": "2026_14_KC_CIN",
      "odds": -114.0,
      "implied": 53.3,
      "edge": 3.5,
-     "model_prob": 59.9,
+     "model_prob": 59.8,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -20790,7 +20790,7 @@
       "rz_share": 0.137,
       "implied_total": 25.5,
       "spread": 2.5,
-      "wind": 5.0,
+      "wind": 6.0,
       "td_rate": 0.312,
       "role": {
        "kind": "rec",
@@ -20823,13 +20823,13 @@
      "market": "rec_yds",
      "line": 11.5,
      "label": "리시빙 11.5야드 이상",
-     "prob": 56.4,
+     "prob": 56.3,
      "status": "Active",
      "game_id": "2026_14_KC_CIN",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": 3.1,
-     "model_prob": 59.3,
+     "edge": 3.0,
+     "model_prob": 59.1,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -20862,7 +20862,7 @@
       ],
       "need": 12.0,
       "recent_hits": 4,
-      "mu": 21.8,
+      "mu": 21.6,
       "def_rank": 15.0,
       "def_allowed": 142.6,
       "carry_share": 0.0,
@@ -20870,7 +20870,7 @@
       "rz_share": 0.0,
       "implied_total": 25.5,
       "spread": 2.5,
-      "wind": 5.0,
+      "wind": 6.0,
       "td_rate": 0.091,
       "role": {
        "kind": "rec",
@@ -20881,10 +20881,10 @@
        "catch": 0.58,
        "def": 1.03,
        "role_mu": 21.2,
-       "model_mu": 21.8
+       "model_mu": 21.6
       },
       "range": [
-       5.0,
+       4.0,
        32.0
       ],
       "new_role": false,
@@ -20903,13 +20903,13 @@
      "market": "rec_yds",
      "line": 20.5,
      "label": "리시빙 20.5야드 이상",
-     "prob": 55.6,
+     "prob": 55.5,
      "status": "Active",
      "game_id": "2026_14_KC_CIN",
      "odds": -114.0,
      "implied": 53.3,
      "edge": 2.3,
-     "model_prob": 58.1,
+     "model_prob": 58.0,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -20942,7 +20942,7 @@
       ],
       "need": 21.0,
       "recent_hits": 3,
-      "mu": 31.6,
+      "mu": 31.5,
       "def_rank": 15.0,
       "def_allowed": 142.6,
       "carry_share": 0.002,
@@ -20950,7 +20950,7 @@
       "rz_share": 0.03,
       "implied_total": 25.5,
       "spread": 2.5,
-      "wind": 5.0,
+      "wind": 6.0,
       "td_rate": 0.125,
       "role": {
        "kind": "rec",
@@ -20961,7 +20961,7 @@
        "catch": 0.61,
        "def": 1.03,
        "role_mu": 33.3,
-       "model_mu": 31.6
+       "model_mu": 31.5
       },
       "range": [
        11.0,
@@ -20988,7 +20988,7 @@
      "game_id": "2026_14_KC_CIN",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": 2.3,
+     "edge": 2.2,
      "model_prob": 58.0,
      "market_prob": 51.0,
      "check": false,
@@ -21022,7 +21022,7 @@
       ],
       "need": 11.0,
       "recent_hits": 2,
-      "mu": 19.0,
+      "mu": 18.9,
       "def_rank": 19.0,
       "def_allowed": 51.0,
       "carry_share": 0.0,
@@ -21030,7 +21030,7 @@
       "rz_share": 0.03,
       "implied_total": 23.0,
       "spread": -2.5,
-      "wind": 5.0,
+      "wind": 6.0,
       "td_rate": 0.143,
       "role": {
        "kind": "rec",
@@ -21041,7 +21041,7 @@
        "catch": 0.75,
        "def": 0.92,
        "role_mu": 18.7,
-       "model_mu": 19.0
+       "model_mu": 18.9
       },
       "range": [
        4.0,
@@ -22945,8 +22945,8 @@
    },
    "weather": {
     "temp_f": 47,
-    "wind_mph": 3,
-    "precip_pct": 77
+    "wind_mph": 4,
+    "precip_pct": 70
    },
    "notes": [],
    "scenarios": [],
@@ -23007,13 +23007,6 @@
      "position": "WR",
      "status": "Active",
      "injury": ""
-    },
-    {
-     "player_display_name": "Irvin Charles",
-     "team": "SEA",
-     "position": "WR",
-     "status": "제한 훈련",
-     "injury": null
     },
     {
      "player_display_name": "Rashid Shaheed",
@@ -23165,7 +23158,7 @@
       "rz_share": 0.074,
       "implied_total": 24.5,
       "spread": 9.5,
-      "wind": 3.0,
+      "wind": 4.0,
       "td_rate": 0.625,
       "role": {
        "kind": "recs",
@@ -23239,7 +23232,7 @@
       ],
       "need": 50.0,
       "recent_hits": 5,
-      "mu": 64.4,
+      "mu": 64.5,
       "def_rank": 12.0,
       "def_allowed": 91.1,
       "carry_share": 0.468,
@@ -23247,7 +23240,7 @@
       "rz_share": 0.204,
       "implied_total": 24.5,
       "spread": 9.5,
-      "wind": 3.0,
+      "wind": 4.0,
       "td_rate": 0.25,
       "role": {
        "kind": "rush",
@@ -23257,11 +23250,11 @@
        "ypc": 3.95,
        "def": 1.01,
        "role_mu": 69.2,
-       "model_mu": 64.4
+       "model_mu": 64.5
       },
       "range": [
        38.0,
-       88.0
+       89.0
       ],
       "new_role": false,
       "qb_ctx": true,
@@ -23328,7 +23321,7 @@
       "rz_share": 0.16,
       "implied_total": 15.0,
       "spread": -9.5,
-      "wind": 3.0,
+      "wind": 4.0,
       "td_rate": 0.438,
       "role": {
        "kind": "recs",
@@ -23408,7 +23401,7 @@
       "rz_share": 0.085,
       "implied_total": 15.0,
       "spread": -9.5,
-      "wind": 3.0,
+      "wind": 4.0,
       "td_rate": 0.25,
       "role": {
        "kind": "recs",
@@ -23441,7 +23434,7 @@
      "market": "pass_tds",
      "line": 1.5,
      "label": "패싱 TD 2개 이상",
-     "prob": 56.1,
+     "prob": 55.5,
      "status": "Active",
      "game_id": "2026_14_NYG_SEA",
      "odds": null,
@@ -23488,12 +23481,12 @@
       "rz_share": 0.015,
       "implied_total": 24.5,
       "spread": 9.5,
-      "wind": 3.0,
+      "wind": 4.0,
       "td_rate": 0.0,
       "role": null,
       "range": [
-       0.9,
-       2.8
+       1.0,
+       3.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -23511,13 +23504,13 @@
      "market": "rush_yds",
      "line": 32.5,
      "label": "러싱 32.5야드 이상",
-     "prob": 53.2,
+     "prob": 53.4,
      "status": "Active",
      "game_id": "2026_14_NYG_SEA",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": -0.1,
-     "model_prob": 54.3,
+     "edge": 0.1,
+     "model_prob": 54.7,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -23550,7 +23543,7 @@
       ],
       "need": 33.0,
       "recent_hits": 5,
-      "mu": 41.5,
+      "mu": 42.1,
       "def_rank": 26.0,
       "def_allowed": 60.0,
       "carry_share": 0.528,
@@ -23558,7 +23551,7 @@
       "rz_share": 0.276,
       "implied_total": 15.0,
       "spread": -9.5,
-      "wind": 3.0,
+      "wind": 4.0,
       "td_rate": 0.5,
       "role": {
        "kind": "rush",
@@ -23568,11 +23561,11 @@
        "ypc": 4.14,
        "def": 0.79,
        "role_mu": 40.8,
-       "model_mu": 41.5
+       "model_mu": 42.1
       },
       "range": [
        17.0,
-       60.0
+       61.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -23637,7 +23630,7 @@
       "rz_share": 0.276,
       "implied_total": 15.0,
       "spread": -9.5,
-      "wind": 3.0,
+      "wind": 4.0,
       "td_rate": 0.5,
       "role": {
        "kind": "rec",
@@ -23670,13 +23663,13 @@
      "market": "rec_yds",
      "line": 32.5,
      "label": "리시빙 32.5야드 이상",
-     "prob": 52.4,
+     "prob": 52.3,
      "status": "Active",
      "game_id": "2026_14_NYG_SEA",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": -0.9,
-     "model_prob": 53.2,
+     "edge": -1.0,
+     "model_prob": 53.0,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -23709,7 +23702,7 @@
       ],
       "need": 33.0,
       "recent_hits": 3,
-      "mu": 40.0,
+      "mu": 39.8,
       "def_rank": 28.0,
       "def_allowed": 104.4,
       "carry_share": 0.0,
@@ -23717,7 +23710,7 @@
       "rz_share": 0.0,
       "implied_total": 15.0,
       "spread": -9.5,
-      "wind": 3.0,
+      "wind": 4.0,
       "td_rate": 0.154,
       "role": {
        "kind": "rec",
@@ -23728,11 +23721,11 @@
        "catch": 0.55,
        "def": 0.84,
        "role_mu": 45.6,
-       "model_mu": 40.0
+       "model_mu": 39.8
       },
       "range": [
        17.0,
-       59.0
+       58.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -23797,7 +23790,7 @@
       "rz_share": 0.003,
       "implied_total": 15.0,
       "spread": -9.5,
-      "wind": 3.0,
+      "wind": 4.0,
       "td_rate": 0.0,
       "role": {
        "kind": "rec",
@@ -23877,7 +23870,7 @@
       "rz_share": 0.122,
       "implied_total": 24.5,
       "spread": 9.5,
-      "wind": 3.0,
+      "wind": 4.0,
       "td_rate": 0.312,
       "role": {
        "kind": "rec",
@@ -23904,6 +23897,75 @@
     },
     {
      "rank": 11,
+     "player_id": "00-0039165",
+     "name": "Zach Charbonnet",
+     "pos": "RB",
+     "team": "SEA",
+     "opp": "NYG",
+     "market": "td",
+     "line": null,
+     "label": "애니타임 터치다운",
+     "prob": 50.7,
+     "status": "Active",
+     "game_id": "2026_14_NYG_SEA",
+     "odds": -145.0,
+     "implied": 59.2,
+     "edge": -8.5,
+     "model_prob": 49.6,
+     "market_prob": 52.8,
+     "check": false,
+     "detail": {
+      "recent": [
+       {
+        "wk": 8,
+        "opp": "CHI",
+        "val": 0.0
+       },
+       {
+        "wk": 9,
+        "opp": "ARI",
+        "val": 0.0
+       },
+       {
+        "wk": 10,
+        "opp": "LV",
+        "val": 0.0
+       },
+       {
+        "wk": 12,
+        "opp": "SF",
+        "val": 0.0
+       },
+       {
+        "wk": 13,
+        "opp": "DAL",
+        "val": 2.0
+       }
+      ],
+      "need": null,
+      "recent_hits": 1,
+      "mu": null,
+      "def_rank": 15.0,
+      "def_allowed": 0.8,
+      "carry_share": 0.473,
+      "tgt_share": 0.09,
+      "rz_share": 0.318,
+      "implied_total": 24.5,
+      "spread": 9.5,
+      "wind": 4.0,
+      "td_rate": 0.438,
+      "role": null,
+      "range": null,
+      "new_role": false,
+      "qb_ctx": true,
+      "conf": "mid",
+      "conf_why": [
+       "qb_mid"
+      ]
+     }
+    },
+    {
+     "rank": 12,
      "player_id": "00-0037545",
      "name": "Rashid Shaheed",
      "pos": "WR",
@@ -23959,7 +24021,7 @@
       "rz_share": 0.037,
       "implied_total": 24.5,
       "spread": 9.5,
-      "wind": 3.0,
+      "wind": 4.0,
       "td_rate": 0.062,
       "role": {
        "kind": "rec",
@@ -23976,75 +24038,6 @@
        7.0,
        37.0
       ],
-      "new_role": false,
-      "qb_ctx": true,
-      "conf": "mid",
-      "conf_why": [
-       "qb_mid"
-      ]
-     }
-    },
-    {
-     "rank": 12,
-     "player_id": "00-0039165",
-     "name": "Zach Charbonnet",
-     "pos": "RB",
-     "team": "SEA",
-     "opp": "NYG",
-     "market": "td",
-     "line": null,
-     "label": "애니타임 터치다운",
-     "prob": 50.1,
-     "status": "Active",
-     "game_id": "2026_14_NYG_SEA",
-     "odds": -145.0,
-     "implied": 59.2,
-     "edge": -9.0,
-     "model_prob": 48.7,
-     "market_prob": 52.8,
-     "check": false,
-     "detail": {
-      "recent": [
-       {
-        "wk": 8,
-        "opp": "CHI",
-        "val": 0.0
-       },
-       {
-        "wk": 9,
-        "opp": "ARI",
-        "val": 0.0
-       },
-       {
-        "wk": 10,
-        "opp": "LV",
-        "val": 0.0
-       },
-       {
-        "wk": 12,
-        "opp": "SF",
-        "val": 0.0
-       },
-       {
-        "wk": 13,
-        "opp": "DAL",
-        "val": 2.0
-       }
-      ],
-      "need": null,
-      "recent_hits": 1,
-      "mu": null,
-      "def_rank": 15.0,
-      "def_allowed": 0.8,
-      "carry_share": 0.473,
-      "tgt_share": 0.09,
-      "rz_share": 0.318,
-      "implied_total": 24.5,
-      "spread": 9.5,
-      "wind": 3.0,
-      "td_rate": 0.438,
-      "role": null,
-      "range": null,
       "new_role": false,
       "qb_ctx": true,
       "conf": "mid",
@@ -24110,7 +24103,7 @@
       "rz_share": 0.26,
       "implied_total": 24.5,
       "spread": 9.5,
-      "wind": 3.0,
+      "wind": 4.0,
       "td_rate": 0.25,
       "role": {
        "kind": "rec",
@@ -24145,13 +24138,13 @@
      "market": "td",
      "line": null,
      "label": "애니타임 터치다운",
-     "prob": 45.3,
+     "prob": 45.2,
      "status": "Active",
      "game_id": "2026_14_NYG_SEA",
      "odds": -115.0,
      "implied": 53.5,
-     "edge": -8.2,
-     "model_prob": 44.0,
+     "edge": -8.3,
+     "model_prob": 43.9,
      "market_prob": 47.8,
      "check": false,
      "detail": {
@@ -24192,7 +24185,7 @@
       "rz_share": 0.074,
       "implied_total": 24.5,
       "spread": 9.5,
-      "wind": 3.0,
+      "wind": 4.0,
       "td_rate": 0.625,
       "role": null,
       "range": null,
@@ -24261,7 +24254,7 @@
       "rz_share": 0.318,
       "implied_total": 24.5,
       "spread": 9.5,
-      "wind": 3.0,
+      "wind": 4.0,
       "td_rate": 0.438,
       "role": {
        "kind": "rec",
@@ -24287,7 +24280,87 @@
      }
     }
    ],
-   "best15_edge": []
+   "best15_edge": [
+    {
+     "rank": 1,
+     "player_id": "00-0040715",
+     "name": "Cam Skattebo",
+     "pos": "RB",
+     "team": "NYG",
+     "opp": "SEA",
+     "market": "rush_yds",
+     "line": 32.5,
+     "label": "러싱 32.5야드 이상",
+     "prob": 53.4,
+     "status": "Active",
+     "game_id": "2026_14_NYG_SEA",
+     "odds": -114.0,
+     "implied": 53.3,
+     "edge": 0.1,
+     "model_prob": 54.7,
+     "market_prob": 51.0,
+     "check": false,
+     "detail": {
+      "recent": [
+       {
+        "wk": 5,
+        "opp": "WAS",
+        "val": 59.0
+       },
+       {
+        "wk": 7,
+        "opp": "HOU",
+        "val": 124.0
+       },
+       {
+        "wk": 10,
+        "opp": "WAS",
+        "val": 78.0
+       },
+       {
+        "wk": 11,
+        "opp": "JAX",
+        "val": 34.0
+       },
+       {
+        "wk": 12,
+        "opp": "IND",
+        "val": 53.0
+       }
+      ],
+      "need": 33.0,
+      "recent_hits": 5,
+      "mu": 42.1,
+      "def_rank": 26.0,
+      "def_allowed": 60.0,
+      "carry_share": 0.528,
+      "tgt_share": 0.096,
+      "rz_share": 0.276,
+      "implied_total": 15.0,
+      "spread": -9.5,
+      "wind": 4.0,
+      "td_rate": 0.5,
+      "role": {
+       "kind": "rush",
+       "team_car": 23.7,
+       "share": 0.528,
+       "exp_car": 12.5,
+       "ypc": 4.14,
+       "def": 0.79,
+       "role_mu": 40.8,
+       "model_mu": 42.1
+      },
+      "range": [
+       17.0,
+       61.0
+      ],
+      "new_role": false,
+      "qb_ctx": false,
+      "conf": "high",
+      "conf_why": []
+     }
+    }
+   ]
   },
   {
    "game_id": "2026_14_LA_SF",
@@ -26066,8 +26139,8 @@
     "home": 24.0
    },
    "weather": {
-    "temp_f": 32,
-    "wind_mph": 9,
+    "temp_f": 25,
+    "wind_mph": 4,
     "precip_pct": 0
    },
    "notes": [
@@ -26093,15 +26166,15 @@
      "own_picks": [
       {
        "label": "애니타임 터치다운",
-       "prob": 42.8
+       "prob": 43.2
       },
       {
        "label": "리시빙 19.5야드 이상",
-       "prob": 39.3
+       "prob": 39.7
       },
       {
        "label": "러싱 54.5야드 이상",
-       "prob": 37.9
+       "prob": 37.3
       }
      ],
      "effects": [
@@ -26111,7 +26184,7 @@
        "label": "러싱 6.5야드 이상",
        "market": "rush_yds",
        "line": 6.5,
-       "prob_play": 70.9,
+       "prob_play": 70.8,
        "prob_out": 79.2
       },
       {
@@ -26120,8 +26193,8 @@
        "label": "리셉션 4개 이상",
        "market": "receptions",
        "line": 3.5,
-       "prob_play": 62.4,
-       "prob_out": 68.0
+       "prob_play": 62.9,
+       "prob_out": 68.2
       },
       {
        "player_id": "00-0040667",
@@ -26129,8 +26202,8 @@
        "label": "리셉션 5개 이상",
        "market": "receptions",
        "line": 4.5,
-       "prob_play": 61.6,
-       "prob_out": 65.2
+       "prob_play": 62.0,
+       "prob_out": 65.6
       },
       {
        "player_id": "00-0038996",
@@ -26138,17 +26211,8 @@
        "label": "리시빙 32.5야드 이상",
        "market": "rec_yds",
        "line": 32.5,
-       "prob_play": 46.6,
-       "prob_out": 50.1
-      },
-      {
-       "player_id": "00-0040667",
-       "name": "Matthew Golden",
-       "label": "리시빙 70.5야드 이상",
-       "market": "rec_yds",
-       "line": 70.5,
-       "prob_play": 42.6,
-       "prob_out": 45.3
+       "prob_play": 46.8,
+       "prob_out": 50.3
       },
       {
        "player_id": "00-0038124",
@@ -26156,8 +26220,17 @@
        "label": "리시빙 72.5야드 이상",
        "market": "rec_yds",
        "line": 72.5,
-       "prob_play": 42.0,
-       "prob_out": 44.5
+       "prob_play": 43.3,
+       "prob_out": 46.2
+      },
+      {
+       "player_id": "00-0040667",
+       "name": "Matthew Golden",
+       "label": "리시빙 70.5야드 이상",
+       "market": "rec_yds",
+       "line": 70.5,
+       "prob_play": 43.2,
+       "prob_out": 45.8
       }
      ],
      "replacement": {
@@ -26208,17 +26281,17 @@
         "label": "러싱 6.5야드 이상",
         "market": "rush_yds",
         "prob_out": 79.2,
-        "prob_play": 70.9
+        "prob_play": 70.8
        },
        {
         "label": "애니타임 터치다운",
         "market": "td",
-        "prob_out": 23.0,
-        "prob_play": 16.9
+        "prob_out": 23.3,
+        "prob_play": 17.2
        }
       ],
-      "mu_play": 32.4,
-      "mu_out": 46.1,
+      "mu_play": 32.3,
+      "mu_out": 46.0,
       "stat": "rush_yds"
      }
     }
@@ -26475,7 +26548,7 @@
       ],
       "need": 3.0,
       "recent_hits": 3,
-      "mu": 3.4,
+      "mu": 3.5,
       "def_rank": 25.0,
       "def_allowed": 4.2,
       "carry_share": 0.0,
@@ -26483,7 +26556,7 @@
       "rz_share": 0.053,
       "implied_total": 26.5,
       "spread": 2.5,
-      "wind": 9.0,
+      "wind": 4.0,
       "td_rate": 0.312,
       "role": {
        "kind": "recs",
@@ -26494,11 +26567,11 @@
        "catch": 0.75,
        "def": 0.93,
        "role_mu": 3.4,
-       "model_mu": 3.4
+       "model_mu": 3.5
       },
       "range": [
-       1.9,
-       4.8
+       2.0,
+       4.9
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -26555,7 +26628,7 @@
       ],
       "need": 4.0,
       "recent_hits": 3,
-      "mu": 4.1,
+      "mu": 4.2,
       "def_rank": 6.0,
       "def_allowed": 12.5,
       "carry_share": 0.012,
@@ -26563,7 +26636,7 @@
       "rz_share": 0.094,
       "implied_total": 26.5,
       "spread": 2.5,
-      "wind": 9.0,
+      "wind": 4.0,
       "td_rate": 0.5,
       "role": {
        "kind": "recs",
@@ -26574,11 +26647,11 @@
        "catch": 0.63,
        "def": 0.9,
        "role_mu": 3.8,
-       "model_mu": 4.1
+       "model_mu": 4.2
       },
       "range": [
        2.7,
-       5.6
+       5.7
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -26635,7 +26708,7 @@
       ],
       "need": 4.0,
       "recent_hits": 3,
-      "mu": 4.1,
+      "mu": 4.2,
       "def_rank": 6.0,
       "def_allowed": 12.5,
       "carry_share": 0.019,
@@ -26643,7 +26716,7 @@
       "rz_share": 0.047,
       "implied_total": 26.5,
       "spread": 2.5,
-      "wind": 9.0,
+      "wind": 4.0,
       "td_rate": 0.125,
       "role": {
        "kind": "recs",
@@ -26654,11 +26727,11 @@
        "catch": 0.72,
        "def": 0.9,
        "role_mu": 4.3,
-       "model_mu": 4.1
+       "model_mu": 4.2
       },
       "range": [
        2.7,
-       5.6
+       5.7
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -26668,6 +26741,76 @@
     },
     {
      "rank": 4,
+     "player_id": "00-0034857",
+     "name": "Josh Allen",
+     "pos": "QB",
+     "team": "BUF",
+     "opp": "GB",
+     "market": "pass_yds",
+     "line": 224.5,
+     "label": "패싱 225야드 이상",
+     "prob": 59.8,
+     "status": "Active",
+     "game_id": "2026_14_BUF_GB",
+     "odds": null,
+     "implied": null,
+     "edge": null,
+     "model_prob": null,
+     "market_prob": null,
+     "check": null,
+     "detail": {
+      "recent": [
+       {
+        "wk": 9,
+        "opp": "MIN",
+        "val": 234.0
+       },
+       {
+        "wk": 10,
+        "opp": "NYJ",
+        "val": 196.0
+       },
+       {
+        "wk": 11,
+        "opp": "MIA",
+        "val": 304.0
+       },
+       {
+        "wk": 12,
+        "opp": "KC",
+        "val": 81.0
+       },
+       {
+        "wk": 13,
+        "opp": "NE",
+        "val": 217.0
+       }
+      ],
+      "need": 225.0,
+      "recent_hits": 2,
+      "mu": 235.1,
+      "def_rank": 21.0,
+      "def_allowed": 218.2,
+      "carry_share": 0.193,
+      "tgt_share": 0.001,
+      "rz_share": 0.173,
+      "implied_total": 26.5,
+      "spread": 2.5,
+      "wind": 4.0,
+      "td_rate": 0.562,
+      "role": null,
+      "range": [
+       196.0,
+       293.0
+      ],
+      "new_role": false,
+      "qb_ctx": false,
+      "conf": "high",
+      "conf_why": []
+     }
+    },
+    {
+     "rank": 5,
      "player_id": "00-0036264",
      "name": "Jordan Love",
      "pos": "QB",
@@ -26723,82 +26866,12 @@
       "rz_share": 0.016,
       "implied_total": 24.0,
       "spread": -2.5,
-      "wind": 9.0,
+      "wind": 4.0,
       "td_rate": 0.125,
       "role": null,
       "range": [
        0.9,
-       2.5
-      ],
-      "new_role": false,
-      "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
-     }
-    },
-    {
-     "rank": 5,
-     "player_id": "00-0034857",
-     "name": "Josh Allen",
-     "pos": "QB",
-     "team": "BUF",
-     "opp": "GB",
-     "market": "pass_yds",
-     "line": 224.5,
-     "label": "패싱 225야드 이상",
-     "prob": 59.4,
-     "status": "Active",
-     "game_id": "2026_14_BUF_GB",
-     "odds": null,
-     "implied": null,
-     "edge": null,
-     "model_prob": null,
-     "market_prob": null,
-     "check": null,
-     "detail": {
-      "recent": [
-       {
-        "wk": 9,
-        "opp": "MIN",
-        "val": 234.0
-       },
-       {
-        "wk": 10,
-        "opp": "NYJ",
-        "val": 196.0
-       },
-       {
-        "wk": 11,
-        "opp": "MIA",
-        "val": 304.0
-       },
-       {
-        "wk": 12,
-        "opp": "KC",
-        "val": 81.0
-       },
-       {
-        "wk": 13,
-        "opp": "NE",
-        "val": 217.0
-       }
-      ],
-      "need": 225.0,
-      "recent_hits": 2,
-      "mu": 234.1,
-      "def_rank": 21.0,
-      "def_allowed": 218.2,
-      "carry_share": 0.193,
-      "tgt_share": 0.001,
-      "rz_share": 0.173,
-      "implied_total": 26.5,
-      "spread": 2.5,
-      "wind": 9.0,
-      "td_rate": 0.562,
-      "role": null,
-      "range": [
-       195.0,
-       292.0
+       2.6
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -26808,73 +26881,6 @@
     },
     {
      "rank": 6,
-     "player_id": "00-0037248",
-     "name": "James Cook",
-     "pos": "RB",
-     "team": "BUF",
-     "opp": "GB",
-     "market": "td",
-     "line": null,
-     "label": "애니타임 터치다운",
-     "prob": 58.1,
-     "status": "Active",
-     "game_id": "2026_14_BUF_GB",
-     "odds": -150.0,
-     "implied": 60.0,
-     "edge": -1.9,
-     "model_prob": 60.6,
-     "market_prob": 53.6,
-     "check": false,
-     "detail": {
-      "recent": [
-       {
-        "wk": 9,
-        "opp": "MIN",
-        "val": 1.0
-       },
-       {
-        "wk": 10,
-        "opp": "NYJ",
-        "val": 1.0
-       },
-       {
-        "wk": 11,
-        "opp": "MIA",
-        "val": 1.0
-       },
-       {
-        "wk": 12,
-        "opp": "KC",
-        "val": 1.0
-       },
-       {
-        "wk": 13,
-        "opp": "NE",
-        "val": 1.0
-       }
-      ],
-      "need": null,
-      "recent_hits": 5,
-      "mu": null,
-      "def_rank": 7.0,
-      "def_allowed": 1.0,
-      "carry_share": 0.657,
-      "tgt_share": 0.061,
-      "rz_share": 0.413,
-      "implied_total": 26.5,
-      "spread": 2.5,
-      "wind": 9.0,
-      "td_rate": 0.688,
-      "role": null,
-      "range": null,
-      "new_role": false,
-      "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
-     }
-    },
-    {
-     "rank": 7,
      "player_id": "00-0037261",
      "name": "Khalil Shakir",
      "pos": "WR",
@@ -26883,13 +26889,13 @@
      "market": "rec_yds",
      "line": 40.5,
      "label": "리시빙 40.5야드 이상",
-     "prob": 57.8,
+     "prob": 59.1,
      "status": "Active",
      "game_id": "2026_14_BUF_GB",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": 4.5,
-     "model_prob": 61.4,
+     "edge": 5.9,
+     "model_prob": 63.5,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -26922,7 +26928,7 @@
       ],
       "need": 41.0,
       "recent_hits": 3,
-      "mu": 53.7,
+      "mu": 56.7,
       "def_rank": 14.0,
       "def_allowed": 144.1,
       "carry_share": 0.019,
@@ -26930,7 +26936,7 @@
       "rz_share": 0.047,
       "implied_total": 26.5,
       "spread": 2.5,
-      "wind": 9.0,
+      "wind": 4.0,
       "td_rate": 0.125,
       "role": {
        "kind": "rec",
@@ -26941,11 +26947,11 @@
        "catch": 0.72,
        "def": 0.9,
        "role_mu": 46.9,
-       "model_mu": 53.7
+       "model_mu": 56.7
       },
       "range": [
-       27.0,
-       77.0
+       29.0,
+       82.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -26954,7 +26960,7 @@
      }
     },
     {
-     "rank": 8,
+     "rank": 7,
      "player_id": "00-0038124",
      "name": "Christian Watson",
      "pos": "WR",
@@ -26963,7 +26969,7 @@
      "market": "receptions",
      "line": 3.5,
      "label": "리셉션 4개 이상",
-     "prob": 62.4,
+     "prob": 62.9,
      "status": "Active",
      "game_id": "2026_14_BUF_GB",
      "odds": null,
@@ -27010,7 +27016,7 @@
       "rz_share": 0.084,
       "implied_total": 24.0,
       "spread": -2.5,
-      "wind": 9.0,
+      "wind": 4.0,
       "td_rate": 0.562,
       "role": {
        "kind": "recs",
@@ -27021,7 +27027,7 @@
        "catch": 0.64,
        "def": 0.8,
        "role_mu": 4.6,
-       "model_mu": 4.5
+       "model_mu": 4.6
       },
       "range": [
        3.0,
@@ -27036,89 +27042,7 @@
      }
     },
     {
-     "rank": 9,
-     "player_id": "00-0040667",
-     "name": "Matthew Golden",
-     "pos": "WR",
-     "team": "GB",
-     "opp": "BUF",
-     "market": "receptions",
-     "line": 4.5,
-     "label": "리셉션 5개 이상",
-     "prob": 61.6,
-     "status": "Active",
-     "game_id": "2026_14_BUF_GB",
-     "odds": null,
-     "implied": null,
-     "edge": null,
-     "model_prob": null,
-     "market_prob": null,
-     "check": null,
-     "detail": {
-      "recent": [
-       {
-        "wk": 8,
-        "opp": "CAR",
-        "val": 7.0
-       },
-       {
-        "wk": 9,
-        "opp": "NE",
-        "val": 10.0
-       },
-       {
-        "wk": 10,
-        "opp": "MIN",
-        "val": 5.0
-       },
-       {
-        "wk": 12,
-        "opp": "LA",
-        "val": 1.0
-       },
-       {
-        "wk": 13,
-        "opp": "NO",
-        "val": 6.0
-       }
-      ],
-      "need": 5.0,
-      "recent_hits": 4,
-      "mu": 5.4,
-      "def_rank": 24.0,
-      "def_allowed": 9.2,
-      "carry_share": 0.002,
-      "tgt_share": 0.274,
-      "rz_share": 0.155,
-      "implied_total": 24.0,
-      "spread": -2.5,
-      "wind": 9.0,
-      "td_rate": 0.438,
-      "role": {
-       "kind": "recs",
-       "team_pass": 34.8,
-       "share": 0.28,
-       "exp_tgt": 9.3,
-       "ypt": 8.74,
-       "catch": 0.57,
-       "def": 0.8,
-       "role_mu": 5.3,
-       "model_mu": 5.4
-      },
-      "range": [
-       3.4,
-       7.1
-      ],
-      "new_role": true,
-      "qb_ctx": false,
-      "conf": "low",
-      "conf_why": [
-       "role"
-      ]
-     }
-    },
-    {
-     "rank": 10,
+     "rank": 8,
      "player_id": "00-0036264",
      "name": "Jordan Love",
      "pos": "QB",
@@ -27127,7 +27051,7 @@
      "market": "pass_yds",
      "line": 224.5,
      "label": "패싱 225야드 이상",
-     "prob": 56.1,
+     "prob": 57.3,
      "status": "Active",
      "game_id": "2026_14_BUF_GB",
      "odds": null,
@@ -27166,7 +27090,7 @@
       ],
       "need": 225.0,
       "recent_hits": 3,
-      "mu": 248.9,
+      "mu": 251.8,
       "def_rank": 20.0,
       "def_allowed": 219.0,
       "carry_share": 0.046,
@@ -27174,17 +27098,166 @@
       "rz_share": 0.016,
       "implied_total": 24.0,
       "spread": -2.5,
-      "wind": 9.0,
+      "wind": 4.0,
       "td_rate": 0.125,
       "role": null,
       "range": [
-       180.0,
-       294.0
+       182.0,
+       297.0
       ],
       "new_role": false,
       "qb_ctx": false,
       "conf": "high",
       "conf_why": []
+     }
+    },
+    {
+     "rank": 9,
+     "player_id": "00-0037248",
+     "name": "James Cook",
+     "pos": "RB",
+     "team": "BUF",
+     "opp": "GB",
+     "market": "td",
+     "line": null,
+     "label": "애니타임 터치다운",
+     "prob": 57.3,
+     "status": "Active",
+     "game_id": "2026_14_BUF_GB",
+     "odds": -150.0,
+     "implied": 60.0,
+     "edge": -2.7,
+     "model_prob": 59.3,
+     "market_prob": 53.6,
+     "check": false,
+     "detail": {
+      "recent": [
+       {
+        "wk": 9,
+        "opp": "MIN",
+        "val": 1.0
+       },
+       {
+        "wk": 10,
+        "opp": "NYJ",
+        "val": 1.0
+       },
+       {
+        "wk": 11,
+        "opp": "MIA",
+        "val": 1.0
+       },
+       {
+        "wk": 12,
+        "opp": "KC",
+        "val": 1.0
+       },
+       {
+        "wk": 13,
+        "opp": "NE",
+        "val": 1.0
+       }
+      ],
+      "need": null,
+      "recent_hits": 5,
+      "mu": null,
+      "def_rank": 7.0,
+      "def_allowed": 1.0,
+      "carry_share": 0.657,
+      "tgt_share": 0.061,
+      "rz_share": 0.413,
+      "implied_total": 26.5,
+      "spread": 2.5,
+      "wind": 4.0,
+      "td_rate": 0.688,
+      "role": null,
+      "range": null,
+      "new_role": false,
+      "qb_ctx": false,
+      "conf": "high",
+      "conf_why": []
+     }
+    },
+    {
+     "rank": 10,
+     "player_id": "00-0040667",
+     "name": "Matthew Golden",
+     "pos": "WR",
+     "team": "GB",
+     "opp": "BUF",
+     "market": "receptions",
+     "line": 4.5,
+     "label": "리셉션 5개 이상",
+     "prob": 62.0,
+     "status": "Active",
+     "game_id": "2026_14_BUF_GB",
+     "odds": null,
+     "implied": null,
+     "edge": null,
+     "model_prob": null,
+     "market_prob": null,
+     "check": null,
+     "detail": {
+      "recent": [
+       {
+        "wk": 8,
+        "opp": "CAR",
+        "val": 7.0
+       },
+       {
+        "wk": 9,
+        "opp": "NE",
+        "val": 10.0
+       },
+       {
+        "wk": 10,
+        "opp": "MIN",
+        "val": 5.0
+       },
+       {
+        "wk": 12,
+        "opp": "LA",
+        "val": 1.0
+       },
+       {
+        "wk": 13,
+        "opp": "NO",
+        "val": 6.0
+       }
+      ],
+      "need": 5.0,
+      "recent_hits": 4,
+      "mu": 5.5,
+      "def_rank": 24.0,
+      "def_allowed": 9.2,
+      "carry_share": 0.002,
+      "tgt_share": 0.274,
+      "rz_share": 0.155,
+      "implied_total": 24.0,
+      "spread": -2.5,
+      "wind": 4.0,
+      "td_rate": 0.438,
+      "role": {
+       "kind": "recs",
+       "team_pass": 34.8,
+       "share": 0.28,
+       "exp_tgt": 9.3,
+       "ypt": 8.74,
+       "catch": 0.57,
+       "def": 0.8,
+       "role_mu": 5.3,
+       "model_mu": 5.5
+      },
+      "range": [
+       3.4,
+       7.1
+      ],
+      "new_role": true,
+      "qb_ctx": false,
+      "conf": "low",
+      "conf_why": [
+       "role"
+      ]
      }
     },
     {
@@ -27197,13 +27270,13 @@
      "market": "rec_yds",
      "line": 14.5,
      "label": "리시빙 14.5야드 이상",
-     "prob": 55.3,
+     "prob": 55.5,
      "status": "Active",
      "game_id": "2026_14_BUF_GB",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": 2.1,
-     "model_prob": 57.7,
+     "edge": 2.3,
+     "model_prob": 58.0,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -27236,7 +27309,7 @@
       ],
       "need": 15.0,
       "recent_hits": 2,
-      "mu": 24.8,
+      "mu": 25.0,
       "def_rank": 14.0,
       "def_allowed": 144.1,
       "carry_share": 0.0,
@@ -27244,7 +27317,7 @@
       "rz_share": 0.047,
       "implied_total": 26.5,
       "spread": 2.5,
-      "wind": 9.0,
+      "wind": 4.0,
       "td_rate": 0.312,
       "role": {
        "kind": "rec",
@@ -27255,7 +27328,7 @@
        "catch": 0.62,
        "def": 0.9,
        "role_mu": 24.7,
-       "model_mu": 24.8
+       "model_mu": 25.0
       },
       "range": [
        7.0,
@@ -27269,86 +27342,6 @@
     },
     {
      "rank": 12,
-     "player_id": "00-0037248",
-     "name": "James Cook",
-     "pos": "RB",
-     "team": "BUF",
-     "opp": "GB",
-     "market": "rec_yds",
-     "line": 6.5,
-     "label": "리시빙 6.5야드 이상",
-     "prob": 50.8,
-     "status": "Active",
-     "game_id": "2026_14_BUF_GB",
-     "odds": -114.0,
-     "implied": 53.3,
-     "edge": -2.4,
-     "model_prob": 50.8,
-     "market_prob": 51.0,
-     "check": false,
-     "detail": {
-      "recent": [
-       {
-        "wk": 9,
-        "opp": "MIN",
-        "val": 0.0
-       },
-       {
-        "wk": 10,
-        "opp": "NYJ",
-        "val": 0.0
-       },
-       {
-        "wk": 11,
-        "opp": "MIA",
-        "val": 3.0
-       },
-       {
-        "wk": 12,
-        "opp": "KC",
-        "val": 8.0
-       },
-       {
-        "wk": 13,
-        "opp": "NE",
-        "val": 10.0
-       }
-      ],
-      "need": 7.0,
-      "recent_hits": 2,
-      "mu": 12.1,
-      "def_rank": 13.0,
-      "def_allowed": 33.0,
-      "carry_share": 0.657,
-      "tgt_share": 0.061,
-      "rz_share": 0.413,
-      "implied_total": 26.5,
-      "spread": 2.5,
-      "wind": 9.0,
-      "td_rate": 0.688,
-      "role": {
-       "kind": "rec",
-       "team_pass": 29.9,
-       "share": 0.061,
-       "exp_tgt": 1.7,
-       "ypt": 5.28,
-       "catch": 0.71,
-       "def": 0.93,
-       "role_mu": 8.5,
-       "model_mu": 12.1
-      },
-      "range": [
-       0.0,
-       19.0
-      ],
-      "new_role": false,
-      "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
-     }
-    },
-    {
-     "rank": 13,
      "player_id": "00-0035689",
      "name": "Dawson Knox",
      "pos": "TE",
@@ -27357,13 +27350,13 @@
      "market": "rec_yds",
      "line": 11.5,
      "label": "리시빙 11.5야드 이상",
-     "prob": 50.3,
+     "prob": 50.6,
      "status": "Active",
      "game_id": "2026_14_BUF_GB",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": -3.0,
-     "model_prob": 49.9,
+     "edge": -2.6,
+     "model_prob": 50.4,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -27396,7 +27389,7 @@
       ],
       "need": 12.0,
       "recent_hits": 3,
-      "mu": 16.8,
+      "mu": 17.1,
       "def_rank": 25.0,
       "def_allowed": 41.1,
       "carry_share": 0.001,
@@ -27404,7 +27397,7 @@
       "rz_share": 0.071,
       "implied_total": 26.5,
       "spread": 2.5,
-      "wind": 9.0,
+      "wind": 4.0,
       "td_rate": 0.125,
       "role": {
        "kind": "rec",
@@ -27415,7 +27408,7 @@
        "catch": 0.71,
        "def": 0.93,
        "role_mu": 15.7,
-       "model_mu": 16.8
+       "model_mu": 17.1
       },
       "range": [
        2.0,
@@ -27428,30 +27421,30 @@
      }
     },
     {
-     "rank": 14,
-     "player_id": "00-0035537",
-     "name": "Ty Johnson",
+     "rank": 13,
+     "player_id": "00-0037248",
+     "name": "James Cook",
      "pos": "RB",
      "team": "BUF",
      "opp": "GB",
-     "market": "rush_yds",
-     "line": 2.5,
-     "label": "러싱 2.5야드 이상",
-     "prob": 48.6,
+     "market": "rec_yds",
+     "line": 6.5,
+     "label": "리시빙 6.5야드 이상",
+     "prob": 50.6,
      "status": "Active",
      "game_id": "2026_14_BUF_GB",
-     "odds": -102.0,
-     "implied": 50.5,
-     "edge": -1.9,
-     "model_prob": 48.7,
-     "market_prob": 48.3,
+     "odds": -114.0,
+     "implied": 53.3,
+     "edge": -2.7,
+     "model_prob": 50.3,
+     "market_prob": 51.0,
      "check": false,
      "detail": {
       "recent": [
        {
         "wk": 9,
         "opp": "MIN",
-        "val": 1.0
+        "val": 0.0
        },
        {
         "wk": 10,
@@ -27461,44 +27454,45 @@
        {
         "wk": 11,
         "opp": "MIA",
-        "val": 2.0
+        "val": 3.0
        },
        {
         "wk": 12,
         "opp": "KC",
-        "val": 0.0
+        "val": 8.0
        },
        {
         "wk": 13,
         "opp": "NE",
-        "val": 6.0
+        "val": 10.0
        }
       ],
-      "need": 3.0,
-      "recent_hits": 1,
-      "mu": 8.4,
-      "def_rank": 3.0,
-      "def_allowed": 117.6,
-      "carry_share": 0.046,
-      "tgt_share": 0.097,
-      "rz_share": 0.097,
+      "need": 7.0,
+      "recent_hits": 2,
+      "mu": 12.0,
+      "def_rank": 13.0,
+      "def_allowed": 33.0,
+      "carry_share": 0.657,
+      "tgt_share": 0.061,
+      "rz_share": 0.413,
       "implied_total": 26.5,
       "spread": 2.5,
-      "wind": 9.0,
-      "td_rate": 0.125,
+      "wind": 4.0,
+      "td_rate": 0.688,
       "role": {
-       "kind": "rush",
-       "team_car": 36.8,
-       "share": 0.046,
-       "exp_car": 1.7,
-       "ypc": 3.79,
-       "def": 1.07,
-       "role_mu": 6.8,
-       "model_mu": 8.4
+       "kind": "rec",
+       "team_pass": 29.9,
+       "share": 0.061,
+       "exp_tgt": 1.7,
+       "ypt": 5.28,
+       "catch": 0.71,
+       "def": 0.93,
+       "role_mu": 8.5,
+       "model_mu": 12.0
       },
       "range": [
        0.0,
-       11.0
+       19.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -27507,7 +27501,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "player_id": "00-0034827",
      "name": "DJ Moore",
      "pos": "WR",
@@ -27516,13 +27510,13 @@
      "market": "rec_yds",
      "line": 51.5,
      "label": "리시빙 51.5야드 이상",
-     "prob": 46.9,
+     "prob": 48.4,
      "status": "Active",
      "game_id": "2026_14_BUF_GB",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": -6.4,
-     "model_prob": 44.7,
+     "edge": -4.9,
+     "model_prob": 47.0,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -27555,7 +27549,7 @@
       ],
       "need": 52.0,
       "recent_hits": 2,
-      "mu": 50.4,
+      "mu": 52.4,
       "def_rank": 14.0,
       "def_allowed": 144.1,
       "carry_share": 0.012,
@@ -27563,7 +27557,7 @@
       "rz_share": 0.094,
       "implied_total": 26.5,
       "spread": 2.5,
-      "wind": 9.0,
+      "wind": 4.0,
       "td_rate": 0.5,
       "role": {
        "kind": "rec",
@@ -27574,11 +27568,90 @@
        "catch": 0.63,
        "def": 0.9,
        "role_mu": 46.4,
-       "model_mu": 50.4
+       "model_mu": 52.4
       },
       "range": [
-       26.0,
-       73.0
+       27.0,
+       75.0
+      ],
+      "new_role": false,
+      "qb_ctx": false,
+      "conf": "high",
+      "conf_why": []
+     }
+    },
+    {
+     "rank": 15,
+     "player_id": "00-0035537",
+     "name": "Ty Johnson",
+     "pos": "RB",
+     "team": "BUF",
+     "opp": "GB",
+     "market": "rush_yds",
+     "line": 2.5,
+     "label": "러싱 2.5야드 이상",
+     "prob": 47.7,
+     "status": "Active",
+     "game_id": "2026_14_BUF_GB",
+     "odds": -102.0,
+     "implied": 50.5,
+     "edge": -2.8,
+     "model_prob": 47.4,
+     "market_prob": 48.3,
+     "check": false,
+     "detail": {
+      "recent": [
+       {
+        "wk": 9,
+        "opp": "MIN",
+        "val": 1.0
+       },
+       {
+        "wk": 10,
+        "opp": "NYJ",
+        "val": 0.0
+       },
+       {
+        "wk": 11,
+        "opp": "MIA",
+        "val": 2.0
+       },
+       {
+        "wk": 12,
+        "opp": "KC",
+        "val": 0.0
+       },
+       {
+        "wk": 13,
+        "opp": "NE",
+        "val": 6.0
+       }
+      ],
+      "need": 3.0,
+      "recent_hits": 1,
+      "mu": 7.5,
+      "def_rank": 3.0,
+      "def_allowed": 117.6,
+      "carry_share": 0.046,
+      "tgt_share": 0.097,
+      "rz_share": 0.097,
+      "implied_total": 26.5,
+      "spread": 2.5,
+      "wind": 4.0,
+      "td_rate": 0.125,
+      "role": {
+       "kind": "rush",
+       "team_car": 36.8,
+       "share": 0.046,
+       "exp_car": 1.7,
+       "ypc": 3.79,
+       "def": 1.07,
+       "role_mu": 6.8,
+       "model_mu": 7.5
+      },
+      "range": [
+       0.0,
+       10.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -27598,13 +27671,13 @@
      "market": "rec_yds",
      "line": 40.5,
      "label": "리시빙 40.5야드 이상",
-     "prob": 57.8,
+     "prob": 59.1,
      "status": "Active",
      "game_id": "2026_14_BUF_GB",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": 4.5,
-     "model_prob": 61.4,
+     "edge": 5.9,
+     "model_prob": 63.5,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -27637,7 +27710,7 @@
       ],
       "need": 41.0,
       "recent_hits": 3,
-      "mu": 53.7,
+      "mu": 56.7,
       "def_rank": 14.0,
       "def_allowed": 144.1,
       "carry_share": 0.019,
@@ -27645,7 +27718,7 @@
       "rz_share": 0.047,
       "implied_total": 26.5,
       "spread": 2.5,
-      "wind": 9.0,
+      "wind": 4.0,
       "td_rate": 0.125,
       "role": {
        "kind": "rec",
@@ -27656,11 +27729,11 @@
        "catch": 0.72,
        "def": 0.9,
        "role_mu": 46.9,
-       "model_mu": 53.7
+       "model_mu": 56.7
       },
       "range": [
-       27.0,
-       77.0
+       29.0,
+       82.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -27678,13 +27751,13 @@
      "market": "rec_yds",
      "line": 14.5,
      "label": "리시빙 14.5야드 이상",
-     "prob": 55.3,
+     "prob": 55.5,
      "status": "Active",
      "game_id": "2026_14_BUF_GB",
      "odds": -114.0,
      "implied": 53.3,
-     "edge": 2.1,
-     "model_prob": 57.7,
+     "edge": 2.3,
+     "model_prob": 58.0,
      "market_prob": 51.0,
      "check": false,
      "detail": {
@@ -27717,7 +27790,7 @@
       ],
       "need": 15.0,
       "recent_hits": 2,
-      "mu": 24.8,
+      "mu": 25.0,
       "def_rank": 14.0,
       "def_allowed": 144.1,
       "carry_share": 0.0,
@@ -27725,7 +27798,7 @@
       "rz_share": 0.047,
       "implied_total": 26.5,
       "spread": 2.5,
-      "wind": 9.0,
+      "wind": 4.0,
       "td_rate": 0.312,
       "role": {
        "kind": "rec",
@@ -27736,7 +27809,7 @@
        "catch": 0.62,
        "def": 0.9,
        "role_mu": 24.7,
-       "model_mu": 24.8
+       "model_mu": 25.0
       },
       "range": [
        7.0,
@@ -27766,7 +27839,7 @@
    "weather": {
     "temp_f": 62,
     "wind_mph": 5,
-    "precip_pct": 88
+    "precip_pct": 71
    },
    "notes": [],
    "scenarios": [
@@ -29916,20 +29989,9 @@
   "Rashod Bateman",
   "Skyy Moore"
  ],
- "seconds": 74.6,
+ "seconds": 32.4,
  "changes": [
-  "▲ Rashee Rice 리셉션 4개 이상 새로 진입 (9위, 66.7%)",
-  "▲ Chuba Hubbard 리셉션 3개 이상 새로 진입 (13위, 63.7%)",
-  "▲ Cade Otton 리셉션 3개 이상 새로 진입 (14위, 63.7%)",
-  "▲ Kenneth Walker III 리셉션 3개 이상 새로 진입 (15위, 63.7%)",
-  "▼ Harold Fannin Jr. 리셉션 4개 이상 베스트 15에서 빠짐",
-  "▼ Zay Flowers 리셉션 5개 이상 베스트 15에서 빠짐",
-  "▼ Mark Andrews 리셉션 3개 이상 베스트 15에서 빠짐",
-  "▼ Justice Hill 리셉션 3개 이상 베스트 15에서 빠짐",
-  "✕ Beaux Collins 결장 반영",
-  "✕ Ollie Gordon II 결장 반영",
-  "✕ Quinshon Judkins 결장 반영",
-  "✕ Rashod Bateman 결장 반영",
-  "✕ Skyy Moore 결장 반영"
+  "▲ Chase Brown 리셉션 3개 이상 새로 진입 (15위, 63.7%)",
+  "▼ Rashee Rice 리셉션 4개 이상 베스트 15에서 빠짐"
  ]
 }

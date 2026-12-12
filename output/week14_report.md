@@ -1,7 +1,7 @@
 # 2026 시즌 14주차 베스트 15
 
-생성: 2026-12-12 01:56 ET  
-데이터: NFL 공식 리포트 306건 · ESPN 실시간 800건 / 날씨 12경기 (야외) / FanDuel 배당 630개 (남은 크레딧 122)
+생성: 2026-12-12 06:35 ET  
+데이터: NFL 공식 리포트 329건 · ESPN 실시간 800건 / 날씨 12경기 (야외) / 배당 279분 전 데이터 사용 (크레딧 절약)
 
 > 확률은 과거 데이터 기반 추정치예요. 배당이 있는 픽은 모델 65% + 시장 35%로 섞은 확률이에요. ⚠는 모델과 시장 차이가 15%p 넘는 픽(역할 변화·부상 확인 필요)이에요.
 
@@ -17,33 +17,33 @@
 | 6 | DeVonta Smith (WR) | PHI | IND | 리셉션 5개 이상 | **67.0%** | - | - | Active |
 | 7 | Jahmyr Gibbs (RB) | DET | TEN | 리셉션 4개 이상 | **67.0%** | - | - | Questionable |
 | 8 | Garrett Wilson (WR) | NYJ | DEN | 리셉션 4개 이상 | **66.8%** | - | - | Active |
-| 9 | Rashee Rice (WR) | KC | CIN | 리셉션 4개 이상 | **66.7%** | - | - | Active |
-| 10 | Jaxon Smith-Njigba (WR) | SEA | NYG | 리셉션 5개 이상 | **64.6%** | - | - | Active |
-| 11 | Christian McCaffrey (RB) | SF | LA | 애니타임 터치다운 | **64.2%** | -180 | -0.1%p |  |
-| 12 | Bryce Young (QB) | CAR | NO | 패싱 225야드 이상 | **63.8%** | - | - | Active |
-| 13 | Chuba Hubbard (RB) | CAR | NO | 리셉션 3개 이상 | **63.7%** | - | - | Active |
-| 14 | Cade Otton (TE) | TB | BAL | 리셉션 3개 이상 | **63.7%** | - | - | Active |
-| 15 | Kenneth Walker III (RB) | KC | CIN | 리셉션 3개 이상 | **63.7%** | - | - | Active |
+| 9 | Jaxon Smith-Njigba (WR) | SEA | NYG | 리셉션 5개 이상 | **64.6%** | - | - | Active |
+| 10 | Christian McCaffrey (RB) | SF | LA | 애니타임 터치다운 | **64.2%** | -180 | -0.1%p |  |
+| 11 | Bryce Young (QB) | CAR | NO | 패싱 225야드 이상 | **63.8%** | - | - | Active |
+| 12 | Chuba Hubbard (RB) | CAR | NO | 리셉션 3개 이상 | **63.7%** | - | - | Active |
+| 13 | Cade Otton (TE) | TB | BAL | 리셉션 3개 이상 | **63.7%** | - | - | Active |
+| 14 | Kenneth Walker III (RB) | KC | CIN | 리셉션 3개 이상 | **63.7%** | - | - | Active |
+| 15 | Chase Brown (RB) | CIN | KC | 리셉션 3개 이상 | **63.7%** | - | - | Active |
 
 ## 엣지순 베스트 15 (배당 대비 가치, '확인 필요' 제외)
 
 | 순위 | 선수 | 팀 | 상대 | 픽 | 확률 | FanDuel | 엣지 | 상태 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Jalen McMillan (WR) | TB | BAL | 리시빙 11.5야드 이상 | **59.5%** | -114 | +6.3%p | Active |
-| 2 | D'Andre Swift (RB) | CHI | MIA | 러싱 50.5야드 이상 | **59.2%** | -114 | +5.9%p | Questionable |
+| 2 | Khalil Shakir (WR) | BUF | GB | 리시빙 40.5야드 이상 | **59.1%** | -114 | +5.9%p | Active |
 | 3 | Braelon Allen (RB) | NYJ | DEN | 러싱 41.5야드 이상 | **58.9%** | -114 | +5.6%p | Active |
-| 4 | Khalil Shakir (WR) | BUF | GB | 리시빙 40.5야드 이상 | **57.8%** | -114 | +4.5%p | Active |
+| 4 | D'Andre Swift (RB) | CHI | MIA | 러싱 50.5야드 이상 | **58.7%** | -114 | +5.4%p | Questionable |
 | 5 | Mason Taylor (TE) | NYJ | DEN | 리시빙 17.5야드 이상 | **57.5%** | -114 | +4.2%p | Active |
 | 6 | Michael Pittman (WR) | PIT | JAX | 리시빙 12.5야드 이상 | **57.4%** | -114 | +4.1%p | Active |
 | 7 | RJ Harvey (RB) | DEN | NYJ | 러싱 16.5야드 이상 | **57.2%** | -114 | +3.9%p | Active |
-| 8 | Rashee Rice (WR) | KC | CIN | 리시빙 44.5야드 이상 | **56.8%** | -114 | +3.5%p | Active |
+| 8 | Rashee Rice (WR) | KC | CIN | 리시빙 44.5야드 이상 | **56.7%** | -114 | +3.5%p | Active |
 | 9 | CJ Daniels (WR) | LA | SF | 리시빙 7.5야드 이상 | **56.6%** | -114 | +3.3%p | Active |
-| 10 | Cyrus Allen (WR) | KC | CIN | 리시빙 11.5야드 이상 | **56.4%** | -114 | +3.1%p | Active |
-| 11 | Saquon Barkley (RB) | PHI | IND | 러싱 56.5야드 이상 | **56.3%** | -114 | +3.0%p |  |
-| 12 | Xavier Worthy (WR) | KC | CIN | 리시빙 20.5야드 이상 | **55.6%** | -114 | +2.3%p | Active |
-| 13 | Breece Hall (RB) | NYJ | DEN | 러싱 48.5야드 이상 | **55.6%** | -114 | +2.3%p | Active |
-| 14 | Jack Endries (TE) | CIN | KC | 리시빙 10.5야드 이상 | **55.5%** | -114 | +2.3%p | Active |
-| 15 | Emeka Egbuka (WR) | TB | BAL | 리시빙 43.5야드 이상 | **55.5%** | -114 | +2.2%p | Active |
+| 10 | Cyrus Allen (WR) | KC | CIN | 리시빙 11.5야드 이상 | **56.3%** | -114 | +3.0%p | Active |
+| 11 | Saquon Barkley (RB) | PHI | IND | 러싱 56.5야드 이상 | **56.0%** | -114 | +2.7%p |  |
+| 12 | Breece Hall (RB) | NYJ | DEN | 러싱 48.5야드 이상 | **55.6%** | -114 | +2.3%p | Active |
+| 13 | Xavier Worthy (WR) | KC | CIN | 리시빙 20.5야드 이상 | **55.5%** | -114 | +2.3%p | Active |
+| 14 | Keon Coleman (WR) | BUF | GB | 리시빙 14.5야드 이상 | **55.5%** | -114 | +2.3%p | Active |
+| 15 | Jack Endries (TE) | CIN | KC | 리시빙 10.5야드 이상 | **55.5%** | -114 | +2.2%p | Active |
 
 ## 터치다운 확률 TOP 15
 
@@ -52,16 +52,16 @@
 | 1 | Jahmyr Gibbs (RB) | DET | TEN | 애니타임 터치다운 | **71.6%** | -650 | -15.1%p | Questionable |
 | 2 | Christian McCaffrey (RB) | SF | LA | 애니타임 터치다운 | **64.2%** | -180 | -0.1%p |  |
 | 3 | Chuba Hubbard (RB) | CAR | NO | 애니타임 터치다운 | **59.8%** | -190 | -5.8%p | Active |
-| 4 | James Cook (RB) | BUF | GB | 애니타임 터치다운 | **58.1%** | -150 | -1.9%p | Active |
-| 5 | Kenneth Walker III (RB) | KC | CIN | 애니타임 터치다운 | **54.1%** | -195 | -12.0%p | Active |
+| 4 | James Cook (RB) | BUF | GB | 애니타임 터치다운 | **57.3%** | -150 | -2.7%p | Active |
+| 5 | Kenneth Walker III (RB) | KC | CIN | 애니타임 터치다운 | **54.4%** | -195 | -11.7%p | Active |
 | 6 | Jonah Coleman (RB) | DEN | NYJ | 애니타임 터치다운 | **52.8%** | -145 | -6.4%p | Active |
 | 7 | D'Andre Swift (RB) | CHI | MIA | 애니타임 터치다운 | **52.6%** | -125 | -2.9%p | Questionable |
 | 8 | Tony Pollard (RB) | TEN | DET | 애니타임 터치다운 | **52.5%** | -135 | -5.0%p | Active |
 | 9 | Amon-Ra St. Brown (WR) | DET | TEN | 애니타임 터치다운 | **52.3%** | -130 | -4.2%p | Active |
-| 10 | Zach Charbonnet (RB) | SEA | NYG | 애니타임 터치다운 | **50.1%** | -145 | -9.0%p | Active |
+| 10 | Zach Charbonnet (RB) | SEA | NYG | 애니타임 터치다운 | **50.7%** | -145 | -8.5%p | Active |
 | 11 | Derrick Henry (RB) | BAL | TB | 애니타임 터치다운 | **54.3%** | -170 | -8.6%p | Active |
-| 12 | Saquon Barkley (RB) | PHI | IND | 애니타임 터치다운 | **46.5%** | -110 | -5.9%p |  |
-| 13 | Jaxon Smith-Njigba (WR) | SEA | NYG | 애니타임 터치다운 | **45.3%** | -115 | -8.2%p | Active |
+| 12 | Saquon Barkley (RB) | PHI | IND | 애니타임 터치다운 | **46.4%** | -110 | -6.0%p |  |
+| 13 | Jaxon Smith-Njigba (WR) | SEA | NYG | 애니타임 터치다운 | **45.2%** | -115 | -8.3%p | Active |
 | 14 | Bucky Irving (RB) | TB | BAL | 애니타임 터치다운 | **45.2%** | -160 | -16.3%p | Active |
 | 15 | Blake Corum (RB) | LA | SF | 애니타임 터치다운 | **43.4%** | -125 | -12.2%p | Active |
 
@@ -73,19 +73,19 @@
 |---|---|---|---|---|---|
 | Emmett Johnson (RB) | KC | 러싱 9.5야드 이상 | 95.4% | 51.0% | -114 |
 | Saquon Barkley (RB) | PHI | 리시빙 6.5야드 이상 | 16.1% | 51.0% | -114 |
-| Kaleb Johnson (RB) | GB | 러싱 6.5야드 이상 | 81.6% | 51.0% | -114 |
-| Anthony Richardson (QB) | IND | 러싱 42.5야드 이상 | 21.1% | 51.0% | -114 |
+| Kaleb Johnson (RB) | GB | 러싱 6.5야드 이상 | 81.5% | 51.0% | -114 |
+| Anthony Richardson (QB) | IND | 러싱 42.5야드 이상 | 21.5% | 51.0% | -114 |
 | Geno Smith (QB) | NYJ | 러싱 3.5야드 이상 | 22.4% | 51.0% | -114 |
 | Jonathan Taylor (RB) | IND | 러싱 77.5야드 이상 | 23.7% | 51.0% | -114 |
-| Kyle Monangai (RB) | CHI | 러싱 61.5야드 이상 | 24.6% | 51.0% | -114 |
+| Kyle Monangai (RB) | CHI | 러싱 61.5야드 이상 | 24.4% | 51.0% | -114 |
 | Andy Dalton (QB) | ATL | 러싱 0.5야드 이상 | 30.2% | 55.5% | -138 |
 | Konata Mumpfield (WR) | LA | 리시빙 49.5야드 이상 | 25.8% | 51.0% | -114 |
-| Malik Nabers (WR) | NYG | 리시빙 62.5야드 이상 | 25.8% | 51.0% | -114 |
+| Malik Nabers (WR) | NYG | 리시빙 62.5야드 이상 | 26.3% | 51.0% | -114 |
 | Shedeur Sanders (QB) | CLE | 러싱 29.5야드 이상 | 27.5% | 51.0% | -114 |
 | Jack Bech (WR) | LV | 리시빙 11.5야드 이상 | 74.3% | 51.0% | -114 |
-| Jaxon Smith-Njigba (WR) | SEA | 리시빙 99.5야드 이상 | 28.5% | 51.0% | -114 |
-| Zach Charbonnet (RB) | SEA | 러싱 72.5야드 이상 | 28.8% | 51.0% | -114 |
+| Jaxon Smith-Njigba (WR) | SEA | 리시빙 99.5야드 이상 | 28.3% | 51.0% | -114 |
 | Bryce Young (QB) | CAR | 러싱 1.5야드 이상 | 28.9% | 51.0% | -114 |
+| Zach Charbonnet (RB) | SEA | 러싱 72.5야드 이상 | 29.0% | 51.0% | -114 |
 
 ## 경기별 베스트 15
 
@@ -100,7 +100,7 @@
 | 4 | Jalen McMillan (WR) | TB | BAL | 리시빙 11.5야드 이상 | **59.5%** | -114 | +6.3%p | Active |
 | 5 | Mark Andrews (TE) | BAL | TB | 리셉션 3개 이상 | **63.7%** | - | - | Active |
 | 6 | Justice Hill (RB) | BAL | TB | 리셉션 3개 이상 | **63.7%** | - | - | Active |
-| 7 | Baker Mayfield (QB) | TB | BAL | 패싱 200야드 이상 | **57.7%** | - | - | Active |
+| 7 | Baker Mayfield (QB) | TB | BAL | 패싱 200야드 이상 | **55.7%** | - | - | Active |
 | 8 | Emeka Egbuka (WR) | TB | BAL | 리시빙 43.5야드 이상 | **55.5%** | -114 | +2.2%p | Active |
 | 9 | Zay Flowers (WR) | BAL | TB | 리셉션 6개 이상 | **59.7%** | - | - | Active |
 | 10 | Ja'Kobi Lane (WR) | BAL | TB | 리시빙 40야드 이상 | **59.6%** | - | - | Active |
@@ -139,18 +139,18 @@
 | 1 | Kyle Pitts (TE) | ATL | CLE | 리셉션 3개 이상 | **63.7%** | - | - | Questionable |
 | 2 | Drake London (WR) | ATL | CLE | 리셉션 5개 이상 | **61.6%** | - | - |  |
 | 3 | Bijan Robinson (RB) | ATL | CLE | 리셉션 4개 이상 | **61.6%** | - | - |  |
-| 4 | Harold Fannin Jr. (TE) | CLE | ATL | 리시빙 40.5야드 이상 | **60.4%** | -114 | +7.2%p | Active |
-| 5 | Harold Fannin Jr. (TE) | CLE | ATL | 리셉션 5개 이상 | **58.9%** | - | - | Active |
-| 6 | KC Concepcion (WR) | CLE | ATL | 리시빙 34.5야드 이상 | **58.3%** | -114 | +5.0%p | Active |
-| 7 | Dylan Sampson (RB) | CLE | ATL | 리시빙 17.5야드 이상 | **54.5%** | -114 | +1.3%p | Active |
-| 8 | Denzel Boston (WR) | CLE | ATL | 리시빙 33.5야드 이상 | **51.9%** | -114 | -1.4%p | Active |
-| 9 | Drake London (WR) | ATL | CLE | 리시빙 56.5야드 이상 | **51.7%** | -114 | -1.6%p |  |
-| 10 | Jahan Dotson (WR) | ATL | CLE | 리시빙 21.5야드 이상 | **50.7%** | -114 | -2.6%p | Active |
-| 11 | Bijan Robinson (RB) | ATL | CLE | 리시빙 28.5야드 이상 | **50.2%** | -114 | -3.1%p |  |
+| 4 | Harold Fannin Jr. (TE) | CLE | ATL | 리시빙 40.5야드 이상 | **60.4%** | -114 | +7.1%p | Active |
+| 5 | Harold Fannin Jr. (TE) | CLE | ATL | 리셉션 5개 이상 | **58.8%** | - | - | Active |
+| 6 | KC Concepcion (WR) | CLE | ATL | 리시빙 34.5야드 이상 | **58.2%** | -114 | +4.9%p | Active |
+| 7 | Dylan Sampson (RB) | CLE | ATL | 리시빙 17.5야드 이상 | **54.5%** | -114 | +1.2%p | Active |
+| 8 | Denzel Boston (WR) | CLE | ATL | 리시빙 33.5야드 이상 | **51.8%** | -114 | -1.5%p | Active |
+| 9 | Drake London (WR) | ATL | CLE | 리시빙 56.5야드 이상 | **51.7%** | -114 | -1.5%p |  |
+| 10 | Jahan Dotson (WR) | ATL | CLE | 리시빙 21.5야드 이상 | **50.6%** | -114 | -2.6%p | Active |
+| 11 | Bijan Robinson (RB) | ATL | CLE | 리시빙 28.5야드 이상 | **50.2%** | -114 | -3.0%p |  |
 | 12 | Dylan Sampson (RB) | CLE | ATL | 러싱 48.5야드 이상 | **44.8%** | -114 | -8.4%p | Active |
 | 13 | Raheim Sanders (RB) | CLE | ATL | 러싱 29.5야드 이상 | **44.2%** | -114 | -9.1%p | Active |
-| 14 | Bijan Robinson (RB) | ATL | CLE | 러싱 86.5야드 이상 | **42.4%** | -114 | -10.9%p |  |
-| 15 | Bijan Robinson (RB) | ATL | CLE | 애니타임 터치다운 | **40.9%** | -110 | -11.5%p |  |
+| 14 | Bijan Robinson (RB) | ATL | CLE | 러싱 86.5야드 이상 | **42.2%** | -114 | -11.0%p |  |
+| 15 | Bijan Robinson (RB) | ATL | CLE | 애니타임 터치다운 | **40.0%** | -110 | -12.4%p |  |
 
 ### TEN @ DET · 2026-12-13 13:00 ET · Ford Field
 스프레드 DET -10.0 · 총점 53.5 · 예상 점수 TEN 21.8 – DET 31.8
@@ -179,20 +179,20 @@
 | 순위 | 선수 | 팀 | 상대 | 픽 | 확률 | FanDuel | 엣지 | 상태 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Caleb Douglas (WR) | MIA | CHI | 리셉션 4개 이상 | **68.6%** | - | - |  |
-| 2 | Luther Burden III (WR) | CHI | MIA | 리셉션 4개 이상 | **62.7%** | - | - | Active |
-| 3 | Caleb Williams (QB) | CHI | MIA | 패싱 225야드 이상 | **59.4%** | - | - | Active |
-| 4 | D'Andre Swift (RB) | CHI | MIA | 러싱 50.5야드 이상 | **59.2%** | -114 | +5.9%p | Questionable |
-| 5 | Rome Odunze (WR) | CHI | MIA | 리셉션 4개 이상 | **58.8%** | - | - | Active |
-| 6 | Greg Dulcich (TE) | MIA | CHI | 리셉션 3개 이상 | **63.7%** | - | - | Active |
+| 2 | Luther Burden III (WR) | CHI | MIA | 리셉션 4개 이상 | **62.3%** | - | - | Active |
+| 3 | Caleb Williams (QB) | CHI | MIA | 패싱 225야드 이상 | **59.8%** | - | - | Active |
+| 4 | Greg Dulcich (TE) | MIA | CHI | 리셉션 3개 이상 | **63.7%** | - | - | Active |
+| 5 | D'Andre Swift (RB) | CHI | MIA | 러싱 50.5야드 이상 | **58.7%** | -114 | +5.4%p | Questionable |
+| 6 | Rome Odunze (WR) | CHI | MIA | 리셉션 4개 이상 | **58.6%** | - | - | Active |
 | 7 | Caleb Williams (QB) | CHI | MIA | 패싱 TD 2개 이상 | **56.1%** | - | - | Active |
 | 8 | Caleb Douglas (WR) | MIA | CHI | 리시빙 60야드 이상 | **59.3%** | - | - |  |
-| 9 | Rome Odunze (WR) | CHI | MIA | 리시빙 51.5야드 이상 | **53.2%** | -114 | -0.1%p | Active |
+| 9 | Rome Odunze (WR) | CHI | MIA | 리시빙 51.5야드 이상 | **53.0%** | -114 | -0.3%p | Active |
 | 10 | D'Andre Swift (RB) | CHI | MIA | 애니타임 터치다운 | **52.6%** | -125 | -2.9%p | Questionable |
 | 11 | Greg Dulcich (TE) | MIA | CHI | 리시빙 30야드 이상 | **56.8%** | - | - | Active |
 | 12 | D'Andre Swift (RB) | CHI | MIA | 리시빙 13.5야드 이상 | **51.5%** | -114 | -1.8%p | Questionable |
-| 13 | Kalif Raymond (WR) | CHI | MIA | 리시빙 19.5야드 이상 | **49.9%** | -114 | -3.4%p | Active |
+| 13 | Kalif Raymond (WR) | CHI | MIA | 리시빙 19.5야드 이상 | **49.8%** | -114 | -3.5%p | Active |
 | 14 | Jaylen Wright (RB) | MIA | CHI | 러싱 26.5야드 이상 | **53.4%** | -114 | +0.2%p | Active |
-| 15 | Luther Burden III (WR) | CHI | MIA | 리시빙 56.5야드 이상 | **48.4%** | -114 | -4.8%p | Active |
+| 15 | Luther Burden III (WR) | CHI | MIA | 리시빙 56.5야드 이상 | **48.3%** | -114 | -4.9%p | Active |
 
 ### DEN @ NYJ · 2026-12-13 13:00 ET · MetLife Stadium
 스프레드 NYJ +3.0 · 총점 42.5 · 예상 점수 DEN 22.8 – NYJ 19.8
@@ -201,19 +201,19 @@
 |---|---|---|---|---|---|---|---|---|
 | 1 | Garrett Wilson (WR) | NYJ | DEN | 리셉션 4개 이상 | **66.8%** | - | - | Active |
 | 2 | RJ Harvey (RB) | DEN | NYJ | 리셉션 3개 이상 | **63.7%** | - | - | Active |
-| 3 | Bo Nix (QB) | DEN | NYJ | 패싱 225야드 이상 | **60.2%** | - | - | Active |
+| 3 | Bo Nix (QB) | DEN | NYJ | 패싱 225야드 이상 | **59.4%** | - | - | Active |
 | 4 | Braelon Allen (RB) | NYJ | DEN | 러싱 41.5야드 이상 | **58.9%** | -114 | +5.6%p | Active |
 | 5 | Mason Taylor (TE) | NYJ | DEN | 리시빙 17.5야드 이상 | **57.5%** | -114 | +4.2%p | Active |
 | 6 | RJ Harvey (RB) | DEN | NYJ | 러싱 16.5야드 이상 | **57.2%** | -114 | +3.9%p | Active |
 | 7 | Omar Cooper Jr. (WR) | NYJ | DEN | 리셉션 4개 이상 | **61.6%** | - | - | Active |
 | 8 | Geno Smith (QB) | NYJ | DEN | 패싱 200야드 이상 | **56.1%** | - | - | Active |
 | 9 | Breece Hall (RB) | NYJ | DEN | 러싱 48.5야드 이상 | **55.6%** | -114 | +2.3%p | Active |
-| 10 | Omar Cooper Jr. (WR) | NYJ | DEN | 리시빙 33.5야드 이상 | **58.5%** | -114 | +5.2%p | Active |
-| 11 | Pat Bryant (WR) | DEN | NYJ | 리시빙 33.5야드 이상 | **53.1%** | -114 | -0.1%p | Active |
-| 12 | Jonah Coleman (RB) | DEN | NYJ | 리시빙 13.5야드 이상 | **52.9%** | -114 | -0.3%p | Active |
-| 13 | Jonah Coleman (RB) | DEN | NYJ | 애니타임 터치다운 | **52.8%** | -145 | -6.4%p | Active |
-| 14 | Courtland Sutton (WR) | DEN | NYJ | 리시빙 22.5야드 이상 | **51.2%** | -114 | -2.0%p | Active |
-| 15 | Garrett Wilson (WR) | NYJ | DEN | 리시빙 53.5야드 이상 | **50.7%** | -114 | -2.6%p | Active |
+| 10 | Omar Cooper Jr. (WR) | NYJ | DEN | 리시빙 33.5야드 이상 | **59.0%** | -114 | +5.7%p | Active |
+| 11 | Jonah Coleman (RB) | DEN | NYJ | 리시빙 13.5야드 이상 | **52.9%** | -114 | -0.3%p | Active |
+| 12 | Jonah Coleman (RB) | DEN | NYJ | 애니타임 터치다운 | **52.8%** | -145 | -6.4%p | Active |
+| 13 | Pat Bryant (WR) | DEN | NYJ | 리시빙 33.5야드 이상 | **52.6%** | -114 | -0.6%p | Active |
+| 14 | Garrett Wilson (WR) | NYJ | DEN | 리시빙 53.5야드 이상 | **50.7%** | -114 | -2.6%p | Active |
+| 15 | Courtland Sutton (WR) | DEN | NYJ | 리시빙 22.5야드 이상 | **50.3%** | -114 | -3.0%p | Active |
 
 ### IND @ PHI · 2026-12-13 13:00 ET · Lincoln Financial Field
 스프레드 PHI -3.0 · 총점 42.5 · 예상 점수 IND 19.8 – PHI 22.8
@@ -222,38 +222,38 @@
 |---|---|---|---|---|---|---|---|---|
 | 1 | DeVonta Smith (WR) | PHI | IND | 리셉션 5개 이상 | **67.0%** | - | - | Active |
 | 2 | Tyler Warren (TE) | IND | PHI | 리셉션 4개 이상 | **61.6%** | - | - | Active |
-| 3 | Saquon Barkley (RB) | PHI | IND | 러싱 56.5야드 이상 | **56.3%** | -114 | +3.0%p |  |
-| 4 | Darius Cooper (WR) | PHI | IND | 리시빙 27.5야드 이상 | **53.6%** | -114 | +0.4%p |  |
-| 5 | Makai Lemon (WR) | PHI | IND | 리시빙 35.5야드 이상 | **50.2%** | -114 | -3.1%p |  |
+| 3 | Saquon Barkley (RB) | PHI | IND | 러싱 56.5야드 이상 | **56.0%** | -114 | +2.7%p |  |
+| 4 | Darius Cooper (WR) | PHI | IND | 리시빙 27.5야드 이상 | **53.6%** | -114 | +0.3%p |  |
+| 5 | Makai Lemon (WR) | PHI | IND | 리시빙 35.5야드 이상 | **50.1%** | -114 | -3.2%p |  |
 | 6 | Tyler Warren (TE) | IND | PHI | 리시빙 38.5야드 이상 | **54.1%** | -114 | +0.8%p | Active |
 | 7 | DeVonta Smith (WR) | PHI | IND | 리시빙 70.5야드 이상 | **48.2%** | -114 | -5.1%p | Active |
 | 8 | Eli Stowers (TE) | PHI | IND | 리시빙 14.5야드 이상 | **47.3%** | -114 | -6.0%p |  |
-| 9 | Saquon Barkley (RB) | PHI | IND | 애니타임 터치다운 | **46.5%** | -110 | -5.9%p |  |
+| 9 | Saquon Barkley (RB) | PHI | IND | 애니타임 터치다운 | **46.4%** | -110 | -6.0%p |  |
 | 10 | Joe Milton III (QB) | PHI | IND | 러싱 19.5야드 이상 | **43.6%** | -114 | -9.7%p |  |
 | 11 | Jonathan Taylor (RB) | IND | PHI | 리시빙 17.5야드 이상 | **48.2%** | -114 | -5.1%p | Active |
 | 12 | Anthony Gould (WR) | IND | PHI | 리시빙 17.5야드 이상 | **46.0%** | -114 | -7.3%p | Active |
 | 13 | Laquon Treadwell (WR) | IND | PHI | 리시빙 18.5야드 이상 | **44.2%** | -114 | -9.0%p | Active |
 | 14 | Deion Burks (WR) | IND | PHI | 리시빙 12.5야드 이상 | **42.2%** | -114 | -11.1%p | Active |
-| 15 | DeVonta Smith (WR) | PHI | IND | 애니타임 터치다운 | **34.8%** | +135 | -7.8%p | Active |
+| 15 | DeVonta Smith (WR) | PHI | IND | 애니타임 터치다운 | **34.8%** | +135 | -7.7%p | Active |
 
 ### HOU @ WAS · 2026-12-13 13:00 ET · Northwest Stadium
 스프레드 WAS +3.0 · 총점 45.5 · 예상 점수 HOU 24.2 – WAS 21.2
 
 | 순위 | 선수 | 팀 | 상대 | 픽 | 확률 | FanDuel | 엣지 | 상태 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | C.J. Stroud (QB) | HOU | WAS | 패싱 250야드 이상 | **62.4%** | - | - | Active |
-| 2 | C.J. Stroud (QB) | HOU | WAS | 패싱 TD 2개 이상 | **61.6%** | - | - | Active |
-| 3 | Nico Collins (WR) | HOU | WAS | 리셉션 4개 이상 | **61.6%** | - | - | Active |
+| 1 | Nico Collins (WR) | HOU | WAS | 리셉션 4개 이상 | **61.6%** | - | - | Active |
+| 2 | C.J. Stroud (QB) | HOU | WAS | 패싱 250야드 이상 | **61.1%** | - | - | Active |
+| 3 | C.J. Stroud (QB) | HOU | WAS | 패싱 TD 2개 이상 | **60.6%** | - | - | Active |
 | 4 | Chig Okonkwo (TE) | WAS | HOU | 리셉션 3개 이상 | **63.7%** | - | - | Active |
 | 5 | Stefon Diggs (WR) | WAS | HOU | 리셉션 4개 이상 | **61.6%** | - | - | Active |
-| 6 | Marlin Klein (TE) | HOU | WAS | 리시빙 11.5야드 이상 | **52.2%** | -114 | -1.1%p | Active |
+| 6 | Marlin Klein (TE) | HOU | WAS | 리시빙 11.5야드 이상 | **52.1%** | -114 | -1.2%p | Active |
 | 7 | Xavier Hutchinson (WR) | HOU | WAS | 리시빙 32.5야드 이상 | **50.4%** | -114 | -2.9%p | Active |
-| 8 | Tank Dell (WR) | HOU | WAS | 리시빙 33.5야드 이상 | **50.1%** | -114 | -3.2%p | Questionable |
-| 9 | Marvin Harrison Jr. (WR) | HOU | WAS | 리시빙 28.5야드 이상 | **49.7%** | -114 | -3.5%p | Active |
-| 10 | Austin Ekeler (RB) | WAS | HOU | 러싱 14.5야드 이상 | **52.6%** | -114 | -0.7%p | Active |
-| 11 | Dalton Schultz (TE) | HOU | WAS | 리시빙 20.5야드 이상 | **46.9%** | -114 | -6.4%p | Active |
+| 8 | Marvin Harrison Jr. (WR) | HOU | WAS | 리시빙 28.5야드 이상 | **49.7%** | -114 | -3.5%p | Active |
+| 9 | Tank Dell (WR) | HOU | WAS | 리시빙 33.5야드 이상 | **49.5%** | -114 | -3.8%p | Questionable |
+| 10 | Austin Ekeler (RB) | WAS | HOU | 러싱 14.5야드 이상 | **52.4%** | -114 | -0.9%p | Active |
+| 11 | Dalton Schultz (TE) | HOU | WAS | 리시빙 20.5야드 이상 | **47.1%** | -114 | -6.2%p | Active |
 | 12 | C.J. Stroud (QB) | HOU | WAS | 러싱 11.5야드 이상 | **46.0%** | -114 | -7.2%p | Active |
-| 13 | Nico Collins (WR) | HOU | WAS | 리시빙 62.5야드 이상 | **45.4%** | -114 | -7.8%p | Active |
+| 13 | Nico Collins (WR) | HOU | WAS | 리시빙 62.5야드 이상 | **45.6%** | -114 | -7.7%p | Active |
 | 14 | Stefon Diggs (WR) | WAS | HOU | 리시빙 49.5야드 이상 | **48.1%** | -114 | -5.1%p | Active |
 | 15 | Woody Marks (RB) | HOU | WAS | 리시빙 15.5야드 이상 | **42.8%** | -114 | -10.5%p | Active |
 
@@ -262,21 +262,21 @@
 
 | 순위 | 선수 | 팀 | 상대 | 픽 | 확률 | FanDuel | 엣지 | 상태 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Rashee Rice (WR) | KC | CIN | 리셉션 4개 이상 | **66.7%** | - | - | Active |
-| 2 | Kenneth Walker III (RB) | KC | CIN | 리셉션 3개 이상 | **63.7%** | - | - | Active |
-| 3 | Chase Brown (RB) | CIN | KC | 리셉션 3개 이상 | **63.7%** | - | - | Active |
-| 4 | Patrick Mahomes (QB) | KC | CIN | 패싱 225야드 이상 | **61.4%** | - | - | Active |
-| 5 | Travis Kelce (TE) | KC | CIN | 리셉션 4개 이상 | **59.8%** | - | - | Active |
-| 6 | Ja'Marr Chase (WR) | CIN | KC | 리셉션 6개 이상 | **59.5%** | - | - | Active |
-| 7 | Tee Higgins (WR) | CIN | KC | 리셉션 4개 이상 | **62.6%** | - | - | Active |
-| 8 | Rashee Rice (WR) | KC | CIN | 리시빙 44.5야드 이상 | **56.8%** | -114 | +3.5%p | Active |
-| 9 | Joe Burrow (QB) | CIN | KC | 패싱 250야드 이상 | **56.5%** | - | - | Active |
-| 10 | Cyrus Allen (WR) | KC | CIN | 리시빙 11.5야드 이상 | **56.4%** | -114 | +3.1%p | Active |
-| 11 | Joe Burrow (QB) | CIN | KC | 패싱 TD 2개 이상 | **56.1%** | - | - | Active |
-| 12 | Xavier Worthy (WR) | KC | CIN | 리시빙 20.5야드 이상 | **55.6%** | -114 | +2.3%p | Active |
-| 13 | Jack Endries (TE) | CIN | KC | 리시빙 10.5야드 이상 | **55.5%** | -114 | +2.3%p | Active |
-| 14 | Kenneth Walker III (RB) | KC | CIN | 애니타임 터치다운 | **54.1%** | -195 | -12.0%p | Active |
-| 15 | Emmett Johnson (RB) | KC | CIN | 리시빙 15.5야드 이상 | **52.9%** | -114 | -0.4%p | Active |
+| 1 | Kenneth Walker III (RB) | KC | CIN | 리셉션 3개 이상 | **63.7%** | - | - | Active |
+| 2 | Chase Brown (RB) | CIN | KC | 리셉션 3개 이상 | **63.7%** | - | - | Active |
+| 3 | Rashee Rice (WR) | KC | CIN | 리셉션 4개 이상 | **62.7%** | - | - | Active |
+| 4 | Travis Kelce (TE) | KC | CIN | 리셉션 4개 이상 | **59.4%** | - | - | Active |
+| 5 | Ja'Marr Chase (WR) | CIN | KC | 리셉션 6개 이상 | **59.1%** | - | - | Active |
+| 6 | Patrick Mahomes (QB) | KC | CIN | 패싱 225야드 이상 | **58.9%** | - | - | Active |
+| 7 | Tee Higgins (WR) | CIN | KC | 리셉션 4개 이상 | **62.3%** | - | - | Active |
+| 8 | Rashee Rice (WR) | KC | CIN | 리시빙 44.5야드 이상 | **56.7%** | -114 | +3.5%p | Active |
+| 9 | Cyrus Allen (WR) | KC | CIN | 리시빙 11.5야드 이상 | **56.3%** | -114 | +3.0%p | Active |
+| 10 | Joe Burrow (QB) | CIN | KC | 패싱 TD 2개 이상 | **56.1%** | - | - | Active |
+| 11 | Xavier Worthy (WR) | KC | CIN | 리시빙 20.5야드 이상 | **55.5%** | -114 | +2.3%p | Active |
+| 12 | Jack Endries (TE) | CIN | KC | 리시빙 10.5야드 이상 | **55.5%** | -114 | +2.2%p | Active |
+| 13 | Joe Burrow (QB) | CIN | KC | 패싱 250야드 이상 | **55.3%** | - | - | Active |
+| 14 | Kenneth Walker III (RB) | KC | CIN | 애니타임 터치다운 | **54.4%** | -195 | -11.7%p | Active |
+| 15 | Emmett Johnson (RB) | KC | CIN | 리시빙 15.5야드 이상 | **52.8%** | -114 | -0.5%p | Active |
 
 ### LAC @ LV · 2026-12-13 16:05 ET · Allegiant Stadium
 스프레드 LV -3.0 · 총점 43.5 · 예상 점수 LAC 20.2 – LV 23.2
@@ -308,16 +308,16 @@
 | 2 | Emanuel Wilson (RB) | SEA | NYG | 러싱 50야드 이상 | **63.3%** | - | - | Active |
 | 3 | Isaiah Likely (TE) | NYG | SEA | 리셉션 4개 이상 | **61.6%** | - | - | Active |
 | 4 | Malik Nabers (WR) | NYG | SEA | 리셉션 4개 이상 | **61.6%** | - | - | Active |
-| 5 | Sam Darnold (QB) | SEA | NYG | 패싱 TD 2개 이상 | **56.1%** | - | - | Active |
-| 6 | Cam Skattebo (RB) | NYG | SEA | 러싱 32.5야드 이상 | **53.2%** | -114 | -0.1%p | Active |
+| 5 | Sam Darnold (QB) | SEA | NYG | 패싱 TD 2개 이상 | **55.5%** | - | - | Active |
+| 6 | Cam Skattebo (RB) | NYG | SEA | 러싱 32.5야드 이상 | **53.4%** | -114 | +0.1%p | Active |
 | 7 | Cam Skattebo (RB) | NYG | SEA | 리시빙 9.5야드 이상 | **53.1%** | -114 | -0.2%p | Active |
-| 8 | Malachi Fields (WR) | NYG | SEA | 리시빙 32.5야드 이상 | **52.4%** | -114 | -0.9%p | Active |
+| 8 | Malachi Fields (WR) | NYG | SEA | 리시빙 32.5야드 이상 | **52.3%** | -114 | -1.0%p | Active |
 | 9 | Darnell Mooney (WR) | NYG | SEA | 리시빙 17.5야드 이상 | **51.9%** | -114 | -1.4%p | Active |
 | 10 | Cooper Kupp (WR) | SEA | NYG | 리시빙 19.5야드 이상 | **51.7%** | -114 | -1.6%p | Active |
-| 11 | Rashid Shaheed (WR) | SEA | NYG | 리시빙 18.5야드 이상 | **50.2%** | -114 | -3.1%p | Active |
-| 12 | Zach Charbonnet (RB) | SEA | NYG | 애니타임 터치다운 | **50.1%** | -145 | -9.0%p | Active |
+| 11 | Zach Charbonnet (RB) | SEA | NYG | 애니타임 터치다운 | **50.7%** | -145 | -8.5%p | Active |
+| 12 | Rashid Shaheed (WR) | SEA | NYG | 리시빙 18.5야드 이상 | **50.2%** | -114 | -3.1%p | Active |
 | 13 | AJ Barner (TE) | SEA | NYG | 리시빙 23.5야드 이상 | **48.6%** | -114 | -4.7%p | Active |
-| 14 | Jaxon Smith-Njigba (WR) | SEA | NYG | 애니타임 터치다운 | **45.3%** | -115 | -8.2%p | Active |
+| 14 | Jaxon Smith-Njigba (WR) | SEA | NYG | 애니타임 터치다운 | **45.2%** | -115 | -8.3%p | Active |
 | 15 | Zach Charbonnet (RB) | SEA | NYG | 리시빙 12.5야드 이상 | **45.2%** | -114 | -8.1%p | Active |
 
 ### LA @ SF · 2026-12-13 16:25 ET · Levi's Stadium
@@ -349,18 +349,18 @@
 | 1 | Dalton Kincaid (TE) | BUF | GB | 리셉션 3개 이상 | **63.7%** | - | - | Active |
 | 2 | DJ Moore (WR) | BUF | GB | 리셉션 4개 이상 | **61.6%** | - | - | Active |
 | 3 | Khalil Shakir (WR) | BUF | GB | 리셉션 4개 이상 | **61.6%** | - | - | Active |
-| 4 | Jordan Love (QB) | GB | BUF | 패싱 TD 2개 이상 | **59.5%** | - | - | Active |
-| 5 | Josh Allen (QB) | BUF | GB | 패싱 225야드 이상 | **59.4%** | - | - | Active |
-| 6 | James Cook (RB) | BUF | GB | 애니타임 터치다운 | **58.1%** | -150 | -1.9%p | Active |
-| 7 | Khalil Shakir (WR) | BUF | GB | 리시빙 40.5야드 이상 | **57.8%** | -114 | +4.5%p | Active |
-| 8 | Christian Watson (WR) | GB | BUF | 리셉션 4개 이상 | **62.4%** | - | - | Active |
-| 9 | Matthew Golden (WR) | GB | BUF | 리셉션 5개 이상 | **61.6%** | - | - | Active |
-| 10 | Jordan Love (QB) | GB | BUF | 패싱 225야드 이상 | **56.1%** | - | - | Active |
-| 11 | Keon Coleman (WR) | BUF | GB | 리시빙 14.5야드 이상 | **55.3%** | -114 | +2.1%p | Active |
-| 12 | James Cook (RB) | BUF | GB | 리시빙 6.5야드 이상 | **50.8%** | -114 | -2.4%p | Active |
-| 13 | Dawson Knox (TE) | BUF | GB | 리시빙 11.5야드 이상 | **50.3%** | -114 | -3.0%p | Active |
-| 14 | Ty Johnson (RB) | BUF | GB | 러싱 2.5야드 이상 | **48.6%** | -102 | -1.9%p | Active |
-| 15 | DJ Moore (WR) | BUF | GB | 리시빙 51.5야드 이상 | **46.9%** | -114 | -6.4%p | Active |
+| 4 | Josh Allen (QB) | BUF | GB | 패싱 225야드 이상 | **59.8%** | - | - | Active |
+| 5 | Jordan Love (QB) | GB | BUF | 패싱 TD 2개 이상 | **59.5%** | - | - | Active |
+| 6 | Khalil Shakir (WR) | BUF | GB | 리시빙 40.5야드 이상 | **59.1%** | -114 | +5.9%p | Active |
+| 7 | Christian Watson (WR) | GB | BUF | 리셉션 4개 이상 | **62.9%** | - | - | Active |
+| 8 | Jordan Love (QB) | GB | BUF | 패싱 225야드 이상 | **57.3%** | - | - | Active |
+| 9 | James Cook (RB) | BUF | GB | 애니타임 터치다운 | **57.3%** | -150 | -2.7%p | Active |
+| 10 | Matthew Golden (WR) | GB | BUF | 리셉션 5개 이상 | **62.0%** | - | - | Active |
+| 11 | Keon Coleman (WR) | BUF | GB | 리시빙 14.5야드 이상 | **55.5%** | -114 | +2.3%p | Active |
+| 12 | Dawson Knox (TE) | BUF | GB | 리시빙 11.5야드 이상 | **50.6%** | -114 | -2.6%p | Active |
+| 13 | James Cook (RB) | BUF | GB | 리시빙 6.5야드 이상 | **50.6%** | -114 | -2.7%p | Active |
+| 14 | DJ Moore (WR) | BUF | GB | 리시빙 51.5야드 이상 | **48.4%** | -114 | -4.9%p | Active |
+| 15 | Ty Johnson (RB) | BUF | GB | 러싱 2.5야드 이상 | **47.7%** | -102 | -2.8%p | Active |
 
 ### PIT @ JAX · 2026-12-14 20:15 ET · EverBank Stadium
 스프레드 JAX -6.5 · 총점 38.5 · 예상 점수 PIT 16.0 – JAX 22.5
