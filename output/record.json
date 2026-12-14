@@ -1,36 +1,36 @@
 {
- "updated_at": "2026-12-13 04:22 ET",
+ "updated_at": "2026-12-14 00:27 ET",
  "overall_best15": {
-  "graded": 58,
-  "hits": 43,
-  "rate": 74.1,
-  "avg_prob": 66.1,
-  "void": 2,
-  "pending": 15
+  "graded": 70,
+  "hits": 51,
+  "rate": 72.9,
+  "avg_prob": 66.0,
+  "void": 4,
+  "pending": 1
  },
  "td_top15": {
-  "graded": 59,
-  "hits": 37,
-  "rate": 62.7,
+  "graded": 71,
+  "hits": 44,
+  "rate": 62.0,
   "avg_prob": 52.0,
-  "void": 1,
-  "pending": 15
+  "void": 4,
+  "pending": 0
  },
  "edge_list": {
-  "graded": 18,
-  "hits": 8,
-  "rate": 44.4,
-  "avg_prob": 57.8,
-  "void": 0,
-  "pending": 13
+  "graded": 28,
+  "hits": 14,
+  "rate": 50.0,
+  "avg_prob": 57.5,
+  "void": 2,
+  "pending": 1
  },
  "game_best15": {
-  "graded": 784,
-  "hits": 424,
-  "rate": 54.1,
-  "avg_prob": 55.0,
-  "void": 20,
-  "pending": 210
+  "graded": 955,
+  "hits": 528,
+  "rate": 55.3,
+  "avg_prob": 55.1,
+  "void": 44,
+  "pending": 15
  },
  "calibration": [
   {
@@ -41,33 +41,33 @@
   },
   {
    "label": "40–50%",
-   "n": 82,
-   "pred": 45.8,
-   "actual": 53.7
+   "n": 117,
+   "pred": 45.9,
+   "actual": 54.7
   },
   {
    "label": "50–55%",
-   "n": 71,
-   "pred": 52.7,
-   "actual": 56.3
+   "n": 114,
+   "pred": 52.6,
+   "actual": 57.9
   },
   {
    "label": "55–60%",
-   "n": 226,
+   "n": 274,
    "pred": 57.5,
-   "actual": 53.5
+   "actual": 54.4
   },
   {
    "label": "60–65%",
-   "n": 265,
+   "n": 304,
    "pred": 62.3,
-   "actual": 58.9
+   "actual": 59.5
   },
   {
    "label": "65–70%",
-   "n": 56,
-   "pred": 66.9,
-   "actual": 64.3
+   "n": 64,
+   "pred": 67.0,
+   "actual": 64.1
   },
   {
    "label": "70–100%",
@@ -78,50 +78,50 @@
  ],
  "by_market": {
   "pass_tds": {
-   "graded": 41,
-   "hits": 23,
-   "rate": 56.1,
-   "avg_prob": 58.5,
+   "graded": 49,
+   "hits": 28,
+   "rate": 57.1,
+   "avg_prob": 58.4,
    "void": 0,
    "pending": 0
   },
   "pass_yds": {
-   "graded": 68,
-   "hits": 41,
-   "rate": 60.3,
-   "avg_prob": 59.4,
+   "graded": 81,
+   "hits": 50,
+   "rate": 61.7,
+   "avg_prob": 59.3,
    "void": 0,
    "pending": 0
   },
   "rec_yds": {
-   "graded": 216,
-   "hits": 131,
-   "rate": 60.6,
-   "avg_prob": 56.8,
+   "graded": 289,
+   "hits": 174,
+   "rate": 60.2,
+   "avg_prob": 55.6,
    "void": 0,
    "pending": 0
   },
   "receptions": {
-   "graded": 191,
-   "hits": 101,
-   "rate": 52.9,
-   "avg_prob": 62.8,
+   "graded": 235,
+   "hits": 128,
+   "rate": 54.5,
+   "avg_prob": 62.9,
    "void": 0,
    "pending": 0
   },
   "rush_yds": {
-   "graded": 114,
-   "hits": 61,
-   "rate": 53.5,
-   "avg_prob": 57.3,
+   "graded": 136,
+   "hits": 73,
+   "rate": 53.7,
+   "avg_prob": 56.4,
    "void": 0,
    "pending": 0
   },
   "td": {
-   "graded": 172,
-   "hits": 77,
-   "rate": 44.8,
-   "avg_prob": 38.9,
+   "graded": 185,
+   "hits": 85,
+   "rate": 45.9,
+   "avg_prob": 39.7,
    "void": 0,
    "pending": 0
   }
@@ -133,12 +133,12 @@
    "lists": {
     "prob": {
      "summary": {
-      "graded": 0,
-      "hits": 0,
-      "rate": null,
-      "avg_prob": null,
-      "void": 0,
-      "pending": 15
+      "graded": 12,
+      "hits": 8,
+      "rate": 66.7,
+      "avg_prob": 65.7,
+      "void": 2,
+      "pending": 1
      },
      "picks": [
       {
@@ -157,7 +157,7 @@
        "implied": 86.7,
        "edge": -14.9,
        "status": "Questionable",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -176,8 +176,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 5.0
       },
       {
        "rank": 3,
@@ -214,8 +214,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 5.0
       },
       {
        "rank": 5,
@@ -233,8 +233,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 6.0
       },
       {
        "rank": 6,
@@ -252,8 +252,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0.0
       },
       {
        "rank": 7,
@@ -271,7 +271,7 @@
        "implied": null,
        "edge": null,
        "status": "Questionable",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -290,8 +290,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 5.0
       },
       {
        "rank": 9,
@@ -309,8 +309,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 3.0
       },
       {
        "rank": 10,
@@ -328,8 +328,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 7.0
       },
       {
        "rank": 11,
@@ -347,8 +347,8 @@
        "implied": 63.6,
        "edge": 0.6,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0
       },
       {
        "rank": 12,
@@ -366,8 +366,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 312.0
       },
       {
        "rank": 13,
@@ -385,8 +385,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 2.0
       },
       {
        "rank": 14,
@@ -404,8 +404,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 9.0
       },
       {
        "rank": 15,
@@ -423,19 +423,19 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 3.0
       }
      ]
     },
     "td": {
      "summary": {
-      "graded": 0,
-      "hits": 0,
-      "rate": null,
-      "avg_prob": null,
-      "void": 0,
-      "pending": 15
+      "graded": 12,
+      "hits": 7,
+      "rate": 58.3,
+      "avg_prob": 51.7,
+      "void": 3,
+      "pending": 0
      },
      "picks": [
       {
@@ -454,7 +454,7 @@
        "implied": 86.7,
        "edge": -14.9,
        "status": "Questionable",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -473,8 +473,8 @@
        "implied": 63.6,
        "edge": 0.6,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0
       },
       {
        "rank": 3,
@@ -492,8 +492,8 @@
        "implied": 66.1,
        "edge": -6.2,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 3
       },
       {
        "rank": 4,
@@ -511,7 +511,7 @@
        "implied": 60.0,
        "edge": -2.7,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -530,8 +530,8 @@
        "implied": 63.0,
        "edge": -8.6,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 1
       },
       {
        "rank": 6,
@@ -549,8 +549,8 @@
        "implied": 64.9,
        "edge": -11.2,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0
       },
       {
        "rank": 7,
@@ -568,8 +568,8 @@
        "implied": 59.2,
        "edge": -6.4,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 1
       },
       {
        "rank": 8,
@@ -587,8 +587,8 @@
        "implied": 57.4,
        "edge": -5.0,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 2
       },
       {
        "rank": 9,
@@ -606,8 +606,8 @@
        "implied": 57.4,
        "edge": -5.7,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 1
       },
       {
        "rank": 10,
@@ -625,7 +625,7 @@
        "implied": 53.5,
        "edge": -2.4,
        "status": "Questionable",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -644,8 +644,8 @@
        "implied": 60.0,
        "edge": -9.0,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 1
       },
       {
        "rank": 12,
@@ -663,8 +663,8 @@
        "implied": 51.2,
        "edge": -5.1,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0
       },
       {
        "rank": 13,
@@ -682,8 +682,8 @@
        "implied": 54.5,
        "edge": -9.0,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 3
       },
       {
        "rank": 14,
@@ -701,8 +701,8 @@
        "implied": 61.5,
        "edge": -16.3,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0
       },
       {
        "rank": 15,
@@ -720,19 +720,19 @@
        "implied": 56.5,
        "edge": -12.9,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0
       }
      ]
     },
     "edge": {
      "summary": {
-      "graded": 2,
-      "hits": 1,
-      "rate": 50.0,
-      "avg_prob": 57.8,
-      "void": 0,
-      "pending": 13
+      "graded": 12,
+      "hits": 7,
+      "rate": 58.3,
+      "avg_prob": 57.2,
+      "void": 2,
+      "pending": 1
      },
      "picks": [
       {
@@ -770,8 +770,8 @@
        "implied": 53.1,
        "edge": 6.4,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 22.0
       },
       {
        "rank": 3,
@@ -789,8 +789,8 @@
        "implied": 53.1,
        "edge": 5.7,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 62.0
       },
       {
        "rank": 4,
@@ -808,7 +808,7 @@
        "implied": 53.1,
        "edge": 5.7,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -827,7 +827,7 @@
        "implied": 53.1,
        "edge": 5.5,
        "status": "Questionable",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -846,8 +846,8 @@
        "implied": 53.1,
        "edge": 4.4,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 54.0
       },
       {
        "rank": 7,
@@ -860,10 +860,10 @@
        "market": "rec_yds",
        "line": 12.5,
        "label": "리시빙 12.5야드 이상",
-       "prob": 57.4,
-       "odds": -114.0,
-       "implied": 53.3,
-       "edge": 4.1,
+       "prob": 57.5,
+       "odds": -113.0,
+       "implied": 53.1,
+       "edge": 4.4,
        "status": "Active",
        "result": "pending",
        "actual": null
@@ -884,8 +884,8 @@
        "implied": 53.1,
        "edge": 4.1,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 15.0
       },
       {
        "rank": 9,
@@ -903,8 +903,8 @@
        "implied": 53.1,
        "edge": 3.9,
        "status": "Questionable",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 80.0
       },
       {
        "rank": 10,
@@ -922,8 +922,8 @@
        "implied": 53.1,
        "edge": 3.6,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 25.0
       },
       {
        "rank": 11,
@@ -941,8 +941,8 @@
        "implied": 53.1,
        "edge": 3.3,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 38.0
       },
       {
        "rank": 12,
@@ -960,8 +960,8 @@
        "implied": 53.1,
        "edge": 3.2,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 43.0
       },
       {
        "rank": 13,
@@ -998,8 +998,8 @@
        "implied": 53.1,
        "edge": 3.0,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 20.0
       },
       {
        "rank": 15,
@@ -1017,8 +1017,8 @@
        "implied": 53.1,
        "edge": 2.5,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0.0
       }
      ]
     }
@@ -1329,12 +1329,12 @@
      "home": "BAL",
      "kickoff": "2026-12-13 13:00 ET",
      "summary": {
-      "graded": 0,
-      "hits": 0,
-      "rate": null,
-      "avg_prob": null,
+      "graded": 15,
+      "hits": 11,
+      "rate": 73.3,
+      "avg_prob": 59.1,
       "void": 0,
-      "pending": 15
+      "pending": 0
      },
      "picks": [
       {
@@ -1353,8 +1353,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 5.0
       },
       {
        "rank": 2,
@@ -1372,8 +1372,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 9.0
       },
       {
        "rank": 3,
@@ -1391,8 +1391,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 303.0
       },
       {
        "rank": 4,
@@ -1410,8 +1410,8 @@
        "implied": 53.1,
        "edge": 6.4,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 22.0
       },
       {
        "rank": 5,
@@ -1429,8 +1429,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 2.0
       },
       {
        "rank": 6,
@@ -1448,8 +1448,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 3.0
       },
       {
        "rank": 7,
@@ -1467,8 +1467,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 306.0
       },
       {
        "rank": 8,
@@ -1486,8 +1486,8 @@
        "implied": 53.1,
        "edge": 2.4,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 39.0
       },
       {
        "rank": 9,
@@ -1505,8 +1505,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 4.0
       },
       {
        "rank": 10,
@@ -1524,8 +1524,8 @@
        "implied": 53.1,
        "edge": 6.3,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 47.0
       },
       {
        "rank": 11,
@@ -1543,8 +1543,8 @@
        "implied": 53.1,
        "edge": 0.7,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 65.0
       },
       {
        "rank": 12,
@@ -1562,8 +1562,8 @@
        "implied": 53.1,
        "edge": 3.4,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 25.0
       },
       {
        "rank": 13,
@@ -1581,8 +1581,8 @@
        "implied": 53.1,
        "edge": 2.7,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 84.0
       },
       {
        "rank": 14,
@@ -1600,8 +1600,8 @@
        "implied": 53.1,
        "edge": 2.1,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 26.0
       },
       {
        "rank": 15,
@@ -1619,8 +1619,8 @@
        "implied": 63.0,
        "edge": -8.6,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 1
       }
      ]
     },
@@ -1629,12 +1629,12 @@
      "home": "CAR",
      "kickoff": "2026-12-13 13:00 ET",
      "summary": {
-      "graded": 0,
-      "hits": 0,
-      "rate": null,
-      "avg_prob": null,
-      "void": 0,
-      "pending": 15
+      "graded": 13,
+      "hits": 7,
+      "rate": 53.8,
+      "avg_prob": 59.7,
+      "void": 2,
+      "pending": 0
      },
      "picks": [
       {
@@ -1653,8 +1653,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 5.0
       },
       {
        "rank": 2,
@@ -1672,8 +1672,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 312.0
       },
       {
        "rank": 3,
@@ -1691,8 +1691,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 2.0
       },
       {
        "rank": 4,
@@ -1710,8 +1710,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 7.0
       },
       {
        "rank": 5,
@@ -1729,8 +1729,8 @@
        "implied": 66.1,
        "edge": -6.2,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 3
       },
       {
        "rank": 6,
@@ -1748,8 +1748,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 4.0
       },
       {
        "rank": 7,
@@ -1767,8 +1767,8 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 3.0
       },
       {
        "rank": 8,
@@ -1786,8 +1786,8 @@
        "implied": 53.1,
        "edge": 6.4,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0.0
       },
       {
        "rank": 9,
@@ -1805,7 +1805,7 @@
        "implied": 53.1,
        "edge": 1.2,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -1824,8 +1824,8 @@
        "implied": 53.1,
        "edge": -0.1,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 9.0
       },
       {
        "rank": 11,
@@ -1843,7 +1843,7 @@
        "implied": 53.1,
        "edge": -0.4,
        "status": "Questionable",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -1862,8 +1862,8 @@
        "implied": 53.1,
        "edge": 4.5,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 22.0
       },
       {
        "rank": 13,
@@ -1881,8 +1881,8 @@
        "implied": 54.5,
        "edge": 2.5,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0.0
       },
       {
        "rank": 14,
@@ -1900,8 +1900,8 @@
        "implied": 53.1,
        "edge": -1.3,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 35.0
       },
       {
        "rank": 15,
@@ -1919,8 +1919,8 @@
        "implied": 53.1,
        "edge": 2.0,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 70.0
       }
      ]
     },
@@ -1929,12 +1929,12 @@
      "home": "CLE",
      "kickoff": "2026-12-13 13:00 ET",
      "summary": {
-      "graded": 0,
-      "hits": 0,
-      "rate": null,
-      "avg_prob": null,
+      "graded": 15,
+      "hits": 11,
+      "rate": 73.3,
+      "avg_prob": 53.5,
       "void": 0,
-      "pending": 15
+      "pending": 0
      },
      "picks": [
       {
@@ -1953,8 +1953,8 @@
        "implied": null,
        "edge": null,
        "status": "Questionable",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 4.0
       },
       {
        "rank": 2,
@@ -1972,8 +1972,8 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 8.0
       },
       {
        "rank": 3,
@@ -1991,8 +1991,8 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 3.0
       },
       {
        "rank": 4,
@@ -2010,8 +2010,8 @@
        "implied": 53.1,
        "edge": 7.4,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 45.0
       },
       {
        "rank": 5,
@@ -2029,8 +2029,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 6.0
       },
       {
        "rank": 6,
@@ -2048,8 +2048,8 @@
        "implied": 53.1,
        "edge": 5.1,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 79.0
       },
       {
        "rank": 7,
@@ -2067,8 +2067,8 @@
        "implied": 53.1,
        "edge": 0.2,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 12.0
       },
       {
        "rank": 8,
@@ -2086,8 +2086,8 @@
        "implied": 53.1,
        "edge": -0.7,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 56.0
       },
       {
        "rank": 9,
@@ -2105,8 +2105,8 @@
        "implied": 53.1,
        "edge": -1.3,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 126.0
       },
       {
        "rank": 10,
@@ -2124,8 +2124,8 @@
        "implied": 53.1,
        "edge": -1.6,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 7.0
       },
       {
        "rank": 11,
@@ -2143,8 +2143,8 @@
        "implied": 53.1,
        "edge": -3.8,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 23.0
       },
       {
        "rank": 12,
@@ -2162,8 +2162,8 @@
        "implied": 53.1,
        "edge": -5.2,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 22.0
       },
       {
        "rank": 13,
@@ -2181,8 +2181,8 @@
        "implied": 53.1,
        "edge": -5.6,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 45.0
       },
       {
        "rank": 14,
@@ -2200,8 +2200,8 @@
        "implied": 53.1,
        "edge": -8.5,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 107.0
       },
       {
        "rank": 15,
@@ -2219,8 +2219,8 @@
        "implied": 53.5,
        "edge": -13.2,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 1
       }
      ]
     },
@@ -2229,12 +2229,12 @@
      "home": "DET",
      "kickoff": "2026-12-13 13:00 ET",
      "summary": {
-      "graded": 0,
-      "hits": 0,
-      "rate": null,
-      "avg_prob": null,
-      "void": 0,
-      "pending": 15
+      "graded": 12,
+      "hits": 9,
+      "rate": 75.0,
+      "avg_prob": 56.2,
+      "void": 3,
+      "pending": 0
      },
      "picks": [
       {
@@ -2253,7 +2253,7 @@
        "implied": 86.7,
        "edge": -14.9,
        "status": "Questionable",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2272,8 +2272,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 6.0
       },
       {
        "rank": 3,
@@ -2291,7 +2291,7 @@
        "implied": null,
        "edge": null,
        "status": "Questionable",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2310,8 +2310,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 3.0
       },
       {
        "rank": 5,
@@ -2329,8 +2329,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 256.0
       },
       {
        "rank": 6,
@@ -2348,8 +2348,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 10.0
       },
       {
        "rank": 7,
@@ -2367,8 +2367,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 2.0
       },
       {
        "rank": 8,
@@ -2386,8 +2386,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 286.0
       },
       {
        "rank": 9,
@@ -2405,8 +2405,8 @@
        "implied": 56.1,
        "edge": -2.5,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 3.0
       },
       {
        "rank": 10,
@@ -2424,8 +2424,8 @@
        "implied": 53.1,
        "edge": 0.2,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0.0
       },
       {
        "rank": 11,
@@ -2443,8 +2443,8 @@
        "implied": 57.4,
        "edge": -5.0,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 2
       },
       {
        "rank": 12,
@@ -2462,8 +2462,8 @@
        "implied": 57.4,
        "edge": -5.7,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 1
       },
       {
        "rank": 13,
@@ -2481,7 +2481,7 @@
        "implied": 53.1,
        "edge": -3.1,
        "status": "Questionable",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2500,8 +2500,8 @@
        "implied": 53.1,
        "edge": -4.2,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 62.0
       },
       {
        "rank": 15,
@@ -2519,8 +2519,8 @@
        "implied": 53.1,
        "edge": -4.6,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 92.0
       }
      ]
     },
@@ -2529,12 +2529,12 @@
      "home": "MIA",
      "kickoff": "2026-12-13 13:00 ET",
      "summary": {
-      "graded": 0,
-      "hits": 0,
-      "rate": null,
-      "avg_prob": null,
-      "void": 0,
-      "pending": 15
+      "graded": 12,
+      "hits": 9,
+      "rate": 75.0,
+      "avg_prob": 57.6,
+      "void": 3,
+      "pending": 0
      },
      "picks": [
       {
@@ -2553,8 +2553,8 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 3.0
       },
       {
        "rank": 2,
@@ -2572,8 +2572,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 2.0
       },
       {
        "rank": 3,
@@ -2591,8 +2591,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 222.0
       },
       {
        "rank": 4,
@@ -2610,8 +2610,8 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 4.0
       },
       {
        "rank": 5,
@@ -2629,7 +2629,7 @@
        "implied": 53.1,
        "edge": 5.5,
        "status": "Questionable",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2648,8 +2648,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 4.0
       },
       {
        "rank": 7,
@@ -2667,8 +2667,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 2.0
       },
       {
        "rank": 8,
@@ -2686,8 +2686,8 @@
        "implied": 53.1,
        "edge": 5.1,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 34.0
       },
       {
        "rank": 9,
@@ -2705,8 +2705,8 @@
        "implied": 53.1,
        "edge": 0.1,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 63.0
       },
       {
        "rank": 10,
@@ -2724,8 +2724,8 @@
        "implied": 53.1,
        "edge": 4.8,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 36.0
       },
       {
        "rank": 11,
@@ -2743,7 +2743,7 @@
        "implied": 53.1,
        "edge": -0.2,
        "status": "Questionable",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2762,7 +2762,7 @@
        "implied": 53.5,
        "edge": -2.4,
        "status": "Questionable",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -2781,8 +2781,8 @@
        "implied": 53.1,
        "edge": 2.0,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 70.0
       },
       {
        "rank": 14,
@@ -2800,8 +2800,8 @@
        "implied": 53.1,
        "edge": -3.4,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 55.0
       },
       {
        "rank": 15,
@@ -2819,8 +2819,8 @@
        "implied": 53.1,
        "edge": -4.2,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 61.0
       }
      ]
     },
@@ -2829,12 +2829,12 @@
      "home": "NYJ",
      "kickoff": "2026-12-13 13:00 ET",
      "summary": {
-      "graded": 0,
-      "hits": 0,
-      "rate": null,
-      "avg_prob": null,
+      "graded": 15,
+      "hits": 8,
+      "rate": 53.3,
+      "avg_prob": 57.1,
       "void": 0,
-      "pending": 15
+      "pending": 0
      },
      "picks": [
       {
@@ -2853,8 +2853,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 5.0
       },
       {
        "rank": 2,
@@ -2872,8 +2872,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 7.0
       },
       {
        "rank": 3,
@@ -2891,8 +2891,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 314.0
       },
       {
        "rank": 4,
@@ -2910,8 +2910,8 @@
        "implied": 53.1,
        "edge": 5.7,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 62.0
       },
       {
        "rank": 5,
@@ -2929,8 +2929,8 @@
        "implied": 53.1,
        "edge": 4.4,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 54.0
       },
       {
        "rank": 6,
@@ -2948,8 +2948,8 @@
        "implied": 53.1,
        "edge": 4.1,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 15.0
       },
       {
        "rank": 7,
@@ -2967,8 +2967,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 3.0
       },
       {
        "rank": 8,
@@ -2986,8 +2986,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 171.0
       },
       {
        "rank": 9,
@@ -3005,8 +3005,8 @@
        "implied": 53.1,
        "edge": 2.5,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 41.0
       },
       {
        "rank": 10,
@@ -3024,8 +3024,8 @@
        "implied": 53.1,
        "edge": 5.5,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 19.0
       },
       {
        "rank": 11,
@@ -3043,8 +3043,8 @@
        "implied": 53.1,
        "edge": -0.3,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0.0
       },
       {
        "rank": 12,
@@ -3062,8 +3062,8 @@
        "implied": 59.2,
        "edge": -6.4,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 1
       },
       {
        "rank": 13,
@@ -3081,8 +3081,8 @@
        "implied": 53.1,
        "edge": -0.8,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 79.0
       },
       {
        "rank": 14,
@@ -3100,8 +3100,8 @@
        "implied": 53.1,
        "edge": -0.9,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 11.0
       },
       {
        "rank": 15,
@@ -3119,8 +3119,8 @@
        "implied": 53.1,
        "edge": -1.9,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 15.0
       }
      ]
     },
@@ -3129,12 +3129,12 @@
      "home": "PHI",
      "kickoff": "2026-12-13 13:00 ET",
      "summary": {
-      "graded": 0,
-      "hits": 0,
-      "rate": null,
-      "avg_prob": null,
+      "graded": 15,
+      "hits": 5,
+      "rate": 33.3,
+      "avg_prob": 50.3,
       "void": 0,
-      "pending": 15
+      "pending": 0
      },
      "picks": [
       {
@@ -3153,8 +3153,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0.0
       },
       {
        "rank": 2,
@@ -3172,8 +3172,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 3.0
       },
       {
        "rank": 3,
@@ -3191,8 +3191,8 @@
        "implied": 53.1,
        "edge": 3.2,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 43.0
       },
       {
        "rank": 4,
@@ -3210,8 +3210,8 @@
        "implied": 53.1,
        "edge": 0.5,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 2.0
       },
       {
        "rank": 5,
@@ -3229,8 +3229,8 @@
        "implied": 53.1,
        "edge": -3.0,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 47.0
       },
       {
        "rank": 6,
@@ -3248,8 +3248,8 @@
        "implied": 53.1,
        "edge": 1.0,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 34.0
       },
       {
        "rank": 7,
@@ -3267,8 +3267,8 @@
        "implied": 53.1,
        "edge": -4.6,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0.0
       },
       {
        "rank": 8,
@@ -3286,8 +3286,8 @@
        "implied": 51.2,
        "edge": -5.1,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0
       },
       {
        "rank": 9,
@@ -3305,8 +3305,8 @@
        "implied": 53.1,
        "edge": -7.1,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0.0
       },
       {
        "rank": 10,
@@ -3324,8 +3324,8 @@
        "implied": 53.1,
        "edge": -9.6,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 12.0
       },
       {
        "rank": 11,
@@ -3343,8 +3343,8 @@
        "implied": 53.1,
        "edge": -4.9,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 28.0
       },
       {
        "rank": 12,
@@ -3362,8 +3362,8 @@
        "implied": 53.1,
        "edge": -6.1,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 9.0
       },
       {
        "rank": 13,
@@ -3381,8 +3381,8 @@
        "implied": 53.1,
        "edge": -8.4,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 24.0
       },
       {
        "rank": 14,
@@ -3400,8 +3400,8 @@
        "implied": 53.1,
        "edge": -8.5,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 13.0
       },
       {
        "rank": 15,
@@ -3419,8 +3419,8 @@
        "implied": 53.1,
        "edge": -8.9,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 56.0
       }
      ]
     },
@@ -3429,12 +3429,12 @@
      "home": "WAS",
      "kickoff": "2026-12-13 13:00 ET",
      "summary": {
-      "graded": 0,
-      "hits": 0,
-      "rate": null,
-      "avg_prob": null,
+      "graded": 15,
+      "hits": 9,
+      "rate": 60.0,
+      "avg_prob": 53.5,
       "void": 0,
-      "pending": 15
+      "pending": 0
      },
      "picks": [
       {
@@ -3453,8 +3453,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 254.0
       },
       {
        "rank": 2,
@@ -3472,8 +3472,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 7.0
       },
       {
        "rank": 3,
@@ -3491,8 +3491,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 1.0
       },
       {
        "rank": 4,
@@ -3510,8 +3510,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 3.0
       },
       {
        "rank": 5,
@@ -3529,8 +3529,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 4.0
       },
       {
        "rank": 6,
@@ -3548,8 +3548,8 @@
        "implied": 53.1,
        "edge": 6.9,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 4.0
       },
       {
        "rank": 7,
@@ -3567,8 +3567,8 @@
        "implied": 53.1,
        "edge": -2.7,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 47.0
       },
       {
        "rank": 8,
@@ -3586,8 +3586,8 @@
        "implied": 53.1,
        "edge": -3.0,
        "status": "Questionable",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 30.0
       },
       {
        "rank": 9,
@@ -3605,8 +3605,8 @@
        "implied": 53.1,
        "edge": -3.4,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 38.0
       },
       {
        "rank": 10,
@@ -3624,8 +3624,8 @@
        "implied": 53.1,
        "edge": -4.2,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 3.0
       },
       {
        "rank": 11,
@@ -3643,8 +3643,8 @@
        "implied": 53.1,
        "edge": -0.6,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 26.0
       },
       {
        "rank": 12,
@@ -3662,8 +3662,8 @@
        "implied": 53.1,
        "edge": -6.3,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 31.0
       },
       {
        "rank": 13,
@@ -3681,8 +3681,8 @@
        "implied": 53.1,
        "edge": -7.1,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 11.0
       },
       {
        "rank": 14,
@@ -3700,8 +3700,8 @@
        "implied": 53.1,
        "edge": -7.7,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 83.0
       },
       {
        "rank": 15,
@@ -3719,8 +3719,8 @@
        "implied": 53.1,
        "edge": -10.3,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 15.0
       }
      ]
     },
@@ -3729,12 +3729,12 @@
      "home": "CIN",
      "kickoff": "2026-12-13 13:00 ET",
      "summary": {
-      "graded": 0,
-      "hits": 0,
-      "rate": null,
-      "avg_prob": null,
+      "graded": 15,
+      "hits": 7,
+      "rate": 46.7,
+      "avg_prob": 58.7,
       "void": 0,
-      "pending": 15
+      "pending": 0
      },
      "picks": [
       {
@@ -3753,8 +3753,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 3.0
       },
       {
        "rank": 2,
@@ -3772,8 +3772,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 3.0
       },
       {
        "rank": 3,
@@ -3791,8 +3791,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 4.0
       },
       {
        "rank": 4,
@@ -3810,8 +3810,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 243.0
       },
       {
        "rank": 5,
@@ -3829,8 +3829,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 7.0
       },
       {
        "rank": 6,
@@ -3848,8 +3848,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 7.0
       },
       {
        "rank": 7,
@@ -3867,8 +3867,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 3.0
       },
       {
        "rank": 8,
@@ -3886,8 +3886,8 @@
        "implied": 53.1,
        "edge": 3.6,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 25.0
       },
       {
        "rank": 9,
@@ -3905,8 +3905,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 217.0
       },
       {
        "rank": 10,
@@ -3924,8 +3924,8 @@
        "implied": 53.1,
        "edge": 3.3,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 38.0
       },
       {
        "rank": 11,
@@ -3943,8 +3943,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0.0
       },
       {
        "rank": 12,
@@ -3962,8 +3962,8 @@
        "implied": 53.1,
        "edge": 2.5,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0.0
       },
       {
        "rank": 13,
@@ -3981,8 +3981,8 @@
        "implied": 53.1,
        "edge": 2.4,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 14.0
       },
       {
        "rank": 14,
@@ -4000,8 +4000,8 @@
        "implied": 64.9,
        "edge": -11.2,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0
       },
       {
        "rank": 15,
@@ -4019,8 +4019,8 @@
        "implied": 53.1,
        "edge": -0.3,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0.0
       }
      ]
     },
@@ -4029,12 +4029,12 @@
      "home": "LV",
      "kickoff": "2026-12-13 16:05 ET",
      "summary": {
-      "graded": 0,
-      "hits": 0,
-      "rate": null,
-      "avg_prob": null,
-      "void": 0,
-      "pending": 15
+      "graded": 14,
+      "hits": 11,
+      "rate": 78.6,
+      "avg_prob": 51.9,
+      "void": 1,
+      "pending": 0
      },
      "picks": [
       {
@@ -4053,8 +4053,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 3.0
       },
       {
        "rank": 2,
@@ -4072,8 +4072,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 4.0
       },
       {
        "rank": 3,
@@ -4091,8 +4091,8 @@
        "implied": 53.1,
        "edge": 1.7,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 87.0
       },
       {
        "rank": 4,
@@ -4110,7 +4110,7 @@
        "implied": 53.1,
        "edge": 0.5,
        "status": "Questionable",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -4129,8 +4129,8 @@
        "implied": null,
        "edge": null,
        "status": "Questionable",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 3.0
       },
       {
        "rank": 6,
@@ -4148,8 +4148,8 @@
        "implied": 53.1,
        "edge": -0.6,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 24.0
       },
       {
        "rank": 7,
@@ -4167,8 +4167,8 @@
        "implied": 53.1,
        "edge": -0.6,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 136.0
       },
       {
        "rank": 8,
@@ -4186,8 +4186,8 @@
        "implied": 53.1,
        "edge": -1.9,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 8.0
       },
       {
        "rank": 9,
@@ -4205,8 +4205,8 @@
        "implied": 53.1,
        "edge": -2.1,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 58.0
       },
       {
        "rank": 10,
@@ -4224,8 +4224,8 @@
        "implied": 53.1,
        "edge": -2.2,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 29.0
       },
       {
        "rank": 11,
@@ -4243,8 +4243,8 @@
        "implied": 53.1,
        "edge": -5.5,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 19.0
       },
       {
        "rank": 12,
@@ -4262,8 +4262,8 @@
        "implied": 53.1,
        "edge": -6.8,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 60.0
       },
       {
        "rank": 13,
@@ -4281,8 +4281,8 @@
        "implied": 53.1,
        "edge": -7.5,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0.0
       },
       {
        "rank": 14,
@@ -4300,8 +4300,8 @@
        "implied": 53.1,
        "edge": -8.0,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0.0
       },
       {
        "rank": 15,
@@ -4319,8 +4319,8 @@
        "implied": 53.1,
        "edge": -9.6,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 7.0
       }
      ]
     },
@@ -4329,12 +4329,12 @@
      "home": "SEA",
      "kickoff": "2026-12-13 16:25 ET",
      "summary": {
-      "graded": 0,
-      "hits": 0,
-      "rate": null,
-      "avg_prob": null,
+      "graded": 15,
+      "hits": 9,
+      "rate": 60.0,
+      "avg_prob": 52.6,
       "void": 0,
-      "pending": 15
+      "pending": 0
      },
      "picks": [
       {
@@ -4353,8 +4353,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 7.0
       },
       {
        "rank": 2,
@@ -4372,8 +4372,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 7.0
       },
       {
        "rank": 3,
@@ -4391,8 +4391,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 7.0
       },
       {
        "rank": 4,
@@ -4410,8 +4410,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 5.0
       },
       {
        "rank": 5,
@@ -4429,8 +4429,8 @@
        "implied": 53.1,
        "edge": -0.0,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 7.0
       },
       {
        "rank": 6,
@@ -4448,8 +4448,8 @@
        "implied": 53.1,
        "edge": -0.8,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0.0
       },
       {
        "rank": 7,
@@ -4467,8 +4467,8 @@
        "implied": 53.1,
        "edge": -0.9,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 45.0
       },
       {
        "rank": 8,
@@ -4486,8 +4486,8 @@
        "implied": 53.1,
        "edge": -1.2,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0.0
       },
       {
        "rank": 9,
@@ -4505,8 +4505,8 @@
        "implied": 53.1,
        "edge": -1.4,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 2.0
       },
       {
        "rank": 10,
@@ -4524,8 +4524,8 @@
        "implied": 60.0,
        "edge": -9.0,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 1
       },
       {
        "rank": 11,
@@ -4543,8 +4543,8 @@
        "implied": 53.1,
        "edge": -3.0,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 17.0
       },
       {
        "rank": 12,
@@ -4562,8 +4562,8 @@
        "implied": 53.1,
        "edge": -4.5,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 10.0
       },
       {
        "rank": 13,
@@ -4581,8 +4581,8 @@
        "implied": 54.5,
        "edge": -9.0,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 3
       },
       {
        "rank": 14,
@@ -4600,8 +4600,8 @@
        "implied": 53.1,
        "edge": -8.0,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 24.0
       },
       {
        "rank": 15,
@@ -4619,8 +4619,8 @@
        "implied": 53.1,
        "edge": -8.6,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 35.0
       }
      ]
     },
@@ -4629,12 +4629,12 @@
      "home": "SF",
      "kickoff": "2026-12-13 16:25 ET",
      "summary": {
-      "graded": 0,
-      "hits": 0,
-      "rate": null,
-      "avg_prob": null,
+      "graded": 15,
+      "hits": 8,
+      "rate": 53.3,
+      "avg_prob": 58.2,
       "void": 0,
-      "pending": 15
+      "pending": 0
      },
      "picks": [
       {
@@ -4653,8 +4653,8 @@
        "implied": 63.6,
        "edge": 0.6,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0
       },
       {
        "rank": 2,
@@ -4672,8 +4672,8 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 2.0
       },
       {
        "rank": 3,
@@ -4691,8 +4691,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 3.0
       },
       {
        "rank": 4,
@@ -4710,8 +4710,8 @@
        "implied": null,
        "edge": null,
        "status": "Questionable",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 1.0
       },
       {
        "rank": 5,
@@ -4729,8 +4729,8 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 3.0
       },
       {
        "rank": 6,
@@ -4748,8 +4748,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 3.0
       },
       {
        "rank": 7,
@@ -4767,8 +4767,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0.0
       },
       {
        "rank": 8,
@@ -4786,8 +4786,8 @@
        "implied": 53.1,
        "edge": 3.9,
        "status": "Questionable",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 80.0
       },
       {
        "rank": 9,
@@ -4805,8 +4805,8 @@
        "implied": null,
        "edge": null,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 217.0
       },
       {
        "rank": 10,
@@ -4824,8 +4824,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 236.0
       },
       {
        "rank": 11,
@@ -4843,8 +4843,8 @@
        "implied": 53.1,
        "edge": 3.0,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 20.0
       },
       {
        "rank": 12,
@@ -4862,8 +4862,8 @@
        "implied": 53.1,
        "edge": 1.7,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 12.0
       },
       {
        "rank": 13,
@@ -4881,8 +4881,8 @@
        "implied": 53.1,
        "edge": 1.1,
        "status": "",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 69.0
       },
       {
        "rank": 14,
@@ -4900,8 +4900,8 @@
        "implied": 53.1,
        "edge": 0.8,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 11.0
       },
       {
        "rank": 15,
@@ -4919,8 +4919,8 @@
        "implied": 53.1,
        "edge": -0.5,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 35.0
       }
      ]
     },
@@ -4933,8 +4933,8 @@
       "hits": 0,
       "rate": null,
       "avg_prob": null,
-      "void": 0,
-      "pending": 15
+      "void": 15,
+      "pending": 0
      },
      "picks": [
       {
@@ -4953,7 +4953,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -4972,7 +4972,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -4991,7 +4991,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -5010,7 +5010,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -5029,7 +5029,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -5048,7 +5048,7 @@
        "implied": 53.1,
        "edge": 5.7,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -5067,7 +5067,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -5086,7 +5086,7 @@
        "implied": 60.0,
        "edge": -2.7,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -5105,7 +5105,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -5124,7 +5124,7 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -5143,7 +5143,7 @@
        "implied": 53.1,
        "edge": 1.3,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -5162,7 +5162,7 @@
        "implied": 53.1,
        "edge": -2.5,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -5181,7 +5181,7 @@
        "implied": 53.1,
        "edge": -2.6,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -5200,7 +5200,7 @@
        "implied": 53.1,
        "edge": -4.8,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       },
       {
@@ -5219,7 +5219,7 @@
        "implied": 50.5,
        "edge": -2.8,
        "status": "Active",
-       "result": "pending",
+       "result": "void",
        "actual": null
       }
      ]
@@ -5267,35 +5267,54 @@
        "market": "rec_yds",
        "line": 12.5,
        "label": "리시빙 12.5야드 이상",
-       "prob": 57.4,
-       "odds": -114.0,
-       "implied": 53.3,
-       "edge": 4.1,
+       "prob": 57.5,
+       "odds": -113.0,
+       "implied": 53.1,
+       "edge": 4.4,
        "status": "Active",
        "result": "pending",
        "actual": null
       },
       {
        "rank": 3,
-       "player_id": "00-0034960",
-       "name": "Jakobi Meyers",
-       "pos": "WR",
+       "player_id": "00-0036971",
+       "name": "Trevor Lawrence",
+       "pos": "QB",
        "team": "JAX",
        "opp": "PIT",
        "game_id": "2026_14_PIT_JAX",
-       "market": "rec_yds",
-       "line": 52.5,
-       "label": "리시빙 52.5야드 이상",
-       "prob": 54.0,
-       "odds": -114.0,
-       "implied": 53.3,
-       "edge": 0.8,
-       "status": "Active",
+       "market": "pass_yds",
+       "line": 199.5,
+       "label": "패싱 200야드 이상",
+       "prob": 56.5,
+       "odds": null,
+       "implied": null,
+       "edge": null,
+       "status": "",
        "result": "pending",
        "actual": null
       },
       {
        "rank": 4,
+       "player_id": "00-0037228",
+       "name": "Jaylen Warren",
+       "pos": "RB",
+       "team": "PIT",
+       "opp": "JAX",
+       "game_id": "2026_14_PIT_JAX",
+       "market": "rush_yds",
+       "line": 54.5,
+       "label": "러싱 54.5야드 이상",
+       "prob": 54.1,
+       "odds": -113.0,
+       "implied": 53.1,
+       "edge": 1.0,
+       "status": "Active",
+       "result": "pending",
+       "actual": null
+      },
+      {
+       "rank": 5,
        "player_id": "00-0041503",
        "name": "Nate Boerkircher",
        "pos": "TE",
@@ -5305,16 +5324,16 @@
        "market": "rec_yds",
        "line": 9.5,
        "label": "리시빙 9.5야드 이상",
-       "prob": 53.2,
-       "odds": -114.0,
-       "implied": 53.3,
-       "edge": -0.0,
+       "prob": 53.6,
+       "odds": -113.0,
+       "implied": 53.1,
+       "edge": 0.6,
        "status": "Active",
        "result": "pending",
        "actual": null
       },
       {
-       "rank": 5,
+       "rank": 6,
        "player_id": "00-0041489",
        "name": "Germie Bernard",
        "pos": "WR",
@@ -5324,35 +5343,35 @@
        "market": "rec_yds",
        "line": 19.5,
        "label": "리시빙 19.5야드 이상",
-       "prob": 52.2,
-       "odds": -114.0,
-       "implied": 53.3,
-       "edge": -1.0,
-       "status": "Active",
-       "result": "pending",
-       "actual": null
-      },
-      {
-       "rank": 6,
-       "player_id": "00-0035640",
-       "name": "DK Metcalf",
-       "pos": "WR",
-       "team": "PIT",
-       "opp": "JAX",
-       "game_id": "2026_14_PIT_JAX",
-       "market": "rec_yds",
-       "line": 41.5,
-       "label": "리시빙 41.5야드 이상",
-       "prob": 50.9,
-       "odds": -114.0,
-       "implied": 53.3,
-       "edge": -2.4,
+       "prob": 51.8,
+       "odds": -113.0,
+       "implied": 53.1,
+       "edge": -1.2,
        "status": "Active",
        "result": "pending",
        "actual": null
       },
       {
        "rank": 7,
+       "player_id": "00-0034960",
+       "name": "Jakobi Meyers",
+       "pos": "WR",
+       "team": "JAX",
+       "opp": "PIT",
+       "game_id": "2026_14_PIT_JAX",
+       "market": "rec_yds",
+       "line": 53.5,
+       "label": "리시빙 53.5야드 이상",
+       "prob": 51.2,
+       "odds": -113.0,
+       "implied": 53.1,
+       "edge": -1.8,
+       "status": "Active",
+       "result": "pending",
+       "actual": null
+      },
+      {
+       "rank": 8,
        "player_id": "00-0038558",
        "name": "Darnell Washington",
        "pos": "TE",
@@ -5362,54 +5381,16 @@
        "market": "rec_yds",
        "line": 12.5,
        "label": "리시빙 12.5야드 이상",
-       "prob": 50.7,
-       "odds": -114.0,
-       "implied": 53.3,
-       "edge": -2.6,
+       "prob": 50.4,
+       "odds": -113.0,
+       "implied": 53.1,
+       "edge": -2.7,
        "status": "Active",
-       "result": "pending",
-       "actual": null
-      },
-      {
-       "rank": 8,
-       "player_id": "00-0036971",
-       "name": "Trevor Lawrence",
-       "pos": "QB",
-       "team": "JAX",
-       "opp": "PIT",
-       "game_id": "2026_14_PIT_JAX",
-       "market": "rush_yds",
-       "line": 9.5,
-       "label": "러싱 9.5야드 이상",
-       "prob": 49.2,
-       "odds": -114.0,
-       "implied": 53.3,
-       "edge": -4.1,
-       "status": "",
        "result": "pending",
        "actual": null
       },
       {
        "rank": 9,
-       "player_id": "00-0037228",
-       "name": "Jaylen Warren",
-       "pos": "RB",
-       "team": "PIT",
-       "opp": "JAX",
-       "game_id": "2026_14_PIT_JAX",
-       "market": "rush_yds",
-       "line": 57.5,
-       "label": "러싱 57.5야드 이상",
-       "prob": 49.2,
-       "odds": -114.0,
-       "implied": 53.3,
-       "edge": -4.1,
-       "status": "Active",
-       "result": "pending",
-       "actual": null
-      },
-      {
-       "rank": 10,
        "player_id": "00-0039893",
        "name": "Brian Thomas Jr.",
        "pos": "WR",
@@ -5419,16 +5400,54 @@
        "market": "rec_yds",
        "line": 15.5,
        "label": "리시빙 15.5야드 이상",
-       "prob": 49.2,
-       "odds": -114.0,
-       "implied": 53.3,
-       "edge": -4.1,
+       "prob": 49.6,
+       "odds": -113.0,
+       "implied": 53.1,
+       "edge": -3.5,
        "status": "Active",
        "result": "pending",
        "actual": null
       },
       {
+       "rank": 10,
+       "player_id": "00-0036971",
+       "name": "Trevor Lawrence",
+       "pos": "QB",
+       "team": "JAX",
+       "opp": "PIT",
+       "game_id": "2026_14_PIT_JAX",
+       "market": "rush_yds",
+       "line": 9.5,
+       "label": "러싱 9.5야드 이상",
+       "prob": 49.0,
+       "odds": -113.0,
+       "implied": 53.1,
+       "edge": -4.1,
+       "status": "",
+       "result": "pending",
+       "actual": null
+      },
+      {
        "rank": 11,
+       "player_id": "00-0035640",
+       "name": "DK Metcalf",
+       "pos": "WR",
+       "team": "PIT",
+       "opp": "JAX",
+       "game_id": "2026_14_PIT_JAX",
+       "market": "rec_yds",
+       "line": 41.5,
+       "label": "리시빙 41.5야드 이상",
+       "prob": 48.6,
+       "odds": -113.0,
+       "implied": 53.1,
+       "edge": -4.4,
+       "status": "Active",
+       "result": "pending",
+       "actual": null
+      },
+      {
+       "rank": 12,
        "player_id": "00-0036894",
        "name": "Pat Freiermuth",
        "pos": "TE",
@@ -5438,29 +5457,10 @@
        "market": "rec_yds",
        "line": 20.5,
        "label": "리시빙 20.5야드 이상",
-       "prob": 46.9,
-       "odds": -114.0,
-       "implied": 53.3,
-       "edge": -6.4,
-       "status": "Active",
-       "result": "pending",
-       "actual": null
-      },
-      {
-       "rank": 12,
-       "player_id": "00-0041100",
-       "name": "Josh Cameron",
-       "pos": "WR",
-       "team": "JAX",
-       "opp": "PIT",
-       "game_id": "2026_14_PIT_JAX",
-       "market": "rec_yds",
-       "line": 35.5,
-       "label": "리시빙 35.5야드 이상",
-       "prob": 43.3,
-       "odds": -114.0,
-       "implied": 53.3,
-       "edge": -9.9,
+       "prob": 47.0,
+       "odds": -113.0,
+       "implied": 53.1,
+       "edge": -6.0,
        "status": "Active",
        "result": "pending",
        "actual": null
@@ -5476,10 +5476,10 @@
        "market": "rush_yds",
        "line": 4.5,
        "label": "러싱 4.5야드 이상",
-       "prob": 41.6,
-       "odds": -114.0,
-       "implied": 53.3,
-       "edge": -11.6,
+       "prob": 44.2,
+       "odds": -113.0,
+       "implied": 53.1,
+       "edge": -8.8,
        "status": "Active",
        "result": "pending",
        "actual": null
@@ -5492,33 +5492,33 @@
        "team": "PIT",
        "opp": "JAX",
        "game_id": "2026_14_PIT_JAX",
-       "market": "rec_yds",
-       "line": 7.5,
-       "label": "리시빙 7.5야드 이상",
-       "prob": 41.3,
-       "odds": -114.0,
-       "implied": 53.3,
-       "edge": -12.0,
+       "market": "rush_yds",
+       "line": 30.5,
+       "label": "러싱 30.5야드 이상",
+       "prob": 43.4,
+       "odds": -113.0,
+       "implied": 53.1,
+       "edge": -9.7,
        "status": "Questionable",
        "result": "pending",
        "actual": null
       },
       {
        "rank": 15,
-       "player_id": "00-0040719",
-       "name": "Bhayshul Tuten",
-       "pos": "RB",
+       "player_id": "00-0038935",
+       "name": "Brenton Strange",
+       "pos": "TE",
        "team": "JAX",
        "opp": "PIT",
        "game_id": "2026_14_PIT_JAX",
-       "market": "td",
-       "line": null,
-       "label": "애니타임 터치다운",
-       "prob": 39.9,
-       "odds": null,
-       "implied": null,
-       "edge": null,
-       "status": "Questionable",
+       "market": "rec_yds",
+       "line": 33.5,
+       "label": "리시빙 33.5야드 이상",
+       "prob": 42.5,
+       "odds": -113.0,
+       "implied": 53.1,
+       "edge": -10.6,
+       "status": "Active",
        "result": "pending",
        "actual": null
       }
@@ -5526,12 +5526,12 @@
     }
    },
    "games_summary": {
-    "graded": 14,
-    "hits": 7,
-    "rate": 50.0,
-    "avg_prob": 55.0,
-    "void": 1,
-    "pending": 210
+    "graded": 185,
+    "hits": 111,
+    "rate": 60.0,
+    "avg_prob": 55.6,
+    "void": 25,
+    "pending": 15
    }
   },
   {
