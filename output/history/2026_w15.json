@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "updated_at": "2026-12-19 19:15 ET",
+ "updated_at": "2026-12-20 14:01 ET",
  "games": {
   "2026_15_SF_LAC": {
    "away": "SF",
@@ -2865,7 +2865,7 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 2,
@@ -2882,7 +2882,7 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 3,
@@ -2899,24 +2899,24 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 4,
-     "player_id": "00-0037744",
-     "name": "Trey McBride",
-     "pos": "TE",
-     "team": "ARI",
-     "opp": "NYJ",
+     "player_id": "00-0039794",
+     "name": "Braelon Allen",
+     "pos": "RB",
+     "team": "NYJ",
+     "opp": "ARI",
      "game_id": "2026_15_NYJ_ARI",
-     "market": "rec_yds",
-     "line": 39.5,
-     "label": "리시빙 40야드 이상",
-     "prob": 65.4,
+     "market": "rush_yds",
+     "line": 49.5,
+     "label": "러싱 50야드 이상",
+     "prob": 60.8,
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 5,
@@ -2929,28 +2929,28 @@
      "market": "rush_yds",
      "line": 39.5,
      "label": "러싱 40야드 이상",
-     "prob": 59.8,
+     "prob": 59.5,
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 6,
-     "player_id": "00-0039794",
-     "name": "Braelon Allen",
-     "pos": "RB",
-     "team": "NYJ",
-     "opp": "ARI",
+     "player_id": "00-0037744",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "team": "ARI",
+     "opp": "NYJ",
      "game_id": "2026_15_NYJ_ARI",
-     "market": "rush_yds",
-     "line": 49.5,
-     "label": "러싱 50야드 이상",
-     "prob": 59.6,
+     "market": "rec_yds",
+     "line": 39.5,
+     "label": "리시빙 40야드 이상",
+     "prob": 64.4,
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 7,
@@ -2963,11 +2963,11 @@
      "market": "receptions",
      "line": 4.5,
      "label": "리셉션 5개 이상",
-     "prob": 64.1,
+     "prob": 64.0,
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 8,
@@ -2980,14 +2980,31 @@
      "market": "rush_yds",
      "line": 49.5,
      "label": "러싱 50야드 이상",
-     "prob": 61.9,
+     "prob": 62.4,
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 9,
+     "player_id": "00-0041511",
+     "name": "Omar Cooper Jr.",
+     "pos": "WR",
+     "team": "NYJ",
+     "opp": "ARI",
+     "game_id": "2026_15_NYJ_ARI",
+     "market": "rec_yds",
+     "line": 39.5,
+     "label": "리시빙 40야드 이상",
+     "prob": 56.6,
+     "odds": null,
+     "implied": null,
+     "edge": null,
+     "status": ""
+    },
+    {
+     "rank": 10,
      "player_id": "00-0039890",
      "name": "Adonai Mitchell",
      "pos": "WR",
@@ -3001,24 +3018,7 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
-    },
-    {
-     "rank": 10,
-     "player_id": "00-0041511",
-     "name": "Omar Cooper Jr.",
-     "pos": "WR",
-     "team": "NYJ",
-     "opp": "ARI",
-     "game_id": "2026_15_NYJ_ARI",
-     "market": "rec_yds",
-     "line": 39.5,
-     "label": "리시빙 40야드 이상",
-     "prob": 56.0,
-     "odds": null,
-     "implied": null,
-     "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 11,
@@ -3031,11 +3031,11 @@
      "market": "rec_yds",
      "line": 49.5,
      "label": "리시빙 50야드 이상",
-     "prob": 55.7,
+     "prob": 56.0,
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 12,
@@ -3052,7 +3052,7 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 13,
@@ -3065,11 +3065,11 @@
      "market": "rec_yds",
      "line": 49.5,
      "label": "리시빙 50야드 이상",
-     "prob": 59.5,
+     "prob": 59.6,
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 14,
@@ -3086,7 +3086,7 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 15,
@@ -3103,7 +3103,7 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     }
    ],
    "best15_edge": []
@@ -3128,7 +3128,7 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 2,
@@ -3145,7 +3145,7 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 3,
@@ -3162,7 +3162,7 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 4,
@@ -3179,7 +3179,7 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 5,
@@ -3196,7 +3196,7 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 6,
@@ -3213,7 +3213,7 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 7,
@@ -3230,7 +3230,7 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 8,
@@ -3247,7 +3247,7 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 9,
@@ -3264,7 +3264,7 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 10,
@@ -3281,7 +3281,7 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 11,
@@ -3298,7 +3298,7 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 12,
@@ -3315,7 +3315,7 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 13,
@@ -3332,7 +3332,7 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 14,
@@ -3349,7 +3349,7 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 15,
@@ -3366,7 +3366,7 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     }
    ],
    "best15_edge": []
@@ -3378,6 +3378,40 @@
    "best15_prob": [
     {
      "rank": 1,
+     "player_id": "00-0039338",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "team": "LV",
+     "opp": "DEN",
+     "game_id": "2026_15_DEN_LV",
+     "market": "receptions",
+     "line": 2.5,
+     "label": "리셉션 3개 이상",
+     "prob": 71.3,
+     "odds": null,
+     "implied": null,
+     "edge": null,
+     "status": "제한 훈련"
+    },
+    {
+     "rank": 2,
+     "player_id": "00-0040730",
+     "name": "RJ Harvey",
+     "pos": "RB",
+     "team": "DEN",
+     "opp": "LV",
+     "game_id": "2026_15_DEN_LV",
+     "market": "rec_yds",
+     "line": 19.5,
+     "label": "리시빙 20야드 이상",
+     "prob": 68.1,
+     "odds": null,
+     "implied": null,
+     "edge": null,
+     "status": ""
+    },
+    {
+     "rank": 3,
      "player_id": "00-0039066",
      "name": "Michael Mayer",
      "pos": "TE",
@@ -3391,10 +3425,10 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
-     "rank": 2,
+     "rank": 4,
      "player_id": "00-0040730",
      "name": "RJ Harvey",
      "pos": "RB",
@@ -3408,27 +3442,10 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
-     "rank": 3,
-     "player_id": "00-0039732",
-     "name": "Bo Nix",
-     "pos": "QB",
-     "team": "DEN",
-     "opp": "LV",
-     "game_id": "2026_15_DEN_LV",
-     "market": "pass_yds",
-     "line": 249.5,
-     "label": "패싱 250야드 이상",
-     "prob": 62.4,
-     "odds": null,
-     "implied": null,
-     "edge": null,
-     "status": "Active"
-    },
-    {
-     "rank": 4,
+     "rank": 5,
      "player_id": "00-0040122",
      "name": "Ashton Jeanty",
      "pos": "RB",
@@ -3442,10 +3459,27 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
-     "rank": 5,
+     "rank": 6,
+     "player_id": "00-0039732",
+     "name": "Bo Nix",
+     "pos": "QB",
+     "team": "DEN",
+     "opp": "LV",
+     "game_id": "2026_15_DEN_LV",
+     "market": "pass_yds",
+     "line": 249.5,
+     "label": "패싱 250야드 이상",
+     "prob": 61.1,
+     "odds": null,
+     "implied": null,
+     "edge": null,
+     "status": ""
+    },
+    {
+     "rank": 7,
      "player_id": "00-0039338",
      "name": "Brock Bowers",
      "pos": "TE",
@@ -3455,31 +3489,14 @@
      "market": "rec_yds",
      "line": 39.5,
      "label": "리시빙 40야드 이상",
-     "prob": 59.1,
-     "odds": null,
-     "implied": null,
-     "edge": null,
-     "status": "Active"
-    },
-    {
-     "rank": 6,
-     "player_id": "00-0039338",
-     "name": "Brock Bowers",
-     "pos": "TE",
-     "team": "LV",
-     "opp": "DEN",
-     "game_id": "2026_15_DEN_LV",
-     "market": "receptions",
-     "line": 3.5,
-     "label": "리셉션 4개 이상",
      "prob": 58.5,
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": "제한 훈련"
     },
     {
-     "rank": 7,
+     "rank": 8,
      "player_id": "00-0040122",
      "name": "Ashton Jeanty",
      "pos": "RB",
@@ -3489,14 +3506,14 @@
      "market": "rec_yds",
      "line": 29.5,
      "label": "리시빙 30야드 이상",
-     "prob": 58.2,
+     "prob": 57.9,
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
-     "rank": 8,
+     "rank": 9,
      "player_id": "00-0040122",
      "name": "Ashton Jeanty",
      "pos": "RB",
@@ -3510,44 +3527,10 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
-    },
-    {
-     "rank": 9,
-     "player_id": "00-0041496",
-     "name": "Jonah Coleman",
-     "pos": "RB",
-     "team": "DEN",
-     "opp": "LV",
-     "game_id": "2026_15_DEN_LV",
-     "market": "rush_yds",
-     "line": 59.5,
-     "label": "러싱 60야드 이상",
-     "prob": 57.5,
-     "odds": null,
-     "implied": null,
-     "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 10,
-     "player_id": "00-0039066",
-     "name": "Michael Mayer",
-     "pos": "TE",
-     "team": "LV",
-     "opp": "DEN",
-     "game_id": "2026_15_DEN_LV",
-     "market": "rec_yds",
-     "line": 29.5,
-     "label": "리시빙 30야드 이상",
-     "prob": 56.5,
-     "odds": null,
-     "implied": null,
-     "edge": null,
-     "status": "Active"
-    },
-    {
-     "rank": 11,
      "player_id": "00-0040134",
      "name": "Pat Bryant",
      "pos": "WR",
@@ -3557,31 +3540,14 @@
      "market": "rec_yds",
      "line": 39.5,
      "label": "리시빙 40야드 이상",
-     "prob": 56.2,
+     "prob": 56.7,
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
-     "rank": 12,
-     "player_id": "00-0040730",
-     "name": "RJ Harvey",
-     "pos": "RB",
-     "team": "DEN",
-     "opp": "LV",
-     "game_id": "2026_15_DEN_LV",
-     "market": "rec_yds",
-     "line": 29.5,
-     "label": "리시빙 30야드 이상",
-     "prob": 56.1,
-     "odds": null,
-     "implied": null,
-     "edge": null,
-     "status": "Active"
-    },
-    {
-     "rank": 13,
+     "rank": 11,
      "player_id": "00-0041562",
      "name": "Fernando Mendoza",
      "pos": "QB",
@@ -3591,11 +3557,45 @@
      "market": "pass_yds",
      "line": 199.5,
      "label": "패싱 200야드 이상",
-     "prob": 56.1,
+     "prob": 56.5,
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
+    },
+    {
+     "rank": 12,
+     "player_id": "00-0039066",
+     "name": "Michael Mayer",
+     "pos": "TE",
+     "team": "LV",
+     "opp": "DEN",
+     "game_id": "2026_15_DEN_LV",
+     "market": "rec_yds",
+     "line": 29.5,
+     "label": "리시빙 30야드 이상",
+     "prob": 56.4,
+     "odds": null,
+     "implied": null,
+     "edge": null,
+     "status": ""
+    },
+    {
+     "rank": 13,
+     "player_id": "00-0041496",
+     "name": "Jonah Coleman",
+     "pos": "RB",
+     "team": "DEN",
+     "opp": "LV",
+     "game_id": "2026_15_DEN_LV",
+     "market": "rush_yds",
+     "line": 59.5,
+     "label": "러싱 60야드 이상",
+     "prob": 56.0,
+     "odds": null,
+     "implied": null,
+     "edge": null,
+     "status": ""
     },
     {
      "rank": 14,
@@ -3608,11 +3608,11 @@
      "market": "pass_tds",
      "line": 1.5,
      "label": "패싱 TD 2개 이상",
-     "prob": 56.1,
+     "prob": 55.5,
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 15,
@@ -3625,11 +3625,11 @@
      "market": "td",
      "line": null,
      "label": "애니타임 터치다운",
-     "prob": 52.6,
+     "prob": 47.9,
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     }
    ],
    "best15_edge": []
@@ -3654,7 +3654,7 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": "제한 훈련"
     },
     {
      "rank": 2,
@@ -3684,11 +3684,11 @@
      "market": "receptions",
      "line": 5.5,
      "label": "리셉션 6개 이상",
-     "prob": 59.6,
+     "prob": 59.7,
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": "제한 훈련"
     },
     {
      "rank": 4,
@@ -3709,6 +3709,23 @@
     },
     {
      "rank": 5,
+     "player_id": "00-0036322",
+     "name": "Justin Jefferson",
+     "pos": "WR",
+     "team": "MIN",
+     "opp": "DET",
+     "game_id": "2026_15_DET_MIN",
+     "market": "rec_yds",
+     "line": 69.5,
+     "label": "리시빙 70야드 이상",
+     "prob": 58.8,
+     "odds": null,
+     "implied": null,
+     "edge": null,
+     "status": "제한 훈련"
+    },
+    {
+     "rank": 6,
      "player_id": "00-0039065",
      "name": "Sam LaPorta",
      "pos": "TE",
@@ -3722,44 +3739,10 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
-    },
-    {
-     "rank": 6,
-     "player_id": "00-0036322",
-     "name": "Justin Jefferson",
-     "pos": "WR",
-     "team": "MIN",
-     "opp": "DET",
-     "game_id": "2026_15_DET_MIN",
-     "market": "rec_yds",
-     "line": 69.5,
-     "label": "리시빙 70야드 이상",
-     "prob": 58.6,
-     "odds": null,
-     "implied": null,
-     "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 7,
-     "player_id": "00-0036963",
-     "name": "Amon-Ra St. Brown",
-     "pos": "WR",
-     "team": "DET",
-     "opp": "MIN",
-     "game_id": "2026_15_DET_MIN",
-     "market": "receptions",
-     "line": 5.5,
-     "label": "리셉션 6개 이상",
-     "prob": 63.3,
-     "odds": null,
-     "implied": null,
-     "edge": null,
-     "status": "Active"
-    },
-    {
-     "rank": 8,
      "player_id": "00-0039139",
      "name": "Jahmyr Gibbs",
      "pos": "RB",
@@ -3769,14 +3752,65 @@
      "market": "rush_yds",
      "line": 69.5,
      "label": "러싱 70야드 이상",
-     "prob": 62.7,
+     "prob": 63.5,
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": "제한 훈련"
+    },
+    {
+     "rank": 8,
+     "player_id": "00-0036963",
+     "name": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "team": "DET",
+     "opp": "MIN",
+     "game_id": "2026_15_DET_MIN",
+     "market": "receptions",
+     "line": 5.5,
+     "label": "리셉션 6개 이상",
+     "prob": 63.1,
+     "odds": null,
+     "implied": null,
+     "edge": null,
+     "status": ""
     },
     {
      "rank": 9,
+     "player_id": "00-0033106",
+     "name": "Jared Goff",
+     "pos": "QB",
+     "team": "DET",
+     "opp": "MIN",
+     "game_id": "2026_15_DET_MIN",
+     "market": "pass_yds",
+     "line": 224.5,
+     "label": "패싱 225야드 이상",
+     "prob": 57.7,
+     "odds": null,
+     "implied": null,
+     "edge": null,
+     "status": ""
+    },
+    {
+     "rank": 10,
+     "player_id": "00-0029604",
+     "name": "Kirk Cousins",
+     "pos": "QB",
+     "team": "MIN",
+     "opp": "DET",
+     "game_id": "2026_15_DET_MIN",
+     "market": "pass_yds",
+     "line": 224.5,
+     "label": "패싱 225야드 이상",
+     "prob": 57.3,
+     "odds": null,
+     "implied": null,
+     "edge": null,
+     "status": ""
+    },
+    {
+     "rank": 11,
      "player_id": "00-0037240",
      "name": "Jameson Williams",
      "pos": "WR",
@@ -3790,10 +3824,10 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
-     "rank": 10,
+     "rank": 12,
      "player_id": "00-0039139",
      "name": "Jahmyr Gibbs",
      "pos": "RB",
@@ -3807,27 +3841,10 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": "제한 훈련"
     },
     {
-     "rank": 11,
-     "player_id": "00-0029604",
-     "name": "Kirk Cousins",
-     "pos": "QB",
-     "team": "MIN",
-     "opp": "DET",
-     "game_id": "2026_15_DET_MIN",
-     "market": "pass_yds",
-     "line": 224.5,
-     "label": "패싱 225야드 이상",
-     "prob": 56.1,
-     "odds": null,
-     "implied": null,
-     "edge": null,
-     "status": "Active"
-    },
-    {
-     "rank": 12,
+     "rank": 13,
      "player_id": "00-0029604",
      "name": "Kirk Cousins",
      "pos": "QB",
@@ -3841,24 +3858,7 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
-    },
-    {
-     "rank": 13,
-     "player_id": "00-0033106",
-     "name": "Jared Goff",
-     "pos": "QB",
-     "team": "DET",
-     "opp": "MIN",
-     "game_id": "2026_15_DET_MIN",
-     "market": "pass_yds",
-     "line": 224.5,
-     "label": "패싱 225야드 이상",
-     "prob": 55.0,
-     "odds": null,
-     "implied": null,
-     "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 14,
@@ -3871,11 +3871,11 @@
      "market": "rec_yds",
      "line": 49.5,
      "label": "리시빙 50야드 이상",
-     "prob": 59.6,
+     "prob": 59.0,
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 15,
@@ -3888,11 +3888,11 @@
      "market": "rec_yds",
      "line": 29.5,
      "label": "리시빙 30야드 이상",
-     "prob": 58.6,
+     "prob": 58.5,
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     }
    ],
    "best15_edge": []
@@ -3913,31 +3913,14 @@
      "market": "rec_yds",
      "line": 39.5,
      "label": "리시빙 40야드 이상",
-     "prob": 64.3,
+     "prob": 64.4,
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
      "rank": 2,
-     "player_id": "00-0036875",
-     "name": "Rhamondre Stevenson",
-     "pos": "RB",
-     "team": "NE",
-     "opp": "KC",
-     "game_id": "2026_15_NE_KC",
-     "market": "receptions",
-     "line": 2.5,
-     "label": "리셉션 3개 이상",
-     "prob": 63.7,
-     "odds": null,
-     "implied": null,
-     "edge": null,
-     "status": "Active"
-    },
-    {
-     "rank": 3,
      "player_id": "00-0030506",
      "name": "Travis Kelce",
      "pos": "TE",
@@ -3951,44 +3934,10 @@
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
-     "rank": 4,
-     "player_id": "00-0033873",
-     "name": "Patrick Mahomes",
-     "pos": "QB",
-     "team": "KC",
-     "opp": "NE",
-     "game_id": "2026_15_NE_KC",
-     "market": "pass_yds",
-     "line": 199.5,
-     "label": "패싱 200야드 이상",
-     "prob": 61.0,
-     "odds": null,
-     "implied": null,
-     "edge": null,
-     "status": "Active"
-    },
-    {
-     "rank": 5,
-     "player_id": "00-0038134",
-     "name": "Kenneth Walker III",
-     "pos": "RB",
-     "team": "KC",
-     "opp": "NE",
-     "game_id": "2026_15_NE_KC",
-     "market": "rush_yds",
-     "line": 59.5,
-     "label": "러싱 60야드 이상",
-     "prob": 60.6,
-     "odds": null,
-     "implied": null,
-     "edge": null,
-     "status": "Active"
-    },
-    {
-     "rank": 6,
+     "rank": 3,
      "player_id": "00-0036875",
      "name": "Rhamondre Stevenson",
      "pos": "RB",
@@ -3998,14 +3947,31 @@
      "market": "rush_yds",
      "line": 49.5,
      "label": "러싱 50야드 이상",
-     "prob": 60.5,
+     "prob": 60.4,
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
-     "rank": 7,
+     "rank": 4,
+     "player_id": "00-0038134",
+     "name": "Kenneth Walker III",
+     "pos": "RB",
+     "team": "KC",
+     "opp": "NE",
+     "game_id": "2026_15_NE_KC",
+     "market": "rush_yds",
+     "line": 59.5,
+     "label": "러싱 60야드 이상",
+     "prob": 58.1,
+     "odds": null,
+     "implied": null,
+     "edge": null,
+     "status": ""
+    },
+    {
+     "rank": 5,
      "player_id": "00-0038134",
      "name": "Kenneth Walker III",
      "pos": "RB",
@@ -4015,14 +3981,14 @@
      "market": "td",
      "line": null,
      "label": "애니타임 터치다운",
-     "prob": 48.0,
+     "prob": 45.2,
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
-     "rank": 8,
+     "rank": 6,
      "player_id": "00-0030506",
      "name": "Travis Kelce",
      "pos": "TE",
@@ -4032,31 +3998,14 @@
      "market": "td",
      "line": null,
      "label": "애니타임 터치다운",
-     "prob": 32.8,
+     "prob": 28.5,
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
-     "rank": 9,
-     "player_id": "00-0041013",
-     "name": "Emmett Johnson",
-     "pos": "RB",
-     "team": "KC",
-     "opp": "NE",
-     "game_id": "2026_15_NE_KC",
-     "market": "td",
-     "line": null,
-     "label": "애니타임 터치다운",
-     "prob": 26.2,
-     "odds": null,
-     "implied": null,
-     "edge": null,
-     "status": "Active"
-    },
-    {
-     "rank": 10,
+     "rank": 7,
      "player_id": "00-0036875",
      "name": "Rhamondre Stevenson",
      "pos": "RB",
@@ -4066,14 +4015,31 @@
      "market": "td",
      "line": null,
      "label": "애니타임 터치다운",
-     "prob": 25.7,
+     "prob": 26.3,
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
+     "status": ""
     },
     {
-     "rank": 11,
+     "rank": 8,
+     "player_id": "00-0041013",
+     "name": "Emmett Johnson",
+     "pos": "RB",
+     "team": "KC",
+     "opp": "NE",
+     "game_id": "2026_15_NE_KC",
+     "market": "td",
+     "line": null,
+     "label": "애니타임 터치다운",
+     "prob": 24.0,
+     "odds": null,
+     "implied": null,
+     "edge": null,
+     "status": ""
+    },
+    {
+     "rank": 9,
      "player_id": "00-0039067",
      "name": "Rashee Rice",
      "pos": "WR",
@@ -4083,28 +4049,11 @@
      "market": "td",
      "line": null,
      "label": "애니타임 터치다운",
-     "prob": 23.3,
+     "prob": 20.8,
      "odds": null,
      "implied": null,
      "edge": null,
-     "status": "Active"
-    },
-    {
-     "rank": 12,
-     "player_id": "00-0038997",
-     "name": "Josh Downs",
-     "pos": "WR",
-     "team": "KC",
-     "opp": "NE",
-     "game_id": "2026_15_NE_KC",
-     "market": "td",
-     "line": null,
-     "label": "애니타임 터치다운",
-     "prob": 21.8,
-     "odds": null,
-     "implied": null,
-     "edge": null,
-     "status": "Active"
+     "status": ""
     }
    ],
    "best15_edge": []
@@ -4131,6 +4080,23 @@
    },
    {
     "rank": 2,
+    "player_id": "00-0039338",
+    "name": "Brock Bowers",
+    "pos": "TE",
+    "team": "LV",
+    "opp": "DEN",
+    "game_id": "2026_15_DEN_LV",
+    "market": "receptions",
+    "line": 2.5,
+    "label": "리셉션 3개 이상",
+    "prob": 71.3,
+    "odds": null,
+    "implied": null,
+    "edge": null,
+    "status": "제한 훈련"
+   },
+   {
+    "rank": 3,
     "player_id": "00-0040667",
     "name": "Matthew Golden",
     "pos": "WR",
@@ -4147,7 +4113,24 @@
     "status": ""
    },
    {
-    "rank": 3,
+    "rank": 4,
+    "player_id": "00-0040730",
+    "name": "RJ Harvey",
+    "pos": "RB",
+    "team": "DEN",
+    "opp": "LV",
+    "game_id": "2026_15_DEN_LV",
+    "market": "rec_yds",
+    "line": 19.5,
+    "label": "리시빙 20야드 이상",
+    "prob": 68.1,
+    "odds": null,
+    "implied": null,
+    "edge": null,
+    "status": ""
+   },
+   {
+    "rank": 5,
     "player_id": "00-0033280",
     "name": "Christian McCaffrey",
     "pos": "RB",
@@ -4164,7 +4147,7 @@
     "status": ""
    },
    {
-    "rank": 4,
+    "rank": 6,
     "player_id": "00-0040124",
     "name": "Tetairoa McMillan",
     "pos": "WR",
@@ -4181,7 +4164,7 @@
     "status": "Active"
    },
    {
-    "rank": 5,
+    "rank": 7,
     "player_id": "00-0037834",
     "name": "Brock Purdy",
     "pos": "QB",
@@ -4198,7 +4181,7 @@
     "status": ""
    },
    {
-    "rank": 6,
+    "rank": 8,
     "player_id": "00-0037740",
     "name": "Garrett Wilson",
     "pos": "WR",
@@ -4212,10 +4195,10 @@
     "odds": null,
     "implied": null,
     "edge": null,
-    "status": "Active"
+    "status": ""
    },
    {
-    "rank": 7,
+    "rank": 9,
     "player_id": "00-0038543",
     "name": "Jaxon Smith-Njigba",
     "pos": "WR",
@@ -4232,7 +4215,7 @@
     "status": "Active"
    },
    {
-    "rank": 8,
+    "rank": 10,
     "player_id": "00-0039491",
     "name": "Jalen Coker",
     "pos": "WR",
@@ -4249,7 +4232,7 @@
     "status": "Active"
    },
    {
-    "rank": 9,
+    "rank": 11,
     "player_id": "00-0036997",
     "name": "Javonte Williams",
     "pos": "RB",
@@ -4263,10 +4246,10 @@
     "odds": null,
     "implied": null,
     "edge": null,
-    "status": "Active"
+    "status": ""
    },
    {
-    "rank": 10,
+    "rank": 12,
     "player_id": "00-0037247",
     "name": "George Pickens",
     "pos": "WR",
@@ -4280,10 +4263,10 @@
     "odds": null,
     "implied": null,
     "edge": null,
-    "status": "Active"
+    "status": ""
    },
    {
-    "rank": 11,
+    "rank": 13,
     "player_id": "00-0040719",
     "name": "Bhayshul Tuten",
     "pos": "RB",
@@ -4300,7 +4283,7 @@
     "status": "Active"
    },
    {
-    "rank": 12,
+    "rank": 14,
     "player_id": "00-0034960",
     "name": "Jakobi Meyers",
     "pos": "WR",
@@ -4317,7 +4300,7 @@
     "status": "Active"
    },
    {
-    "rank": 13,
+    "rank": 15,
     "player_id": "00-0037239",
     "name": "Chris Olave",
     "pos": "WR",
@@ -4328,40 +4311,6 @@
     "line": 4.5,
     "label": "리셉션 5개 이상",
     "prob": 64.9,
-    "odds": null,
-    "implied": null,
-    "edge": null,
-    "status": "Active"
-   },
-   {
-    "rank": 14,
-    "player_id": "00-0034857",
-    "name": "Josh Allen",
-    "pos": "QB",
-    "team": "BUF",
-    "opp": "CHI",
-    "game_id": "2026_15_CHI_BUF",
-    "market": "rush_yds",
-    "line": 19.5,
-    "label": "러싱 20야드 이상",
-    "prob": 64.9,
-    "odds": null,
-    "implied": null,
-    "edge": null,
-    "status": "Active"
-   },
-   {
-    "rank": 15,
-    "player_id": "00-0040663",
-    "name": "Harold Fannin Jr.",
-    "pos": "TE",
-    "team": "CLE",
-    "opp": "NYG",
-    "game_id": "2026_15_CLE_NYG",
-    "market": "rec_yds",
-    "line": 39.5,
-    "label": "리시빙 40야드 이상",
-    "prob": 64.8,
     "odds": null,
     "implied": null,
     "edge": null,
@@ -4435,7 +4384,7 @@
     "odds": null,
     "implied": null,
     "edge": null,
-    "status": "Active"
+    "status": ""
    },
    {
     "rank": 5,
@@ -4452,7 +4401,7 @@
     "odds": null,
     "implied": null,
     "edge": null,
-    "status": "Active"
+    "status": ""
    },
    {
     "rank": 6,
@@ -4524,20 +4473,20 @@
    },
    {
     "rank": 10,
-    "player_id": "00-0041496",
-    "name": "Jonah Coleman",
+    "player_id": "00-0039139",
+    "name": "Jahmyr Gibbs",
     "pos": "RB",
-    "team": "DEN",
-    "opp": "LV",
-    "game_id": "2026_15_DEN_LV",
+    "team": "DET",
+    "opp": "MIN",
+    "game_id": "2026_15_DET_MIN",
     "market": "td",
     "line": null,
     "label": "애니타임 터치다운",
-    "prob": 52.6,
+    "prob": 53.1,
     "odds": null,
     "implied": null,
     "edge": null,
-    "status": "Active"
+    "status": "제한 훈련"
    },
    {
     "rank": 11,
@@ -4592,20 +4541,20 @@
    },
    {
     "rank": 14,
-    "player_id": "00-0038134",
-    "name": "Kenneth Walker III",
+    "player_id": "00-0041496",
+    "name": "Jonah Coleman",
     "pos": "RB",
-    "team": "KC",
-    "opp": "NE",
-    "game_id": "2026_15_NE_KC",
+    "team": "DEN",
+    "opp": "LV",
+    "game_id": "2026_15_DEN_LV",
     "market": "td",
     "line": null,
     "label": "애니타임 터치다운",
-    "prob": 48.0,
+    "prob": 47.9,
     "odds": null,
     "implied": null,
     "edge": null,
-    "status": "Active"
+    "status": ""
    },
    {
     "rank": 15,
