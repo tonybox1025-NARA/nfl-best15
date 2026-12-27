@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-26 20:06 ET",
+ "updated_at": "2026-12-27 14:24 ET",
  "overall_best15": {
-  "graded": 92,
-  "hits": 68,
-  "rate": 73.9,
-  "avg_prob": 66.3,
-  "void": 5,
+  "graded": 93,
+  "hits": 69,
+  "rate": 74.2,
+  "avg_prob": 66.4,
+  "void": 4,
   "pending": 8
  },
  "td_top15": {
-  "graded": 91,
-  "hits": 56,
-  "rate": 61.5,
+  "graded": 93,
+  "hits": 58,
+  "rate": 62.4,
   "avg_prob": 52.7,
-  "void": 5,
+  "void": 3,
   "pending": 9
  },
  "edge_list": {
@@ -25,49 +25,49 @@
   "pending": 0
  },
  "game_best15": {
-  "graded": 1266,
-  "hits": 698,
+  "graded": 1294,
+  "hits": 713,
   "rate": 55.1,
-  "avg_prob": 55.1,
-  "void": 47,
-  "pending": 165
+  "avg_prob": 55.2,
+  "void": 34,
+  "pending": 150
  },
  "calibration": [
   {
    "label": "0–40%",
-   "n": 151,
+   "n": 152,
    "pred": 30.7,
-   "actual": 33.1
+   "actual": 32.9
   },
   {
    "label": "40–50%",
-   "n": 141,
+   "n": 142,
    "pred": 46.0,
-   "actual": 53.9
+   "actual": 54.2
   },
   {
    "label": "50–55%",
-   "n": 128,
+   "n": 129,
    "pred": 52.6,
-   "actual": 57.0
+   "actual": 57.4
   },
   {
    "label": "55–60%",
-   "n": 355,
+   "n": 366,
    "pred": 57.6,
-   "actual": 55.5
+   "actual": 55.7
   },
   {
    "label": "60–65%",
-   "n": 422,
+   "n": 434,
    "pred": 62.3,
-   "actual": 59.0
+   "actual": 58.5
   },
   {
    "label": "65–70%",
-   "n": 93,
+   "n": 95,
    "pred": 66.9,
-   "actual": 69.9
+   "actual": 69.5
   },
   {
    "label": "70–100%",
@@ -78,50 +78,50 @@
  ],
  "by_market": {
   "pass_tds": {
-   "graded": 63,
-   "hits": 39,
-   "rate": 61.9,
+   "graded": 65,
+   "hits": 40,
+   "rate": 61.5,
    "avg_prob": 58.6,
    "void": 0,
    "pending": 0
   },
   "pass_yds": {
-   "graded": 107,
-   "hits": 65,
-   "rate": 60.7,
+   "graded": 109,
+   "hits": 66,
+   "rate": 60.6,
    "avg_prob": 59.4,
    "void": 0,
    "pending": 0
   },
   "rec_yds": {
-   "graded": 367,
-   "hits": 218,
-   "rate": 59.4,
+   "graded": 375,
+   "hits": 221,
+   "rate": 58.9,
    "avg_prob": 56.4,
    "void": 0,
    "pending": 0
   },
   "receptions": {
-   "graded": 315,
-   "hits": 180,
-   "rate": 57.1,
+   "graded": 325,
+   "hits": 185,
+   "rate": 56.9,
    "avg_prob": 62.8,
    "void": 0,
    "pending": 0
   },
   "rush_yds": {
-   "graded": 177,
-   "hits": 95,
-   "rate": 53.7,
-   "avg_prob": 57.0,
+   "graded": 180,
+   "hits": 98,
+   "rate": 54.4,
+   "avg_prob": 57.1,
    "void": 0,
    "pending": 0
   },
   "td": {
-   "graded": 264,
-   "hits": 115,
-   "rate": 43.6,
-   "avg_prob": 39.3,
+   "graded": 267,
+   "hits": 117,
+   "rate": 43.8,
+   "avg_prob": 39.4,
    "void": 0,
    "pending": 0
   }
@@ -133,11 +133,11 @@
    "lists": {
     "prob": {
      "summary": {
-      "graded": 6,
-      "hits": 4,
-      "rate": 66.7,
-      "avg_prob": 67.0,
-      "void": 1,
+      "graded": 7,
+      "hits": 5,
+      "rate": 71.4,
+      "avg_prob": 67.2,
+      "void": 0,
       "pending": 8
      },
      "picks": [
@@ -233,8 +233,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "void",
-       "actual": null
+       "result": "miss",
+       "actual": 1.0
       },
       {
        "rank": 6,
@@ -314,6 +314,25 @@
       },
       {
        "rank": 10,
+       "player_id": "00-0033077",
+       "name": "Dak Prescott",
+       "pos": "QB",
+       "team": "DAL",
+       "opp": "JAX",
+       "game_id": "2026_16_JAX_DAL",
+       "market": "pass_yds",
+       "line": 224.5,
+       "label": "패싱 225야드 이상",
+       "prob": 66.8,
+       "odds": null,
+       "implied": null,
+       "edge": null,
+       "status": "Active",
+       "result": "pending",
+       "actual": null
+      },
+      {
+       "rank": 11,
        "player_id": "00-0040676",
        "name": "Cam Ward",
        "pos": "QB",
@@ -332,7 +351,7 @@
        "actual": null
       },
       {
-       "rank": 11,
+       "rank": 12,
        "player_id": "00-0034857",
        "name": "Josh Allen",
        "pos": "QB",
@@ -351,7 +370,7 @@
        "actual": 25.0
       },
       {
-       "rank": 12,
+       "rank": 13,
        "player_id": "00-0035229",
        "name": "T.J. Hockenson",
        "pos": "TE",
@@ -366,11 +385,11 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 54.0
       },
       {
-       "rank": 13,
+       "rank": 14,
        "player_id": "00-0036358",
        "name": "CeeDee Lamb",
        "pos": "WR",
@@ -389,7 +408,7 @@
        "actual": null
       },
       {
-       "rank": 14,
+       "rank": 15,
        "player_id": "00-0032764",
        "name": "Derrick Henry",
        "pos": "RB",
@@ -406,35 +425,16 @@
        "status": "",
        "result": "pending",
        "actual": null
-      },
-      {
-       "rank": 15,
-       "player_id": "00-0040735",
-       "name": "Luther Burden III",
-       "pos": "WR",
-       "team": "CHI",
-       "opp": "GB",
-       "game_id": "2026_16_GB_CHI",
-       "market": "rec_yds",
-       "line": 39.5,
-       "label": "리시빙 40야드 이상",
-       "prob": 66.0,
-       "odds": null,
-       "implied": null,
-       "edge": null,
-       "status": "Active",
-       "result": "miss",
-       "actual": 22.0
       }
      ]
     },
     "td": {
      "summary": {
-      "graded": 4,
-      "hits": 1,
-      "rate": 25.0,
-      "avg_prob": 55.5,
-      "void": 2,
+      "graded": 6,
+      "hits": 3,
+      "rate": 50.0,
+      "avg_prob": 54.1,
+      "void": 0,
       "pending": 9
      },
      "picks": [
@@ -468,7 +468,7 @@
        "market": "td",
        "line": null,
        "label": "애니타임 터치다운",
-       "prob": 64.1,
+       "prob": 66.6,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -487,7 +487,7 @@
        "market": "td",
        "line": null,
        "label": "애니타임 터치다운",
-       "prob": 60.8,
+       "prob": 61.5,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -563,7 +563,7 @@
        "market": "td",
        "line": null,
        "label": "애니타임 터치다운",
-       "prob": 55.2,
+       "prob": 55.8,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -606,21 +606,21 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "void",
-       "actual": null
+       "result": "hit",
+       "actual": 1
       },
       {
        "rank": 10,
-       "player_id": "00-0040719",
-       "name": "Bhayshul Tuten",
+       "player_id": "00-0038134",
+       "name": "Kenneth Walker III",
        "pos": "RB",
-       "team": "JAX",
-       "opp": "DAL",
-       "game_id": "2026_16_JAX_DAL",
+       "team": "KC",
+       "opp": "SF",
+       "game_id": "2026_16_SF_KC",
        "market": "td",
        "line": null,
        "label": "애니타임 터치다운",
-       "prob": 51.1,
+       "prob": 51.5,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -639,7 +639,7 @@
        "market": "td",
        "line": null,
        "label": "애니타임 터치다운",
-       "prob": 50.0,
+       "prob": 50.3,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -649,6 +649,25 @@
       },
       {
        "rank": 12,
+       "player_id": "00-0040719",
+       "name": "Bhayshul Tuten",
+       "pos": "RB",
+       "team": "JAX",
+       "opp": "DAL",
+       "game_id": "2026_16_JAX_DAL",
+       "market": "td",
+       "line": null,
+       "label": "애니타임 터치다운",
+       "prob": 50.0,
+       "odds": null,
+       "implied": null,
+       "edge": null,
+       "status": "Active",
+       "result": "pending",
+       "actual": null
+      },
+      {
+       "rank": 13,
        "player_id": "00-0036410",
        "name": "Tee Higgins",
        "pos": "WR",
@@ -663,27 +682,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "void",
-       "actual": null
-      },
-      {
-       "rank": 13,
-       "player_id": "00-0038134",
-       "name": "Kenneth Walker III",
-       "pos": "RB",
-       "team": "KC",
-       "opp": "SF",
-       "game_id": "2026_16_SF_KC",
-       "market": "td",
-       "line": null,
-       "label": "애니타임 터치다운",
-       "prob": 49.0,
-       "odds": null,
-       "implied": null,
-       "edge": null,
-       "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 1
       },
       {
        "rank": 14,
@@ -1829,11 +1829,11 @@
      "home": "IND",
      "kickoff": "2026-12-26 16:30 ET",
      "summary": {
-      "graded": 0,
-      "hits": 0,
-      "rate": null,
-      "avg_prob": null,
-      "void": 15,
+      "graded": 13,
+      "hits": 7,
+      "rate": 53.8,
+      "avg_prob": 60.4,
+      "void": 2,
       "pending": 0
      },
      "picks": [
@@ -1853,8 +1853,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "void",
-       "actual": null
+       "result": "miss",
+       "actual": 1.0
       },
       {
        "rank": 2,
@@ -1872,8 +1872,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "void",
-       "actual": null
+       "result": "hit",
+       "actual": 83.0
       },
       {
        "rank": 3,
@@ -1891,8 +1891,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "void",
-       "actual": null
+       "result": "miss",
+       "actual": 5.0
       },
       {
        "rank": 4,
@@ -1910,8 +1910,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "void",
-       "actual": null
+       "result": "miss",
+       "actual": 1.0
       },
       {
        "rank": 5,
@@ -1967,8 +1967,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "void",
-       "actual": null
+       "result": "hit",
+       "actual": 62.0
       },
       {
        "rank": 8,
@@ -1986,8 +1986,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "void",
-       "actual": null
+       "result": "hit",
+       "actual": 7.0
       },
       {
        "rank": 9,
@@ -2005,8 +2005,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "void",
-       "actual": null
+       "result": "miss",
+       "actual": 117.0
       },
       {
        "rank": 10,
@@ -2024,8 +2024,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "void",
-       "actual": null
+       "result": "hit",
+       "actual": 4.0
       },
       {
        "rank": 11,
@@ -2043,8 +2043,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "void",
-       "actual": null
+       "result": "miss",
+       "actual": 30.0
       },
       {
        "rank": 12,
@@ -2062,8 +2062,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "void",
-       "actual": null
+       "result": "hit",
+       "actual": 83.0
       },
       {
        "rank": 13,
@@ -2081,8 +2081,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "void",
-       "actual": null
+       "result": "miss",
+       "actual": 3.0
       },
       {
        "rank": 14,
@@ -2100,8 +2100,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "void",
-       "actual": null
+       "result": "hit",
+       "actual": 1
       },
       {
        "rank": 15,
@@ -2119,8 +2119,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "void",
-       "actual": null
+       "result": "hit",
+       "actual": 1
       }
      ]
     },
@@ -2129,12 +2129,12 @@
      "home": "MIN",
      "kickoff": "2026-12-26 20:00 ET",
      "summary": {
-      "graded": 0,
-      "hits": 0,
-      "rate": null,
-      "avg_prob": null,
+      "graded": 15,
+      "hits": 8,
+      "rate": 53.3,
+      "avg_prob": 59.1,
       "void": 0,
-      "pending": 15
+      "pending": 0
      },
      "picks": [
       {
@@ -2153,8 +2153,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 54.0
       },
       {
        "rank": 2,
@@ -2172,8 +2172,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 6.0
       },
       {
        "rank": 3,
@@ -2191,8 +2191,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 24.0
       },
       {
        "rank": 4,
@@ -2210,8 +2210,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 59.0
       },
       {
        "rank": 5,
@@ -2229,8 +2229,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 6.0
       },
       {
        "rank": 6,
@@ -2248,8 +2248,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 231.0
       },
       {
        "rank": 7,
@@ -2267,8 +2267,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 5.0
       },
       {
        "rank": 8,
@@ -2286,8 +2286,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 2.0
       },
       {
        "rank": 9,
@@ -2305,8 +2305,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 1.0
       },
       {
        "rank": 10,
@@ -2324,8 +2324,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 7.0
       },
       {
        "rank": 11,
@@ -2343,8 +2343,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0.0
       },
       {
        "rank": 12,
@@ -2362,8 +2362,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 5.0
       },
       {
        "rank": 13,
@@ -2381,8 +2381,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 128.0
       },
       {
        "rank": 14,
@@ -2400,8 +2400,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "hit",
+       "actual": 103.0
       },
       {
        "rank": 15,
@@ -2419,8 +2419,8 @@
        "implied": null,
        "edge": null,
        "status": "Active",
-       "result": "pending",
-       "actual": null
+       "result": "miss",
+       "actual": 0
       }
      ]
     },
@@ -4305,7 +4305,7 @@
        "market": "rush_yds",
        "line": 69.5,
        "label": "러싱 70야드 이상",
-       "prob": 63.2,
+       "prob": 63.4,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -4334,6 +4334,25 @@
       },
       {
        "rank": 6,
+       "player_id": "00-0038563",
+       "name": "Tre Tucker",
+       "pos": "WR",
+       "team": "LV",
+       "opp": "TEN",
+       "game_id": "2026_16_TEN_LV",
+       "market": "rec_yds",
+       "line": 39.5,
+       "label": "리시빙 40야드 이상",
+       "prob": 62.0,
+       "odds": null,
+       "implied": null,
+       "edge": null,
+       "status": "Active",
+       "result": "pending",
+       "actual": null
+      },
+      {
+       "rank": 7,
        "player_id": "00-0040522",
        "name": "Xavier Restrepo",
        "pos": "WR",
@@ -4352,7 +4371,7 @@
        "actual": null
       },
       {
-       "rank": 7,
+       "rank": 8,
        "player_id": "00-0040584",
        "name": "Gunnar Helm",
        "pos": "TE",
@@ -4362,25 +4381,6 @@
        "market": "receptions",
        "line": 3.5,
        "label": "리셉션 4개 이상",
-       "prob": 61.6,
-       "odds": null,
-       "implied": null,
-       "edge": null,
-       "status": "Active",
-       "result": "pending",
-       "actual": null
-      },
-      {
-       "rank": 8,
-       "player_id": "00-0038563",
-       "name": "Tre Tucker",
-       "pos": "WR",
-       "team": "LV",
-       "opp": "TEN",
-       "game_id": "2026_16_TEN_LV",
-       "market": "rec_yds",
-       "line": 39.5,
-       "label": "리시빙 40야드 이상",
        "prob": 61.6,
        "odds": null,
        "implied": null,
@@ -4419,7 +4419,7 @@
        "market": "receptions",
        "line": 5.5,
        "label": "리셉션 6개 이상",
-       "prob": 60.4,
+       "prob": 60.5,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -4514,7 +4514,7 @@
        "market": "td",
        "line": null,
        "label": "애니타임 터치다운",
-       "prob": 55.2,
+       "prob": 55.8,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -4539,25 +4539,6 @@
      "picks": [
       {
        "rank": 1,
-       "player_id": "00-0038134",
-       "name": "Kenneth Walker III",
-       "pos": "RB",
-       "team": "KC",
-       "opp": "SF",
-       "game_id": "2026_16_SF_KC",
-       "market": "rush_yds",
-       "line": 49.5,
-       "label": "러싱 50야드 이상",
-       "prob": 66.0,
-       "odds": null,
-       "implied": null,
-       "edge": null,
-       "status": "Active",
-       "result": "pending",
-       "actual": null
-      },
-      {
-       "rank": 2,
        "player_id": "00-0030506",
        "name": "Travis Kelce",
        "pos": "TE",
@@ -4567,7 +4548,7 @@
        "market": "rec_yds",
        "line": 39.5,
        "label": "리시빙 40야드 이상",
-       "prob": 65.0,
+       "prob": 65.4,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -4576,7 +4557,7 @@
        "actual": null
       },
       {
-       "rank": 3,
+       "rank": 2,
        "player_id": "00-0037834",
        "name": "Brock Purdy",
        "pos": "QB",
@@ -4595,7 +4576,7 @@
        "actual": null
       },
       {
-       "rank": 4,
+       "rank": 3,
        "player_id": "00-0030506",
        "name": "Travis Kelce",
        "pos": "TE",
@@ -4605,11 +4586,30 @@
        "market": "receptions",
        "line": 3.5,
        "label": "리셉션 4개 이상",
-       "prob": 61.6,
+       "prob": 62.7,
        "odds": null,
        "implied": null,
        "edge": null,
        "status": "Active",
+       "result": "pending",
+       "actual": null
+      },
+      {
+       "rank": 4,
+       "player_id": "00-0033280",
+       "name": "Christian McCaffrey",
+       "pos": "RB",
+       "team": "SF",
+       "opp": "KC",
+       "game_id": "2026_16_SF_KC",
+       "market": "td",
+       "line": null,
+       "label": "애니타임 터치다운",
+       "prob": 66.6,
+       "odds": null,
+       "implied": null,
+       "edge": null,
+       "status": "",
        "result": "pending",
        "actual": null
       },
@@ -4624,7 +4624,7 @@
        "market": "receptions",
        "line": 4.5,
        "label": "리셉션 5개 이상",
-       "prob": 64.5,
+       "prob": 65.0,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -4634,6 +4634,25 @@
       },
       {
        "rank": 6,
+       "player_id": "00-0037834",
+       "name": "Brock Purdy",
+       "pos": "QB",
+       "team": "SF",
+       "opp": "KC",
+       "game_id": "2026_16_SF_KC",
+       "market": "pass_tds",
+       "line": 1.5,
+       "label": "패싱 TD 2개 이상",
+       "prob": 59.5,
+       "odds": null,
+       "implied": null,
+       "edge": null,
+       "status": "",
+       "result": "pending",
+       "actual": null
+      },
+      {
+       "rank": 7,
        "player_id": "00-0033873",
        "name": "Patrick Mahomes",
        "pos": "QB",
@@ -4643,7 +4662,7 @@
        "market": "pass_yds",
        "line": 224.5,
        "label": "패싱 225야드 이상",
-       "prob": 59.4,
+       "prob": 58.9,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -4652,17 +4671,17 @@
        "actual": null
       },
       {
-       "rank": 7,
+       "rank": 8,
        "player_id": "00-0033280",
        "name": "Christian McCaffrey",
        "pos": "RB",
        "team": "SF",
        "opp": "KC",
        "game_id": "2026_16_SF_KC",
-       "market": "td",
-       "line": null,
-       "label": "애니타임 터치다운",
-       "prob": 64.1,
+       "market": "rec_yds",
+       "line": 39.5,
+       "label": "리시빙 40야드 이상",
+       "prob": 61.8,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -4671,7 +4690,7 @@
        "actual": null
       },
       {
-       "rank": 8,
+       "rank": 9,
        "player_id": "00-0030279",
        "name": "Keenan Allen",
        "pos": "WR",
@@ -4690,55 +4709,36 @@
        "actual": null
       },
       {
-       "rank": 9,
-       "player_id": "00-0033280",
-       "name": "Christian McCaffrey",
+       "rank": 10,
+       "player_id": "00-0038134",
+       "name": "Kenneth Walker III",
        "pos": "RB",
-       "team": "SF",
-       "opp": "KC",
+       "team": "KC",
+       "opp": "SF",
        "game_id": "2026_16_SF_KC",
        "market": "rush_yds",
-       "line": 39.5,
-       "label": "러싱 40야드 이상",
-       "prob": 61.3,
+       "line": 59.5,
+       "label": "러싱 60야드 이상",
+       "prob": 56.3,
        "odds": null,
        "implied": null,
        "edge": null,
-       "status": "",
-       "result": "pending",
-       "actual": null
-      },
-      {
-       "rank": 10,
-       "player_id": "00-0037834",
-       "name": "Brock Purdy",
-       "pos": "QB",
-       "team": "SF",
-       "opp": "KC",
-       "game_id": "2026_16_SF_KC",
-       "market": "pass_tds",
-       "line": 1.5,
-       "label": "패싱 TD 2개 이상",
-       "prob": 56.1,
-       "odds": null,
-       "implied": null,
-       "edge": null,
-       "status": "",
+       "status": "Active",
        "result": "pending",
        "actual": null
       },
       {
        "rank": 11,
-       "player_id": "00-0033280",
-       "name": "Christian McCaffrey",
-       "pos": "RB",
+       "player_id": "00-0033288",
+       "name": "George Kittle",
+       "pos": "TE",
        "team": "SF",
        "opp": "KC",
        "game_id": "2026_16_SF_KC",
-       "market": "rec_yds",
-       "line": 39.5,
-       "label": "리시빙 40야드 이상",
-       "prob": 60.9,
+       "market": "receptions",
+       "line": 4.5,
+       "label": "리셉션 5개 이상",
+       "prob": 59.4,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -4754,10 +4754,10 @@
        "team": "SF",
        "opp": "KC",
        "game_id": "2026_16_SF_KC",
-       "market": "receptions",
-       "line": 4.5,
-       "label": "리셉션 5개 이상",
-       "prob": 59.2,
+       "market": "rec_yds",
+       "line": 49.5,
+       "label": "리시빙 50야드 이상",
+       "prob": 57.9,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -4767,16 +4767,16 @@
       },
       {
        "rank": 13,
-       "player_id": "00-0033288",
-       "name": "George Kittle",
-       "pos": "TE",
+       "player_id": "00-0033280",
+       "name": "Christian McCaffrey",
+       "pos": "RB",
        "team": "SF",
        "opp": "KC",
        "game_id": "2026_16_SF_KC",
-       "market": "rec_yds",
+       "market": "rush_yds",
        "line": 49.5,
-       "label": "리시빙 50야드 이상",
-       "prob": 57.6,
+       "label": "러싱 50야드 이상",
+       "prob": 56.7,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -4795,7 +4795,7 @@
        "market": "td",
        "line": null,
        "label": "애니타임 터치다운",
-       "prob": 49.0,
+       "prob": 51.5,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -4814,7 +4814,7 @@
        "market": "td",
        "line": null,
        "label": "애니타임 터치다운",
-       "prob": 44.3,
+       "prob": 45.8,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -4839,6 +4839,25 @@
      "picks": [
       {
        "rank": 1,
+       "player_id": "00-0033077",
+       "name": "Dak Prescott",
+       "pos": "QB",
+       "team": "DAL",
+       "opp": "JAX",
+       "game_id": "2026_16_JAX_DAL",
+       "market": "pass_yds",
+       "line": 224.5,
+       "label": "패싱 225야드 이상",
+       "prob": 66.8,
+       "odds": null,
+       "implied": null,
+       "edge": null,
+       "status": "Active",
+       "result": "pending",
+       "actual": null
+      },
+      {
+       "rank": 2,
        "player_id": "00-0036358",
        "name": "CeeDee Lamb",
        "pos": "WR",
@@ -4857,7 +4876,7 @@
        "actual": null
       },
       {
-       "rank": 2,
+       "rank": 3,
        "player_id": "00-0034960",
        "name": "Jakobi Meyers",
        "pos": "WR",
@@ -4867,26 +4886,7 @@
        "market": "receptions",
        "line": 3.5,
        "label": "리셉션 4개 이상",
-       "prob": 67.8,
-       "odds": null,
-       "implied": null,
-       "edge": null,
-       "status": "Active",
-       "result": "pending",
-       "actual": null
-      },
-      {
-       "rank": 3,
-       "player_id": "00-0037247",
-       "name": "George Pickens",
-       "pos": "WR",
-       "team": "DAL",
-       "opp": "JAX",
-       "game_id": "2026_16_JAX_DAL",
-       "market": "receptions",
-       "line": 4.5,
-       "label": "리셉션 5개 이상",
-       "prob": 62.7,
+       "prob": 67.9,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -4896,16 +4896,16 @@
       },
       {
        "rank": 4,
-       "player_id": "00-0036997",
-       "name": "Javonte Williams",
-       "pos": "RB",
+       "player_id": "00-0037247",
+       "name": "George Pickens",
+       "pos": "WR",
        "team": "DAL",
        "opp": "JAX",
        "game_id": "2026_16_JAX_DAL",
-       "market": "td",
-       "line": null,
-       "label": "애니타임 터치다운",
-       "prob": 60.8,
+       "market": "receptions",
+       "line": 4.5,
+       "label": "리셉션 5개 이상",
+       "prob": 62.2,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -4924,7 +4924,7 @@
        "market": "rec_yds",
        "line": 49.5,
        "label": "리시빙 50야드 이상",
-       "prob": 60.2,
+       "prob": 62.0,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -4934,16 +4934,16 @@
       },
       {
        "rank": 6,
-       "player_id": "00-0036358",
-       "name": "CeeDee Lamb",
-       "pos": "WR",
+       "player_id": "00-0036997",
+       "name": "Javonte Williams",
+       "pos": "RB",
        "team": "DAL",
        "opp": "JAX",
        "game_id": "2026_16_JAX_DAL",
-       "market": "rec_yds",
-       "line": 59.5,
-       "label": "리시빙 60야드 이상",
-       "prob": 58.5,
+       "market": "td",
+       "line": null,
+       "label": "애니타임 터치다운",
+       "prob": 61.5,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -4953,16 +4953,16 @@
       },
       {
        "rank": 7,
-       "player_id": "00-0036997",
-       "name": "Javonte Williams",
-       "pos": "RB",
+       "player_id": "00-0036358",
+       "name": "CeeDee Lamb",
+       "pos": "WR",
        "team": "DAL",
        "opp": "JAX",
        "game_id": "2026_16_JAX_DAL",
-       "market": "rush_yds",
-       "line": 49.5,
-       "label": "러싱 50야드 이상",
-       "prob": 58.2,
+       "market": "rec_yds",
+       "line": 59.5,
+       "label": "리시빙 60야드 이상",
+       "prob": 60.9,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -4972,16 +4972,16 @@
       },
       {
        "rank": 8,
-       "player_id": "00-0034960",
-       "name": "Jakobi Meyers",
-       "pos": "WR",
-       "team": "JAX",
-       "opp": "DAL",
+       "player_id": "00-0036997",
+       "name": "Javonte Williams",
+       "pos": "RB",
+       "team": "DAL",
+       "opp": "JAX",
        "game_id": "2026_16_JAX_DAL",
-       "market": "rec_yds",
+       "market": "rush_yds",
        "line": 49.5,
-       "label": "리시빙 50야드 이상",
-       "prob": 61.4,
+       "label": "러싱 50야드 이상",
+       "prob": 60.6,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -4991,16 +4991,16 @@
       },
       {
        "rank": 9,
-       "player_id": "00-0033077",
-       "name": "Dak Prescott",
-       "pos": "QB",
-       "team": "DAL",
-       "opp": "JAX",
+       "player_id": "00-0034960",
+       "name": "Jakobi Meyers",
+       "pos": "WR",
+       "team": "JAX",
+       "opp": "DAL",
        "game_id": "2026_16_JAX_DAL",
-       "market": "pass_tds",
-       "line": 1.5,
-       "label": "패싱 TD 2개 이상",
-       "prob": 56.1,
+       "market": "rec_yds",
+       "line": 49.5,
+       "label": "리시빙 50야드 이상",
+       "prob": 62.0,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -5019,7 +5019,7 @@
        "market": "rush_yds",
        "line": 49.5,
        "label": "러싱 50야드 이상",
-       "prob": 60.6,
+       "prob": 61.4,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -5035,10 +5035,10 @@
        "team": "DAL",
        "opp": "JAX",
        "game_id": "2026_16_JAX_DAL",
-       "market": "pass_yds",
-       "line": 249.5,
-       "label": "패싱 250야드 이상",
-       "prob": 55.3,
+       "market": "pass_tds",
+       "line": 1.5,
+       "label": "패싱 TD 2개 이상",
+       "prob": 56.1,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -5057,7 +5057,7 @@
        "market": "receptions",
        "line": 4.5,
        "label": "리셉션 5개 이상",
-       "prob": 58.5,
+       "prob": 58.7,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -5076,7 +5076,7 @@
        "market": "rec_yds",
        "line": 69.5,
        "label": "리시빙 70야드 이상",
-       "prob": 57.8,
+       "prob": 58.3,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -5095,7 +5095,7 @@
        "market": "td",
        "line": null,
        "label": "애니타임 터치다운",
-       "prob": 50.0,
+       "prob": 50.3,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -5114,7 +5114,7 @@
        "market": "td",
        "line": null,
        "label": "애니타임 터치다운",
-       "prob": 51.1,
+       "prob": 50.0,
        "odds": null,
        "implied": null,
        "edge": null,
@@ -5426,12 +5426,12 @@
     }
    },
    "games_summary": {
-    "graded": 53,
-    "hits": 30,
-    "rate": 56.6,
-    "avg_prob": 56.7,
-    "void": 16,
-    "pending": 165
+    "graded": 81,
+    "hits": 45,
+    "rate": 55.6,
+    "avg_prob": 57.7,
+    "void": 3,
+    "pending": 150
    }
   },
   {
