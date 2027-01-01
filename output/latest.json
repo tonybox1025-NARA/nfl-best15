@@ -1,17 +1,81 @@
 {
  "season": 2026,
  "week": 17,
- "generated_at": "2026-12-31 15:47 ET",
+ "generated_at": "2026-12-31 21:18 ET",
  "sources": {
   "injuries": "NFL 공식 리포트 330건 · ESPN 실시간 800건",
   "weather": "날씨 15경기 (야외)",
-  "odds": "FanDuel 배당 0개 (남은 크레딧 2)"
+  "odds": "배당 331분 전 데이터 사용 (크레딧 절약)"
  },
  "has_odds": false,
  "overall": {
   "prob": [
    {
     "rank": 1,
+    "player_id": "00-0033106",
+    "name": "Jared Goff",
+    "pos": "QB",
+    "team": "DET",
+    "opp": "CHI",
+    "market": "pass_yds",
+    "line": 199.5,
+    "label": "패싱 200야드 이상",
+    "prob": 68.8,
+    "status": "Active",
+    "game_id": "2026_17_DET_CHI",
+    "detail": {
+     "recent": [
+      {
+       "wk": 12,
+       "opp": "CHI",
+       "val": 313.0
+      },
+      {
+       "wk": 13,
+       "opp": "ATL",
+       "val": 258.0
+      },
+      {
+       "wk": 14,
+       "opp": "TEN",
+       "val": 286.0
+      },
+      {
+       "wk": 15,
+       "opp": "MIN",
+       "val": 167.0
+      },
+      {
+       "wk": 16,
+       "opp": "NYG",
+       "val": 275.0
+      }
+     ],
+     "need": 200.0,
+     "recent_hits": 4,
+     "mu": 221.6,
+     "def_rank": 7.0,
+     "def_allowed": 249.5,
+     "carry_share": 0.087,
+     "tgt_share": 0.0,
+     "rz_share": 0.026,
+     "implied_total": 22.0,
+     "spread": -5.5,
+     "wind": 11.0,
+     "td_rate": 0.125,
+     "role": null,
+     "range": [
+      189.0,
+      277.0
+     ],
+     "new_role": false,
+     "qb_ctx": false,
+     "conf": "high",
+     "conf_why": []
+    }
+   },
+   {
+    "rank": 2,
     "player_id": "00-0037248",
     "name": "James Cook",
     "pos": "RB",
@@ -20,7 +84,7 @@
     "market": "td",
     "line": null,
     "label": "애니타임 터치다운",
-    "prob": 68.6,
+    "prob": 68.7,
     "status": "Active",
     "game_id": "2026_17_BUF_MIA",
     "detail": {
@@ -61,7 +125,7 @@
      "rz_share": 0.299,
      "implied_total": 30.0,
      "spread": 16.5,
-     "wind": 10.0,
+     "wind": 9.0,
      "td_rate": 0.75,
      "role": null,
      "range": null,
@@ -72,7 +136,7 @@
     }
    },
    {
-    "rank": 2,
+    "rank": 3,
     "player_id": "00-0037261",
     "name": "Khalil Shakir",
     "pos": "WR",
@@ -122,7 +186,7 @@
      "rz_share": 0.089,
      "implied_total": 30.0,
      "spread": 16.5,
-     "wind": 10.0,
+     "wind": 9.0,
      "td_rate": 0.312,
      "role": {
       "kind": "recs",
@@ -137,7 +201,7 @@
      },
      "range": [
       3.1,
-      6.4
+      6.5
      ],
      "new_role": false,
      "qb_ctx": false,
@@ -146,7 +210,7 @@
     }
    },
    {
-    "rank": 3,
+    "rank": 4,
     "player_id": "00-0039164",
     "name": "Anthony Richardson",
     "pos": "QB",
@@ -219,7 +283,7 @@
     }
    },
    {
-    "rank": 4,
+    "rank": 5,
     "player_id": "00-0040124",
     "name": "Tetairoa McMillan",
     "pos": "WR",
@@ -293,7 +357,7 @@
     }
    },
    {
-    "rank": 5,
+    "rank": 6,
     "player_id": "00-0036912",
     "name": "DeVonta Smith",
     "pos": "WR",
@@ -343,7 +407,7 @@
      "rz_share": 0.086,
      "implied_total": 12.5,
      "spread": -16.5,
-     "wind": 10.0,
+     "wind": 6.0,
      "td_rate": 0.375,
      "role": {
       "kind": "recs",
@@ -370,7 +434,7 @@
     }
    },
    {
-    "rank": 6,
+    "rank": 7,
     "player_id": "00-0033077",
     "name": "Dak Prescott",
     "pos": "QB",
@@ -434,80 +498,6 @@
     }
    },
    {
-    "rank": 7,
-    "player_id": "00-0034960",
-    "name": "Jakobi Meyers",
-    "pos": "WR",
-    "team": "JAX",
-    "opp": "WAS",
-    "market": "receptions",
-    "line": 3.5,
-    "label": "리셉션 4개 이상",
-    "prob": 67.1,
-    "status": "Active",
-    "game_id": "2026_17_WAS_JAX",
-    "detail": {
-     "recent": [
-      {
-       "wk": 12,
-       "opp": "TEN",
-       "val": 6.0
-      },
-      {
-       "wk": 13,
-       "opp": "CHI",
-       "val": 9.0
-      },
-      {
-       "wk": 14,
-       "opp": "PIT",
-       "val": 9.0
-      },
-      {
-       "wk": 15,
-       "opp": "HOU",
-       "val": 0.0
-      },
-      {
-       "wk": 16,
-       "opp": "DAL",
-       "val": 4.0
-      }
-     ],
-     "need": 4.0,
-     "recent_hits": 4,
-     "mu": 4.8,
-     "def_rank": 4.0,
-     "def_allowed": 13.1,
-     "carry_share": 0.008,
-     "tgt_share": 0.254,
-     "rz_share": 0.169,
-     "implied_total": 25.0,
-     "spread": 6.5,
-     "wind": 6.0,
-     "td_rate": 0.25,
-     "role": {
-      "kind": "recs",
-      "team_pass": 29.8,
-      "share": 0.254,
-      "exp_tgt": 7.2,
-      "ypt": 7.76,
-      "catch": 0.62,
-      "def": 0.98,
-      "role_mu": 4.4,
-      "model_mu": 4.8
-     },
-     "range": [
-      3.0,
-      6.2
-     ],
-     "new_role": false,
-     "qb_ctx": false,
-     "conf": "high",
-     "conf_why": []
-    }
-   },
-   {
     "rank": 8,
     "player_id": "00-0038124",
     "name": "Christian Watson",
@@ -558,7 +548,7 @@
      "rz_share": 0.127,
      "implied_total": 22.0,
      "spread": 3.5,
-     "wind": 19.0,
+     "wind": 18.0,
      "td_rate": 0.625,
      "role": {
       "kind": "recs",
@@ -632,7 +622,7 @@
      "rz_share": 0.172,
      "implied_total": 21.0,
      "spread": 3.5,
-     "wind": 13.0,
+     "wind": 12.0,
      "td_rate": 0.312,
      "role": {
       "kind": "recs",
@@ -807,67 +797,6 @@
    },
    {
     "rank": 12,
-    "player_id": "00-0033280",
-    "name": "Christian McCaffrey",
-    "pos": "RB",
-    "team": "SF",
-    "opp": "PHI",
-    "market": "td",
-    "line": null,
-    "label": "애니타임 터치다운",
-    "prob": 65.9,
-    "status": "Active",
-    "game_id": "2026_17_PHI_SF",
-    "detail": {
-     "recent": [
-      {
-       "wk": 12,
-       "opp": "SEA",
-       "val": 1.0
-      },
-      {
-       "wk": 13,
-       "opp": "NYG",
-       "val": 1.0
-      },
-      {
-       "wk": 14,
-       "opp": "LA",
-       "val": 0.0
-      },
-      {
-       "wk": 15,
-       "opp": "LAC",
-       "val": 1.0
-      },
-      {
-       "wk": 16,
-       "opp": "KC",
-       "val": 0.0
-      }
-     ],
-     "need": null,
-     "recent_hits": 3,
-     "mu": null,
-     "def_rank": 18.0,
-     "def_allowed": 0.8,
-     "carry_share": 0.506,
-     "tgt_share": 0.193,
-     "rz_share": 0.398,
-     "implied_total": 29.0,
-     "spread": 16.5,
-     "wind": 10.0,
-     "td_rate": 0.75,
-     "role": null,
-     "range": null,
-     "new_role": false,
-     "qb_ctx": false,
-     "conf": "high",
-     "conf_why": []
-    }
-   },
-   {
-    "rank": 13,
     "player_id": "00-0035261",
     "name": "Tony Pollard",
     "pos": "RB",
@@ -940,7 +869,7 @@
     }
    },
    {
-    "rank": 14,
+    "rank": 13,
     "player_id": "00-0041027",
     "name": "Jeremiyah Love",
     "pos": "RB",
@@ -1015,77 +944,156 @@
     }
    },
    {
-    "rank": 15,
-    "player_id": "00-0034960",
-    "name": "Jakobi Meyers",
+    "rank": 14,
+    "player_id": "00-0041368",
+    "name": "Harrison Wallace III",
     "pos": "WR",
-    "team": "JAX",
-    "opp": "WAS",
+    "team": "ARI",
+    "opp": "LV",
     "market": "rec_yds",
     "line": 39.5,
     "label": "리시빙 40야드 이상",
-    "prob": 65.3,
+    "prob": 65.2,
     "status": "Active",
-    "game_id": "2026_17_WAS_JAX",
+    "game_id": "2026_17_LV_ARI",
     "detail": {
      "recent": [
       {
+       "wk": 11,
+       "opp": "KC",
+       "val": 57.0
+      },
+      {
        "wk": 12,
-       "opp": "TEN",
-       "val": 60.0
+       "opp": "WAS",
+       "val": 29.0
       },
       {
        "wk": 13,
-       "opp": "CHI",
-       "val": 83.0
-      },
-      {
-       "wk": 14,
-       "opp": "PIT",
-       "val": 88.0
+       "opp": "PHI",
+       "val": 114.0
       },
       {
        "wk": 15,
-       "opp": "HOU",
-       "val": 0.0
+       "opp": "NYJ",
+       "val": 84.0
       },
       {
        "wk": 16,
-       "opp": "DAL",
-       "val": 41.0
+       "opp": "NO",
+       "val": 42.0
       }
      ],
      "need": 40.0,
      "recent_hits": 4,
-     "mu": 59.6,
-     "def_rank": 13.0,
-     "def_allowed": 153.4,
-     "carry_share": 0.008,
-     "tgt_share": 0.254,
-     "rz_share": 0.169,
-     "implied_total": 25.0,
-     "spread": 6.5,
-     "wind": 6.0,
-     "td_rate": 0.25,
+     "mu": 57.9,
+     "def_rank": 3.0,
+     "def_allowed": 183.4,
+     "carry_share": 0.01,
+     "tgt_share": 0.245,
+     "rz_share": 0.0,
+     "implied_total": 20.5,
+     "spread": -5.5,
+     "wind": 3.0,
+     "td_rate": 0.143,
      "role": {
       "kind": "rec",
-      "team_pass": 29.8,
-      "share": 0.254,
-      "exp_tgt": 7.2,
-      "ypt": 7.76,
-      "catch": 0.62,
-      "def": 0.98,
-      "role_mu": 54.8,
-      "model_mu": 59.6
+      "team_pass": 31.1,
+      "share": 0.192,
+      "exp_tgt": 5.7,
+      "ypt": 8.21,
+      "catch": 0.65,
+      "def": 1.18,
+      "role_mu": 55.2,
+      "model_mu": 60.6
      },
      "range": [
-      32.0,
-      79.0
+      29.0,
+      83.0
      ],
      "new_role": false,
-     "qb_ctx": false,
-     "conf": "high",
-     "conf_why": []
+     "qb_ctx": true,
+     "conf": "mid",
+     "conf_why": [
+      "qb_mid"
+     ]
+    }
+   },
+   {
+    "rank": 15,
+    "player_id": "00-0037744",
+    "name": "Trey McBride",
+    "pos": "TE",
+    "team": "ARI",
+    "opp": "LV",
+    "market": "receptions",
+    "line": 4.5,
+    "label": "리셉션 5개 이상",
+    "prob": 65.1,
+    "status": "Questionable",
+    "game_id": "2026_17_LV_ARI",
+    "detail": {
+     "recent": [
+      {
+       "wk": 11,
+       "opp": "KC",
+       "val": 9.0
+      },
+      {
+       "wk": 12,
+       "opp": "WAS",
+       "val": 6.0
+      },
+      {
+       "wk": 13,
+       "opp": "PHI",
+       "val": 3.0
+      },
+      {
+       "wk": 15,
+       "opp": "NYJ",
+       "val": 6.0
+      },
+      {
+       "wk": 16,
+       "opp": "NO",
+       "val": 2.0
+      }
+     ],
+     "need": 5.0,
+     "recent_hits": 3,
+     "mu": 5.7,
+     "def_rank": 17.0,
+     "def_allowed": 4.6,
+     "carry_share": 0.004,
+     "tgt_share": 0.284,
+     "rz_share": 0.19,
+     "implied_total": 20.5,
+     "spread": -5.5,
+     "wind": 3.0,
+     "td_rate": 0.438,
+     "role": {
+      "kind": "recs",
+      "team_pass": 31.1,
+      "share": 0.284,
+      "exp_tgt": 8.4,
+      "ypt": 6.5,
+      "catch": 0.72,
+      "def": 0.99,
+      "role_mu": 6.0,
+      "model_mu": 5.5
+     },
+     "range": [
+      3.6,
+      7.5
+     ],
+     "new_role": false,
+     "qb_ctx": true,
+     "conf": "mid",
+     "conf_why": [
+      "status",
+      "qb_mid"
+     ]
     }
    }
   ],
@@ -1101,7 +1109,7 @@
     "market": "td",
     "line": null,
     "label": "애니타임 터치다운",
-    "prob": 68.6,
+    "prob": 68.7,
     "status": "Active",
     "game_id": "2026_17_BUF_MIA",
     "detail": {
@@ -1142,7 +1150,7 @@
      "rz_share": 0.299,
      "implied_total": 30.0,
      "spread": 16.5,
-     "wind": 10.0,
+     "wind": 9.0,
      "td_rate": 0.75,
      "role": null,
      "range": null,
@@ -1154,67 +1162,6 @@
    },
    {
     "rank": 2,
-    "player_id": "00-0033280",
-    "name": "Christian McCaffrey",
-    "pos": "RB",
-    "team": "SF",
-    "opp": "PHI",
-    "market": "td",
-    "line": null,
-    "label": "애니타임 터치다운",
-    "prob": 65.9,
-    "status": "Active",
-    "game_id": "2026_17_PHI_SF",
-    "detail": {
-     "recent": [
-      {
-       "wk": 12,
-       "opp": "SEA",
-       "val": 1.0
-      },
-      {
-       "wk": 13,
-       "opp": "NYG",
-       "val": 1.0
-      },
-      {
-       "wk": 14,
-       "opp": "LA",
-       "val": 0.0
-      },
-      {
-       "wk": 15,
-       "opp": "LAC",
-       "val": 1.0
-      },
-      {
-       "wk": 16,
-       "opp": "KC",
-       "val": 0.0
-      }
-     ],
-     "need": null,
-     "recent_hits": 3,
-     "mu": null,
-     "def_rank": 18.0,
-     "def_allowed": 0.8,
-     "carry_share": 0.506,
-     "tgt_share": 0.193,
-     "rz_share": 0.398,
-     "implied_total": 29.0,
-     "spread": 16.5,
-     "wind": 10.0,
-     "td_rate": 0.75,
-     "role": null,
-     "range": null,
-     "new_role": false,
-     "qb_ctx": false,
-     "conf": "high",
-     "conf_why": []
-    }
-   },
-   {
-    "rank": 3,
     "player_id": "00-0036275",
     "name": "D'Andre Swift",
     "pos": "RB",
@@ -1264,7 +1211,7 @@
      "rz_share": 0.422,
      "implied_total": 27.5,
      "spread": 5.5,
-     "wind": 12.0,
+     "wind": 11.0,
      "td_rate": 0.625,
      "role": null,
      "range": null,
@@ -1277,7 +1224,7 @@
     }
    },
    {
-    "rank": 4,
+    "rank": 3,
     "player_id": "00-0040122",
     "name": "Ashton Jeanty",
     "pos": "RB",
@@ -1338,7 +1285,7 @@
     }
    },
    {
-    "rank": 5,
+    "rank": 4,
     "player_id": "00-0039139",
     "name": "Jahmyr Gibbs",
     "pos": "RB",
@@ -1347,8 +1294,8 @@
     "market": "td",
     "line": null,
     "label": "애니타임 터치다운",
-    "prob": 55.0,
-    "status": "Active",
+    "prob": 55.3,
+    "status": "Questionable",
     "game_id": "2026_17_DET_CHI",
     "detail": {
      "recent": [
@@ -1388,18 +1335,20 @@
      "rz_share": 0.662,
      "implied_total": 22.0,
      "spread": -5.5,
-     "wind": 12.0,
+     "wind": 11.0,
      "td_rate": 0.875,
      "role": null,
      "range": null,
      "new_role": false,
      "qb_ctx": false,
-     "conf": "high",
-     "conf_why": []
+     "conf": "mid",
+     "conf_why": [
+      "status"
+     ]
     }
    },
    {
-    "rank": 6,
+    "rank": 5,
     "player_id": "00-0036900",
     "name": "Ja'Marr Chase",
     "pos": "WR",
@@ -1449,7 +1398,7 @@
      "rz_share": 0.107,
      "implied_total": 31.0,
      "spread": 10.5,
-     "wind": 3.0,
+     "wind": 4.0,
      "td_rate": 0.562,
      "role": null,
      "range": null,
@@ -1460,7 +1409,7 @@
     }
    },
    {
-    "rank": 7,
+    "rank": 6,
     "player_id": "00-0034827",
     "name": "DJ Moore",
     "pos": "WR",
@@ -1510,7 +1459,7 @@
      "rz_share": 0.112,
      "implied_total": 30.0,
      "spread": 16.5,
-     "wind": 10.0,
+     "wind": 9.0,
      "td_rate": 0.562,
      "role": null,
      "range": null,
@@ -1523,7 +1472,7 @@
     }
    },
    {
-    "rank": 8,
+    "rank": 7,
     "player_id": "00-0036997",
     "name": "Javonte Williams",
     "pos": "RB",
@@ -1586,7 +1535,7 @@
     }
    },
    {
-    "rank": 9,
+    "rank": 8,
     "player_id": "00-0036410",
     "name": "Tee Higgins",
     "pos": "WR",
@@ -1636,7 +1585,7 @@
      "rz_share": 0.089,
      "implied_total": 31.0,
      "spread": 10.5,
-     "wind": 3.0,
+     "wind": 4.0,
      "td_rate": 0.562,
      "role": null,
      "range": null,
@@ -1647,7 +1596,7 @@
     }
    },
    {
-    "rank": 10,
+    "rank": 9,
     "player_id": "00-0039738",
     "name": "Blake Corum",
     "pos": "RB",
@@ -1708,7 +1657,7 @@
     }
    },
    {
-    "rank": 11,
+    "rank": 10,
     "player_id": "00-0038134",
     "name": "Kenneth Walker III",
     "pos": "RB",
@@ -1771,7 +1720,7 @@
     }
    },
    {
-    "rank": 12,
+    "rank": 11,
     "player_id": "00-0036555",
     "name": "Chuba Hubbard",
     "pos": "RB",
@@ -1832,7 +1781,7 @@
     }
    },
    {
-    "rank": 13,
+    "rank": 12,
     "player_id": "00-0038543",
     "name": "Jaxon Smith-Njigba",
     "pos": "WR",
@@ -1895,7 +1844,7 @@
     }
    },
    {
-    "rank": 14,
+    "rank": 13,
     "player_id": "00-0036358",
     "name": "CeeDee Lamb",
     "pos": "WR",
@@ -1959,7 +1908,7 @@
     }
    },
    {
-    "rank": 15,
+    "rank": 14,
     "player_id": "00-0035700",
     "name": "Josh Jacobs",
     "pos": "RB",
@@ -1968,8 +1917,8 @@
     "market": "td",
     "line": null,
     "label": "애니타임 터치다운",
-    "prob": 43.2,
-    "status": "Active",
+    "prob": 43.6,
+    "status": "Questionable",
     "game_id": "2026_17_HOU_GB",
     "detail": {
      "recent": [
@@ -2009,8 +1958,71 @@
      "rz_share": 0.35,
      "implied_total": 22.0,
      "spread": 3.5,
-     "wind": 19.0,
+     "wind": 18.0,
      "td_rate": 0.5,
+     "role": null,
+     "range": null,
+     "new_role": false,
+     "qb_ctx": false,
+     "conf": "mid",
+     "conf_why": [
+      "status"
+     ]
+    }
+   },
+   {
+    "rank": 15,
+    "player_id": "00-0038597",
+    "name": "Chase Brown",
+    "pos": "RB",
+    "team": "CIN",
+    "opp": "BAL",
+    "market": "td",
+    "line": null,
+    "label": "애니타임 터치다운",
+    "prob": 43.1,
+    "status": "Active",
+    "game_id": "2026_17_BAL_CIN",
+    "detail": {
+     "recent": [
+      {
+       "wk": 11,
+       "opp": "WAS",
+       "val": 0.0
+      },
+      {
+       "wk": 12,
+       "opp": "NO",
+       "val": 0.0
+      },
+      {
+       "wk": 13,
+       "opp": "CLE",
+       "val": 0.0
+      },
+      {
+       "wk": 14,
+       "opp": "KC",
+       "val": 1.0
+      },
+      {
+       "wk": 15,
+       "opp": "CAR",
+       "val": 0.0
+      }
+     ],
+     "need": null,
+     "recent_hits": 1,
+     "mu": null,
+     "def_rank": 18.0,
+     "def_allowed": 0.8,
+     "carry_share": 0.49,
+     "tgt_share": 0.139,
+     "rz_share": 0.128,
+     "implied_total": 31.0,
+     "spread": 10.5,
+     "wind": 4.0,
+     "td_rate": 0.312,
      "role": null,
      "range": null,
      "new_role": false,
@@ -2037,8 +2049,8 @@
     "home": 31.0
    },
    "weather": {
-    "temp_f": 32,
-    "wind_mph": 3,
+    "temp_f": 33,
+    "wind_mph": 4,
     "precip_pct": 0
    },
    "notes": [],
@@ -2135,13 +2147,6 @@
      "injury": ""
     },
     {
-     "player_display_name": "Ja'Kobi Lane",
-     "team": "BAL",
-     "position": "WR",
-     "status": "Active",
-     "injury": ""
-    },
-    {
      "player_display_name": "Josh Cuevas",
      "team": "BAL",
      "position": "TE",
@@ -2215,7 +2220,7 @@
       "rz_share": 0.055,
       "implied_total": 20.5,
       "spread": -10.5,
-      "wind": 3.0,
+      "wind": 4.0,
       "td_rate": 0.062,
       "role": {
        "kind": "recs",
@@ -2289,7 +2294,7 @@
       "rz_share": 0.128,
       "implied_total": 31.0,
       "spread": 10.5,
-      "wind": 3.0,
+      "wind": 4.0,
       "td_rate": 0.312,
       "role": {
        "kind": "recs",
@@ -2363,7 +2368,7 @@
       "rz_share": 0.128,
       "implied_total": 31.0,
       "spread": 10.5,
-      "wind": 3.0,
+      "wind": 4.0,
       "td_rate": 0.312,
       "role": {
        "kind": "rush",
@@ -2436,7 +2441,7 @@
       "rz_share": 0.157,
       "implied_total": 31.0,
       "spread": 10.5,
-      "wind": 3.0,
+      "wind": 4.0,
       "td_rate": 0.312,
       "role": null,
       "range": [
@@ -2500,7 +2505,7 @@
       "rz_share": 0.044,
       "implied_total": 20.5,
       "spread": -10.5,
-      "wind": 3.0,
+      "wind": 4.0,
       "td_rate": 0.438,
       "role": {
        "kind": "recs",
@@ -2574,7 +2579,7 @@
       "rz_share": 0.089,
       "implied_total": 31.0,
       "spread": 10.5,
-      "wind": 3.0,
+      "wind": 4.0,
       "td_rate": 0.562,
       "role": {
        "kind": "recs",
@@ -2648,7 +2653,7 @@
       "rz_share": 0.107,
       "implied_total": 31.0,
       "spread": 10.5,
-      "wind": 3.0,
+      "wind": 4.0,
       "td_rate": 0.562,
       "role": {
        "kind": "recs",
@@ -2681,7 +2686,7 @@
      "market": "rec_yds",
      "line": 59.5,
      "label": "리시빙 60야드 이상",
-     "prob": 60.1,
+     "prob": 59.8,
      "status": "",
      "game_id": "2026_17_BAL_CIN",
      "detail": {
@@ -2714,7 +2719,7 @@
       ],
       "need": 60.0,
       "recent_hits": 3,
-      "mu": 80.6,
+      "mu": 79.9,
       "def_rank": 19.0,
       "def_allowed": 144.2,
       "carry_share": 0.023,
@@ -2722,7 +2727,7 @@
       "rz_share": 0.044,
       "implied_total": 20.5,
       "spread": -10.5,
-      "wind": 3.0,
+      "wind": 4.0,
       "td_rate": 0.438,
       "role": {
        "kind": "rec",
@@ -2733,11 +2738,11 @@
        "catch": 0.65,
        "def": 1.12,
        "role_mu": 117.5,
-       "model_mu": 80.6
+       "model_mu": 79.9
       },
       "range": [
-       43.0,
-       106.0
+       42.0,
+       105.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -2755,7 +2760,7 @@
      "market": "pass_yds",
      "line": 224.5,
      "label": "패싱 225야드 이상",
-     "prob": 59.4,
+     "prob": 59.8,
      "status": "",
      "game_id": "2026_17_BAL_CIN",
      "detail": {
@@ -2788,7 +2793,7 @@
       ],
       "need": 225.0,
       "recent_hits": 3,
-      "mu": 234.3,
+      "mu": 236.0,
       "def_rank": 14.0,
       "def_allowed": 232.2,
       "carry_share": 0.135,
@@ -2796,12 +2801,12 @@
       "rz_share": 0.038,
       "implied_total": 20.5,
       "spread": -10.5,
-      "wind": 3.0,
+      "wind": 4.0,
       "td_rate": 0.062,
       "role": null,
       "range": [
-       195.0,
-       292.0
+       196.0,
+       294.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -2860,7 +2865,7 @@
       "rz_share": 0.089,
       "implied_total": 31.0,
       "spread": 10.5,
-      "wind": 3.0,
+      "wind": 4.0,
       "td_rate": 0.562,
       "role": {
        "kind": "rec",
@@ -2893,7 +2898,7 @@
      "market": "pass_yds",
      "line": 224.5,
      "label": "패싱 225야드 이상",
-     "prob": 57.7,
+     "prob": 58.5,
      "status": "Active",
      "game_id": "2026_17_BAL_CIN",
      "detail": {
@@ -2926,7 +2931,7 @@
       ],
       "need": 225.0,
       "recent_hits": 2,
-      "mu": 253.1,
+      "mu": 254.7,
       "def_rank": 6.0,
       "def_allowed": 250.9,
       "carry_share": 0.101,
@@ -2934,12 +2939,12 @@
       "rz_share": 0.157,
       "implied_total": 31.0,
       "spread": 10.5,
-      "wind": 3.0,
+      "wind": 4.0,
       "td_rate": 0.312,
       "role": null,
       "range": [
-       183.0,
-       299.0
+       184.0,
+       301.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -2949,80 +2954,6 @@
     },
     {
      "rank": 12,
-     "player_id": "00-0036900",
-     "name": "Ja'Marr Chase",
-     "pos": "WR",
-     "team": "CIN",
-     "opp": "BAL",
-     "market": "rec_yds",
-     "line": 59.5,
-     "label": "리시빙 60야드 이상",
-     "prob": 56.6,
-     "status": "",
-     "game_id": "2026_17_BAL_CIN",
-     "detail": {
-      "recent": [
-       {
-        "wk": 12,
-        "opp": "NO",
-        "val": 15.0
-       },
-       {
-        "wk": 13,
-        "opp": "CLE",
-        "val": 172.0
-       },
-       {
-        "wk": 14,
-        "opp": "KC",
-        "val": 80.0
-       },
-       {
-        "wk": 15,
-        "opp": "CAR",
-        "val": 121.0
-       },
-       {
-        "wk": 16,
-        "opp": "IND",
-        "val": 30.0
-       }
-      ],
-      "need": 60.0,
-      "recent_hits": 3,
-      "mu": 75.2,
-      "def_rank": 17.0,
-      "def_allowed": 145.6,
-      "carry_share": 0.0,
-      "tgt_share": 0.317,
-      "rz_share": 0.107,
-      "implied_total": 31.0,
-      "spread": 10.5,
-      "wind": 3.0,
-      "td_rate": 0.562,
-      "role": {
-       "kind": "rec",
-       "team_pass": 30.0,
-       "share": 0.317,
-       "exp_tgt": 9.0,
-       "ypt": 8.62,
-       "catch": 0.67,
-       "def": 1.01,
-       "role_mu": 78.6,
-       "model_mu": 75.2
-      },
-      "range": [
-       40.0,
-       99.0
-      ],
-      "new_role": false,
-      "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
-     }
-    },
-    {
-     "rank": 13,
      "player_id": "00-0032764",
      "name": "Derrick Henry",
      "pos": "RB",
@@ -3031,7 +2962,7 @@
      "market": "rush_yds",
      "line": 49.5,
      "label": "러싱 50야드 이상",
-     "prob": 56.5,
+     "prob": 56.7,
      "status": "",
      "game_id": "2026_17_BAL_CIN",
      "detail": {
@@ -3064,7 +2995,7 @@
       ],
       "need": 50.0,
       "recent_hits": 2,
-      "mu": 55.7,
+      "mu": 56.0,
       "def_rank": 18.0,
       "def_allowed": 92.6,
       "carry_share": 0.563,
@@ -3072,7 +3003,7 @@
       "rz_share": 0.533,
       "implied_total": 20.5,
       "spread": -10.5,
-      "wind": 3.0,
+      "wind": 4.0,
       "td_rate": 0.625,
       "role": {
        "kind": "rush",
@@ -3082,11 +3013,85 @@
        "ypc": 3.94,
        "def": 1.03,
        "role_mu": 49.0,
-       "model_mu": 55.7
+       "model_mu": 56.0
       },
       "range": [
-       32.0,
-       76.0
+       33.0,
+       77.0
+      ],
+      "new_role": false,
+      "qb_ctx": false,
+      "conf": "high",
+      "conf_why": []
+     }
+    },
+    {
+     "rank": 13,
+     "player_id": "00-0036900",
+     "name": "Ja'Marr Chase",
+     "pos": "WR",
+     "team": "CIN",
+     "opp": "BAL",
+     "market": "rec_yds",
+     "line": 59.5,
+     "label": "리시빙 60야드 이상",
+     "prob": 56.5,
+     "status": "",
+     "game_id": "2026_17_BAL_CIN",
+     "detail": {
+      "recent": [
+       {
+        "wk": 12,
+        "opp": "NO",
+        "val": 15.0
+       },
+       {
+        "wk": 13,
+        "opp": "CLE",
+        "val": 172.0
+       },
+       {
+        "wk": 14,
+        "opp": "KC",
+        "val": 80.0
+       },
+       {
+        "wk": 15,
+        "opp": "CAR",
+        "val": 121.0
+       },
+       {
+        "wk": 16,
+        "opp": "IND",
+        "val": 30.0
+       }
+      ],
+      "need": 60.0,
+      "recent_hits": 3,
+      "mu": 74.8,
+      "def_rank": 17.0,
+      "def_allowed": 145.6,
+      "carry_share": 0.0,
+      "tgt_share": 0.317,
+      "rz_share": 0.107,
+      "implied_total": 31.0,
+      "spread": 10.5,
+      "wind": 4.0,
+      "td_rate": 0.562,
+      "role": {
+       "kind": "rec",
+       "team_pass": 30.0,
+       "share": 0.317,
+       "exp_tgt": 9.0,
+       "ypt": 8.62,
+       "catch": 0.67,
+       "def": 1.01,
+       "role_mu": 78.6,
+       "model_mu": 74.8
+      },
+      "range": [
+       40.0,
+       99.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -3145,7 +3150,7 @@
       "rz_share": 0.081,
       "implied_total": 20.5,
       "spread": -10.5,
-      "wind": 3.0,
+      "wind": 4.0,
       "td_rate": 0.25,
       "role": {
        "kind": "rush",
@@ -3218,7 +3223,7 @@
       "rz_share": 0.107,
       "implied_total": 31.0,
       "spread": 10.5,
-      "wind": 3.0,
+      "wind": 4.0,
       "td_rate": 0.562,
       "role": null,
       "range": null,
@@ -3246,10 +3251,19 @@
    },
    "weather": {
     "temp_f": 67,
-    "wind_mph": 6,
+    "wind_mph": 5,
     "precip_pct": 0
    },
-   "notes": [],
+   "notes": [
+    {
+     "game_id": "2026_17_WAS_JAX",
+     "team": "JAX",
+     "name": "Brian Thomas Jr.",
+     "pos": "WR",
+     "status": "Out",
+     "effect": "동료 타깃 x1.07, RB 캐리 x1.00"
+    }
+   ],
    "scenarios": [
     {
      "player_id": "00-0031588",
@@ -3263,7 +3277,7 @@
      "own_picks": [
       {
        "label": "애니타임 터치다운",
-       "prob": 26.1
+       "prob": 26.3
       }
      ],
      "effects": [
@@ -3274,16 +3288,7 @@
        "market": "receptions",
        "line": 3.5,
        "prob_play": 61.6,
-       "prob_out": 66.7
-      },
-      {
-       "player_id": "00-0041040",
-       "name": "Antonio Williams",
-       "label": "리시빙 40야드 이상",
-       "market": "rec_yds",
-       "line": 39.5,
-       "prob_play": 60.3,
-       "prob_out": 64.3
+       "prob_out": 66.8
       },
       {
        "player_id": "00-0041040",
@@ -3291,8 +3296,17 @@
        "label": "애니타임 터치다운",
        "market": "td",
        "line": null,
-       "prob_play": 25.8,
-       "prob_out": 29.3
+       "prob_play": 26.0,
+       "prob_out": 29.5
+      },
+      {
+       "player_id": "00-0041040",
+       "name": "Antonio Williams",
+       "label": "리시빙 40야드 이상",
+       "market": "rec_yds",
+       "line": 39.5,
+       "prob_play": 61.8,
+       "prob_out": 65.0
       }
      ],
      "replacement": {
@@ -3342,24 +3356,24 @@
        {
         "label": "리셉션 4개 이상",
         "market": "receptions",
-        "prob_out": 66.7,
+        "prob_out": 66.8,
         "prob_play": 61.6
        },
        {
         "label": "리시빙 40야드 이상",
         "market": "rec_yds",
-        "prob_out": 64.3,
-        "prob_play": 60.3
+        "prob_out": 65.0,
+        "prob_play": 61.8
        },
        {
         "label": "애니타임 터치다운",
         "market": "td",
-        "prob_out": 29.3,
-        "prob_play": 25.8
+        "prob_out": 29.5,
+        "prob_play": 26.0
        }
       ],
-      "mu_play": 51.5,
-      "mu_out": 56.6,
+      "mu_play": 53.0,
+      "mu_out": 57.4,
       "stat": "rec_yds"
      }
     },
@@ -3368,7 +3382,7 @@
      "name": "Brian Thomas Jr.",
      "pos": "WR",
      "team": "JAX",
-     "status": "Questionable",
+     "status": "Out",
      "injury": "Hamstring",
      "carry_share": 0.0,
      "tgt_share": 0.115,
@@ -3380,17 +3394,17 @@
        "label": "리셉션 4개 이상",
        "market": "receptions",
        "line": 3.5,
-       "prob_play": 61.6,
-       "prob_out": 67.3
+       "prob_play": 61.7,
+       "prob_out": 67.7
       },
       {
        "player_id": "00-0038606",
        "name": "Parker Washington",
-       "label": "리시빙 50야드 이상",
+       "label": "리시빙 60야드 이상",
        "market": "rec_yds",
-       "line": 49.5,
-       "prob_play": 58.3,
-       "prob_out": 63.9
+       "line": 59.5,
+       "prob_play": 51.0,
+       "prob_out": 55.6
       },
       {
        "player_id": "00-0038606",
@@ -3413,11 +3427,11 @@
       {
        "player_id": "00-0034960",
        "name": "Jakobi Meyers",
-       "label": "리시빙 40야드 이상",
+       "label": "리시빙 50야드 이상",
        "market": "rec_yds",
-       "line": 39.5,
-       "prob_play": 65.3,
-       "prob_out": 66.4
+       "line": 49.5,
+       "prob_play": 54.1,
+       "prob_out": 55.5
       }
      ],
      "replacement": {
@@ -3467,14 +3481,14 @@
        {
         "label": "리셉션 4개 이상",
         "market": "receptions",
-        "prob_out": 67.3,
-        "prob_play": 61.6
+        "prob_out": 67.7,
+        "prob_play": 61.7
        },
        {
-        "label": "리시빙 50야드 이상",
+        "label": "리시빙 60야드 이상",
         "market": "rec_yds",
-        "prob_out": 63.9,
-        "prob_play": 58.3
+        "prob_out": 55.6,
+        "prob_play": 51.0
        },
        {
         "label": "애니타임 터치다운",
@@ -3483,124 +3497,8 @@
         "prob_play": 39.6
        }
       ],
-      "mu_play": 64.6,
-      "mu_out": 72.2,
-      "stat": "rec_yds"
-     }
-    },
-    {
-     "player_id": "00-0041100",
-     "name": "Josh Cameron",
-     "pos": "WR",
-     "team": "JAX",
-     "status": "Questionable",
-     "injury": "Neck",
-     "carry_share": 0.0,
-     "tgt_share": 0.105,
-     "own_picks": [],
-     "effects": [
-      {
-       "player_id": "00-0038606",
-       "name": "Parker Washington",
-       "label": "리셉션 4개 이상",
-       "market": "receptions",
-       "line": 3.5,
-       "prob_play": 61.6,
-       "prob_out": 67.2
-      },
-      {
-       "player_id": "00-0038606",
-       "name": "Parker Washington",
-       "label": "리시빙 50야드 이상",
-       "market": "rec_yds",
-       "line": 49.5,
-       "prob_play": 58.3,
-       "prob_out": 63.5
-      },
-      {
-       "player_id": "00-0038606",
-       "name": "Parker Washington",
-       "label": "애니타임 터치다운",
-       "market": "td",
-       "line": null,
-       "prob_play": 39.6,
-       "prob_out": 41.6
-      },
-      {
-       "player_id": "00-0034960",
-       "name": "Jakobi Meyers",
-       "label": "애니타임 터치다운",
-       "market": "td",
-       "line": null,
-       "prob_play": 37.1,
-       "prob_out": 39.0
-      }
-     ],
-     "replacement": {
-      "name": "Parker Washington",
-      "pos": "WR",
-      "team": "JAX",
-      "games": 12,
-      "rush_yds": 13.0,
-      "rec_yds": 785.0,
-      "rec": 50.0,
-      "tds": 6.0,
-      "carry_share": 0.005,
-      "tgt_share": 0.284,
-      "last3": [
-       {
-        "wk": 11,
-        "opp": "NYG",
-        "car": 0.0,
-        "rush": 0.0,
-        "tgt": 17.0,
-        "rec": 8.0,
-        "recyd": 103.0,
-        "td": 0.0
-       },
-       {
-        "wk": 15,
-        "opp": "HOU",
-        "car": 0.0,
-        "rush": 0.0,
-        "tgt": 8.0,
-        "rec": 5.0,
-        "recyd": 33.0,
-        "td": 0.0
-       },
-       {
-        "wk": 16,
-        "opp": "DAL",
-        "car": 0.0,
-        "rush": 0.0,
-        "tgt": 7.0,
-        "rec": 1.0,
-        "recyd": 4.0,
-        "td": 0.0
-       }
-      ],
-      "picks": [
-       {
-        "label": "리셉션 4개 이상",
-        "market": "receptions",
-        "prob_out": 67.2,
-        "prob_play": 61.6
-       },
-       {
-        "label": "리시빙 50야드 이상",
-        "market": "rec_yds",
-        "prob_out": 63.5,
-        "prob_play": 58.3
-       },
-       {
-        "label": "애니타임 터치다운",
-        "market": "td",
-        "prob_out": 41.6,
-        "prob_play": 39.6
-       }
-      ],
-      "mu_play": 64.6,
-      "mu_out": 71.7,
+      "mu_play": 68.1,
+      "mu_out": 74.1,
       "stat": "rec_yds"
      }
     }
@@ -3720,10 +3618,17 @@
      "injury": ""
     },
     {
+     "player_display_name": "Brenton Strange",
+     "team": "JAX",
+     "position": "TE",
+     "status": "Active",
+     "injury": ""
+    },
+    {
      "player_display_name": "Brian Thomas Jr.",
      "team": "JAX",
      "position": "WR",
-     "status": "Questionable",
+     "status": "Out",
      "injury": "Hamstring"
     },
     {
@@ -3751,8 +3656,8 @@
      "player_display_name": "Josh Cameron",
      "team": "JAX",
      "position": "WR",
-     "status": "Questionable",
-     "injury": "Neck"
+     "status": "Active",
+     "injury": ""
     },
     {
      "player_display_name": "Robert Henry Jr.",
@@ -3765,8 +3670,8 @@
      "player_display_name": "Nate Boerkircher",
      "team": "JAX",
      "position": "TE",
-     "status": "Questionable",
-     "injury": "Illness"
+     "status": "Active",
+     "injury": ""
     }
    ],
    "best15_prob": [
@@ -3780,7 +3685,7 @@
      "market": "receptions",
      "line": 3.5,
      "label": "리셉션 4개 이상",
-     "prob": 67.1,
+     "prob": 68.3,
      "status": "Active",
      "game_id": "2026_17_WAS_JAX",
      "detail": {
@@ -3813,7 +3718,7 @@
       ],
       "need": 4.0,
       "recent_hits": 4,
-      "mu": 4.8,
+      "mu": 5.0,
       "def_rank": 4.0,
       "def_allowed": 13.1,
       "carry_share": 0.008,
@@ -3821,105 +3726,33 @@
       "rz_share": 0.169,
       "implied_total": 25.0,
       "spread": 6.5,
-      "wind": 6.0,
+      "wind": 5.0,
       "td_rate": 0.25,
       "role": {
        "kind": "recs",
        "team_pass": 29.8,
-       "share": 0.254,
-       "exp_tgt": 7.2,
+       "share": 0.273,
+       "exp_tgt": 7.7,
        "ypt": 7.76,
        "catch": 0.62,
        "def": 0.98,
-       "role_mu": 4.4,
+       "role_mu": 4.8,
        "model_mu": 4.8
       },
       "range": [
-       3.0,
-       6.2
+       3.1,
+       6.5
       ],
-      "new_role": false,
+      "new_role": true,
       "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
+      "conf": "low",
+      "conf_why": [
+       "role"
+      ]
      }
     },
     {
      "rank": 2,
-     "player_id": "00-0034960",
-     "name": "Jakobi Meyers",
-     "pos": "WR",
-     "team": "JAX",
-     "opp": "WAS",
-     "market": "rec_yds",
-     "line": 39.5,
-     "label": "리시빙 40야드 이상",
-     "prob": 65.3,
-     "status": "Active",
-     "game_id": "2026_17_WAS_JAX",
-     "detail": {
-      "recent": [
-       {
-        "wk": 12,
-        "opp": "TEN",
-        "val": 60.0
-       },
-       {
-        "wk": 13,
-        "opp": "CHI",
-        "val": 83.0
-       },
-       {
-        "wk": 14,
-        "opp": "PIT",
-        "val": 88.0
-       },
-       {
-        "wk": 15,
-        "opp": "HOU",
-        "val": 0.0
-       },
-       {
-        "wk": 16,
-        "opp": "DAL",
-        "val": 41.0
-       }
-      ],
-      "need": 40.0,
-      "recent_hits": 4,
-      "mu": 59.6,
-      "def_rank": 13.0,
-      "def_allowed": 153.4,
-      "carry_share": 0.008,
-      "tgt_share": 0.254,
-      "rz_share": 0.169,
-      "implied_total": 25.0,
-      "spread": 6.5,
-      "wind": 6.0,
-      "td_rate": 0.25,
-      "role": {
-       "kind": "rec",
-       "team_pass": 29.8,
-       "share": 0.254,
-       "exp_tgt": 7.2,
-       "ypt": 7.76,
-       "catch": 0.62,
-       "def": 0.98,
-       "role_mu": 54.8,
-       "model_mu": 59.6
-      },
-      "range": [
-       32.0,
-       79.0
-      ],
-      "new_role": false,
-      "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
-     }
-    },
-    {
-     "rank": 3,
      "player_id": "00-0038606",
      "name": "Parker Washington",
      "pos": "WR",
@@ -3928,7 +3761,7 @@
      "market": "receptions",
      "line": 3.5,
      "label": "리셉션 4개 이상",
-     "prob": 61.6,
+     "prob": 67.7,
      "status": "Active",
      "game_id": "2026_17_WAS_JAX",
      "detail": {
@@ -3961,7 +3794,7 @@
       ],
       "need": 4.0,
       "recent_hits": 3,
-      "mu": 4.4,
+      "mu": 4.9,
       "def_rank": 4.0,
       "def_allowed": 13.1,
       "carry_share": 0.005,
@@ -3969,22 +3802,98 @@
       "rz_share": 0.107,
       "implied_total": 25.0,
       "spread": 6.5,
-      "wind": 6.0,
+      "wind": 5.0,
       "td_rate": 0.5,
       "role": {
        "kind": "recs",
        "team_pass": 29.8,
-       "share": 0.284,
-       "exp_tgt": 8.0,
+       "share": 0.305,
+       "exp_tgt": 8.6,
        "ypt": 8.86,
        "catch": 0.57,
        "def": 0.98,
-       "role_mu": 4.5,
-       "model_mu": 4.4
+       "role_mu": 4.9,
+       "model_mu": 4.5
       },
       "range": [
-       2.8,
-       5.9
+       3.1,
+       6.4
+      ],
+      "new_role": true,
+      "qb_ctx": false,
+      "conf": "low",
+      "conf_why": [
+       "role"
+      ]
+     }
+    },
+    {
+     "rank": 3,
+     "player_id": "00-0041040",
+     "name": "Antonio Williams",
+     "pos": "WR",
+     "team": "WAS",
+     "opp": "JAX",
+     "market": "rec_yds",
+     "line": 39.5,
+     "label": "리시빙 40야드 이상",
+     "prob": 61.8,
+     "status": "",
+     "game_id": "2026_17_WAS_JAX",
+     "detail": {
+      "recent": [
+       {
+        "wk": 10,
+        "opp": "NYG",
+        "val": 42.0
+       },
+       {
+        "wk": 11,
+        "opp": "CIN",
+        "val": 122.0
+       },
+       {
+        "wk": 12,
+        "opp": "ARI",
+        "val": 32.0
+       },
+       {
+        "wk": 15,
+        "opp": "ATL",
+        "val": 46.0
+       },
+       {
+        "wk": 16,
+        "opp": "MIN",
+        "val": 103.0
+       }
+      ],
+      "need": 40.0,
+      "recent_hits": 4,
+      "mu": 53.0,
+      "def_rank": 15.0,
+      "def_allowed": 147.4,
+      "carry_share": 0.0,
+      "tgt_share": 0.217,
+      "rz_share": 0.026,
+      "implied_total": 18.5,
+      "spread": -6.5,
+      "wind": 5.0,
+      "td_rate": 0.286,
+      "role": {
+       "kind": "rec",
+       "team_pass": 27.2,
+       "share": 0.217,
+       "exp_tgt": 5.6,
+       "ypt": 8.96,
+       "catch": 0.71,
+       "def": 0.92,
+       "role_mu": 46.0,
+       "model_mu": 53.0
+      },
+      "range": [
+       27.0,
+       76.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -4035,7 +3944,7 @@
       ],
       "need": 4.0,
       "recent_hits": 4,
-      "mu": 4.1,
+      "mu": 4.2,
       "def_rank": 6.0,
       "def_allowed": 12.8,
       "carry_share": 0.0,
@@ -4043,7 +3952,7 @@
       "rz_share": 0.026,
       "implied_total": 18.5,
       "spread": -6.5,
-      "wind": 6.0,
+      "wind": 5.0,
       "td_rate": 0.286,
       "role": {
        "kind": "recs",
@@ -4054,7 +3963,7 @@
        "catch": 0.71,
        "def": 0.92,
        "role_mu": 4.0,
-       "model_mu": 4.1
+       "model_mu": 4.2
       },
       "range": [
        2.7,
@@ -4068,79 +3977,6 @@
     },
     {
      "rank": 5,
-     "player_id": "00-0040719",
-     "name": "Bhayshul Tuten",
-     "pos": "RB",
-     "team": "JAX",
-     "opp": "WAS",
-     "market": "rush_yds",
-     "line": 39.5,
-     "label": "러싱 40야드 이상",
-     "prob": 60.8,
-     "status": "Active",
-     "game_id": "2026_17_WAS_JAX",
-     "detail": {
-      "recent": [
-       {
-        "wk": 10,
-        "opp": "TEN",
-        "val": 88.0
-       },
-       {
-        "wk": 11,
-        "opp": "NYG",
-        "val": 33.0
-       },
-       {
-        "wk": 14,
-        "opp": "PIT",
-        "val": 79.0
-       },
-       {
-        "wk": 15,
-        "opp": "HOU",
-        "val": 70.0
-       },
-       {
-        "wk": 16,
-        "opp": "DAL",
-        "val": 55.0
-       }
-      ],
-      "need": 40.0,
-      "recent_hits": 4,
-      "mu": 52.7,
-      "def_rank": 17.0,
-      "def_allowed": 95.1,
-      "carry_share": 0.501,
-      "tgt_share": 0.055,
-      "rz_share": 0.316,
-      "implied_total": 25.0,
-      "spread": 6.5,
-      "wind": 6.0,
-      "td_rate": 0.688,
-      "role": {
-       "kind": "rush",
-       "team_car": 33.1,
-       "share": 0.501,
-       "exp_car": 16.6,
-       "ypc": 4.15,
-       "def": 0.89,
-       "role_mu": 61.5,
-       "model_mu": 52.7
-      },
-      "range": [
-       28.0,
-       75.0
-      ],
-      "new_role": false,
-      "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
-     }
-    },
-    {
-     "rank": 6,
      "player_id": "00-0040242",
      "name": "Jacory Croskey-Merritt",
      "pos": "RB",
@@ -4149,7 +3985,7 @@
      "market": "rush_yds",
      "line": 49.5,
      "label": "러싱 50야드 이상",
-     "prob": 60.3,
+     "prob": 60.1,
      "status": "",
      "game_id": "2026_17_WAS_JAX",
      "detail": {
@@ -4190,7 +4026,7 @@
       "rz_share": 0.616,
       "implied_total": 18.5,
       "spread": -6.5,
-      "wind": 6.0,
+      "wind": 5.0,
       "td_rate": 0.562,
       "role": {
        "kind": "rush",
@@ -4213,155 +4049,82 @@
      }
     },
     {
-     "rank": 7,
-     "player_id": "00-0041040",
-     "name": "Antonio Williams",
-     "pos": "WR",
-     "team": "WAS",
-     "opp": "JAX",
-     "market": "rec_yds",
-     "line": 39.5,
-     "label": "리시빙 40야드 이상",
-     "prob": 60.3,
-     "status": "",
-     "game_id": "2026_17_WAS_JAX",
-     "detail": {
-      "recent": [
-       {
-        "wk": 10,
-        "opp": "NYG",
-        "val": 42.0
-       },
-       {
-        "wk": 11,
-        "opp": "CIN",
-        "val": 122.0
-       },
-       {
-        "wk": 12,
-        "opp": "ARI",
-        "val": 32.0
-       },
-       {
-        "wk": 15,
-        "opp": "ATL",
-        "val": 46.0
-       },
-       {
-        "wk": 16,
-        "opp": "MIN",
-        "val": 103.0
-       }
-      ],
-      "need": 40.0,
-      "recent_hits": 4,
-      "mu": 51.5,
-      "def_rank": 15.0,
-      "def_allowed": 147.4,
-      "carry_share": 0.0,
-      "tgt_share": 0.217,
-      "rz_share": 0.026,
-      "implied_total": 18.5,
-      "spread": -6.5,
-      "wind": 6.0,
-      "td_rate": 0.286,
-      "role": {
-       "kind": "rec",
-       "team_pass": 27.2,
-       "share": 0.217,
-       "exp_tgt": 5.6,
-       "ypt": 8.96,
-       "catch": 0.71,
-       "def": 0.92,
-       "role_mu": 46.0,
-       "model_mu": 51.5
-      },
-      "range": [
-       26.0,
-       74.0
-      ],
-      "new_role": false,
-      "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
-     }
-    },
-    {
-     "rank": 8,
-     "player_id": "00-0038606",
-     "name": "Parker Washington",
-     "pos": "WR",
+     "rank": 6,
+     "player_id": "00-0040719",
+     "name": "Bhayshul Tuten",
+     "pos": "RB",
      "team": "JAX",
      "opp": "WAS",
-     "market": "rec_yds",
-     "line": 49.5,
-     "label": "리시빙 50야드 이상",
-     "prob": 58.3,
+     "market": "rush_yds",
+     "line": 39.5,
+     "label": "러싱 40야드 이상",
+     "prob": 60.9,
      "status": "Active",
      "game_id": "2026_17_WAS_JAX",
      "detail": {
       "recent": [
        {
-        "wk": 9,
-        "opp": "BAL",
-        "val": 61.0
-       },
-       {
         "wk": 10,
         "opp": "TEN",
-        "val": 152.0
+        "val": 88.0
        },
        {
         "wk": 11,
         "opp": "NYG",
-        "val": 103.0
+        "val": 33.0
+       },
+       {
+        "wk": 14,
+        "opp": "PIT",
+        "val": 79.0
        },
        {
         "wk": 15,
         "opp": "HOU",
-        "val": 33.0
+        "val": 70.0
        },
        {
         "wk": 16,
         "opp": "DAL",
-        "val": 4.0
+        "val": 55.0
        }
       ],
-      "need": 50.0,
-      "recent_hits": 3,
-      "mu": 64.6,
-      "def_rank": 13.0,
-      "def_allowed": 153.4,
-      "carry_share": 0.005,
-      "tgt_share": 0.284,
-      "rz_share": 0.107,
+      "need": 40.0,
+      "recent_hits": 4,
+      "mu": 53.0,
+      "def_rank": 17.0,
+      "def_allowed": 95.1,
+      "carry_share": 0.501,
+      "tgt_share": 0.055,
+      "rz_share": 0.316,
       "implied_total": 25.0,
       "spread": 6.5,
-      "wind": 6.0,
-      "td_rate": 0.5,
+      "wind": 5.0,
+      "td_rate": 0.688,
       "role": {
-       "kind": "rec",
-       "team_pass": 29.8,
-       "share": 0.284,
-       "exp_tgt": 8.0,
-       "ypt": 8.86,
-       "catch": 0.57,
-       "def": 0.98,
-       "role_mu": 69.8,
-       "model_mu": 64.6
+       "kind": "rush",
+       "team_car": 33.1,
+       "share": 0.501,
+       "exp_car": 16.6,
+       "ypc": 4.15,
+       "def": 0.89,
+       "role_mu": 61.5,
+       "model_mu": 53.0
       },
       "range": [
-       34.0,
-       85.0
+       28.0,
+       76.0
       ],
-      "new_role": false,
+      "new_role": true,
       "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
+      "conf": "low",
+      "conf_why": [
+       "role"
+      ]
      }
     },
     {
-     "rank": 9,
+     "rank": 7,
      "player_id": "00-0036971",
      "name": "Trevor Lawrence",
      "pos": "QB",
@@ -4411,7 +4174,7 @@
       "rz_share": 0.156,
       "implied_total": 25.0,
       "spread": 6.5,
-      "wind": 6.0,
+      "wind": 5.0,
       "td_rate": 0.125,
       "role": null,
       "range": [
@@ -4425,6 +4188,158 @@
      }
     },
     {
+     "rank": 8,
+     "player_id": "00-0038606",
+     "name": "Parker Washington",
+     "pos": "WR",
+     "team": "JAX",
+     "opp": "WAS",
+     "market": "rec_yds",
+     "line": 59.5,
+     "label": "리시빙 60야드 이상",
+     "prob": 55.6,
+     "status": "Active",
+     "game_id": "2026_17_WAS_JAX",
+     "detail": {
+      "recent": [
+       {
+        "wk": 9,
+        "opp": "BAL",
+        "val": 61.0
+       },
+       {
+        "wk": 10,
+        "opp": "TEN",
+        "val": 152.0
+       },
+       {
+        "wk": 11,
+        "opp": "NYG",
+        "val": 103.0
+       },
+       {
+        "wk": 15,
+        "opp": "HOU",
+        "val": 33.0
+       },
+       {
+        "wk": 16,
+        "opp": "DAL",
+        "val": 4.0
+       }
+      ],
+      "need": 60.0,
+      "recent_hits": 3,
+      "mu": 74.1,
+      "def_rank": 13.0,
+      "def_allowed": 153.4,
+      "carry_share": 0.005,
+      "tgt_share": 0.284,
+      "rz_share": 0.107,
+      "implied_total": 25.0,
+      "spread": 6.5,
+      "wind": 5.0,
+      "td_rate": 0.5,
+      "role": {
+       "kind": "rec",
+       "team_pass": 29.8,
+       "share": 0.305,
+       "exp_tgt": 8.6,
+       "ypt": 8.86,
+       "catch": 0.57,
+       "def": 0.98,
+       "role_mu": 75.0,
+       "model_mu": 68.1
+      },
+      "range": [
+       39.0,
+       98.0
+      ],
+      "new_role": true,
+      "qb_ctx": false,
+      "conf": "low",
+      "conf_why": [
+       "role"
+      ]
+     }
+    },
+    {
+     "rank": 9,
+     "player_id": "00-0034960",
+     "name": "Jakobi Meyers",
+     "pos": "WR",
+     "team": "JAX",
+     "opp": "WAS",
+     "market": "rec_yds",
+     "line": 49.5,
+     "label": "리시빙 50야드 이상",
+     "prob": 55.5,
+     "status": "Active",
+     "game_id": "2026_17_WAS_JAX",
+     "detail": {
+      "recent": [
+       {
+        "wk": 12,
+        "opp": "TEN",
+        "val": 60.0
+       },
+       {
+        "wk": 13,
+        "opp": "CHI",
+        "val": 83.0
+       },
+       {
+        "wk": 14,
+        "opp": "PIT",
+        "val": 88.0
+       },
+       {
+        "wk": 15,
+        "opp": "HOU",
+        "val": 0.0
+       },
+       {
+        "wk": 16,
+        "opp": "DAL",
+        "val": 41.0
+       }
+      ],
+      "need": 50.0,
+      "recent_hits": 3,
+      "mu": 61.7,
+      "def_rank": 13.0,
+      "def_allowed": 153.4,
+      "carry_share": 0.008,
+      "tgt_share": 0.254,
+      "rz_share": 0.169,
+      "implied_total": 25.0,
+      "spread": 6.5,
+      "wind": 5.0,
+      "td_rate": 0.25,
+      "role": {
+       "kind": "rec",
+       "team_pass": 29.8,
+       "share": 0.273,
+       "exp_tgt": 7.7,
+       "ypt": 7.76,
+       "catch": 0.62,
+       "def": 0.98,
+       "role_mu": 58.9,
+       "model_mu": 60.0
+      },
+      "range": [
+       33.0,
+       81.0
+      ],
+      "new_role": true,
+      "qb_ctx": false,
+      "conf": "low",
+      "conf_why": [
+       "role"
+      ]
+     }
+    },
+    {
      "rank": 10,
      "player_id": "00-0040719",
      "name": "Bhayshul Tuten",
@@ -4434,7 +4349,7 @@
      "market": "td",
      "line": null,
      "label": "애니타임 터치다운",
-     "prob": 42.3,
+     "prob": 42.5,
      "status": "Active",
      "game_id": "2026_17_WAS_JAX",
      "detail": {
@@ -4475,14 +4390,16 @@
       "rz_share": 0.316,
       "implied_total": 25.0,
       "spread": 6.5,
-      "wind": 6.0,
+      "wind": 5.0,
       "td_rate": 0.688,
       "role": null,
       "range": null,
-      "new_role": false,
+      "new_role": true,
       "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
+      "conf": "low",
+      "conf_why": [
+       "role"
+      ]
      }
     },
     {
@@ -4495,7 +4412,7 @@
      "market": "td",
      "line": null,
      "label": "애니타임 터치다운",
-     "prob": 39.6,
+     "prob": 41.8,
      "status": "Active",
      "game_id": "2026_17_WAS_JAX",
      "detail": {
@@ -4536,79 +4453,20 @@
       "rz_share": 0.107,
       "implied_total": 25.0,
       "spread": 6.5,
-      "wind": 6.0,
+      "wind": 5.0,
       "td_rate": 0.5,
       "role": null,
       "range": null,
-      "new_role": false,
+      "new_role": true,
       "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
+      "conf": "low",
+      "conf_why": [
+       "role"
+      ]
      }
     },
     {
      "rank": 12,
-     "player_id": "00-0034960",
-     "name": "Jakobi Meyers",
-     "pos": "WR",
-     "team": "JAX",
-     "opp": "WAS",
-     "market": "td",
-     "line": null,
-     "label": "애니타임 터치다운",
-     "prob": 37.1,
-     "status": "Active",
-     "game_id": "2026_17_WAS_JAX",
-     "detail": {
-      "recent": [
-       {
-        "wk": 12,
-        "opp": "TEN",
-        "val": 0.0
-       },
-       {
-        "wk": 13,
-        "opp": "CHI",
-        "val": 0.0
-       },
-       {
-        "wk": 14,
-        "opp": "PIT",
-        "val": 1.0
-       },
-       {
-        "wk": 15,
-        "opp": "HOU",
-        "val": 0.0
-       },
-       {
-        "wk": 16,
-        "opp": "DAL",
-        "val": 1.0
-       }
-      ],
-      "need": null,
-      "recent_hits": 2,
-      "mu": null,
-      "def_rank": 15.0,
-      "def_allowed": 1.0,
-      "carry_share": 0.008,
-      "tgt_share": 0.254,
-      "rz_share": 0.169,
-      "implied_total": 25.0,
-      "spread": 6.5,
-      "wind": 6.0,
-      "td_rate": 0.25,
-      "role": null,
-      "range": null,
-      "new_role": false,
-      "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
-     }
-    },
-    {
-     "rank": 13,
      "player_id": "00-0040242",
      "name": "Jacory Croskey-Merritt",
      "pos": "RB",
@@ -4658,7 +4516,7 @@
       "rz_share": 0.616,
       "implied_total": 18.5,
       "spread": -6.5,
-      "wind": 6.0,
+      "wind": 5.0,
       "td_rate": 0.562,
       "role": null,
       "range": null,
@@ -4666,6 +4524,69 @@
       "qb_ctx": false,
       "conf": "high",
       "conf_why": []
+     }
+    },
+    {
+     "rank": 13,
+     "player_id": "00-0034960",
+     "name": "Jakobi Meyers",
+     "pos": "WR",
+     "team": "JAX",
+     "opp": "WAS",
+     "market": "td",
+     "line": null,
+     "label": "애니타임 터치다운",
+     "prob": 39.2,
+     "status": "Active",
+     "game_id": "2026_17_WAS_JAX",
+     "detail": {
+      "recent": [
+       {
+        "wk": 12,
+        "opp": "TEN",
+        "val": 0.0
+       },
+       {
+        "wk": 13,
+        "opp": "CHI",
+        "val": 0.0
+       },
+       {
+        "wk": 14,
+        "opp": "PIT",
+        "val": 1.0
+       },
+       {
+        "wk": 15,
+        "opp": "HOU",
+        "val": 0.0
+       },
+       {
+        "wk": 16,
+        "opp": "DAL",
+        "val": 1.0
+       }
+      ],
+      "need": null,
+      "recent_hits": 2,
+      "mu": null,
+      "def_rank": 15.0,
+      "def_allowed": 1.0,
+      "carry_share": 0.008,
+      "tgt_share": 0.254,
+      "rz_share": 0.169,
+      "implied_total": 25.0,
+      "spread": 6.5,
+      "wind": 5.0,
+      "td_rate": 0.25,
+      "role": null,
+      "range": null,
+      "new_role": true,
+      "qb_ctx": false,
+      "conf": "low",
+      "conf_why": [
+       "role"
+      ]
      }
     },
     {
@@ -4678,7 +4599,7 @@
      "market": "td",
      "line": null,
      "label": "애니타임 터치다운",
-     "prob": 32.0,
+     "prob": 32.2,
      "status": "Active",
      "game_id": "2026_17_WAS_JAX",
      "detail": {
@@ -4719,14 +4640,16 @@
       "rz_share": 0.209,
       "implied_total": 25.0,
       "spread": 6.5,
-      "wind": 6.0,
+      "wind": 5.0,
       "td_rate": 0.25,
       "role": null,
       "range": null,
-      "new_role": false,
+      "new_role": true,
       "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
+      "conf": "low",
+      "conf_why": [
+       "role"
+      ]
      }
     },
     {
@@ -4739,7 +4662,7 @@
      "market": "td",
      "line": null,
      "label": "애니타임 터치다운",
-     "prob": 26.1,
+     "prob": 26.3,
      "status": "Questionable",
      "game_id": "2026_17_WAS_JAX",
      "detail": {
@@ -4780,7 +4703,7 @@
       "rz_share": 0.059,
       "implied_total": 18.5,
       "spread": -6.5,
-      "wind": 6.0,
+      "wind": 5.0,
       "td_rate": 0.312,
       "role": null,
       "range": null,
@@ -6273,9 +6196,9 @@
     "home": 21.5
    },
    "weather": {
-    "temp_f": 49,
+    "temp_f": 52,
     "wind_mph": 10,
-    "precip_pct": 0
+    "precip_pct": 1
    },
    "notes": [],
    "scenarios": [
@@ -6803,13 +6726,6 @@
      "player_display_name": "Jahan Dotson",
      "team": "ATL",
      "position": "WR",
-     "status": "Active",
-     "injury": ""
-    },
-    {
-     "player_display_name": "Brian Robinson",
-     "team": "ATL",
-     "position": "RB",
      "status": "Active",
      "injury": ""
     },
@@ -8239,143 +8155,6 @@
      }
     },
     {
-     "player_id": "00-0038797",
-     "name": "Emanuel Wilson",
-     "pos": "RB",
-     "team": "SEA",
-     "status": "Questionable",
-     "injury": "Shoulder",
-     "carry_share": 0.466,
-     "tgt_share": 0.076,
-     "own_picks": [
-      {
-       "label": "러싱 50야드 이상",
-       "prob": 58.7
-      },
-      {
-       "label": "애니타임 터치다운",
-       "prob": 32.3
-      }
-     ],
-     "effects": [
-      {
-       "player_id": "00-0039165",
-       "name": "Zach Charbonnet",
-       "label": "러싱 50야드 이상",
-       "market": "rush_yds",
-       "line": 49.5,
-       "prob_play": 63.6,
-       "prob_out": 83.6
-      },
-      {
-       "player_id": "00-0039165",
-       "name": "Zach Charbonnet",
-       "label": "애니타임 터치다운",
-       "market": "td",
-       "line": null,
-       "prob_play": 39.6,
-       "prob_out": 53.4
-      },
-      {
-       "player_id": "00-0038543",
-       "name": "Jaxon Smith-Njigba",
-       "label": "리시빙 60야드 이상",
-       "market": "rec_yds",
-       "line": 59.5,
-       "prob_play": 61.8,
-       "prob_out": 64.1
-      },
-      {
-       "player_id": "00-0038543",
-       "name": "Jaxon Smith-Njigba",
-       "label": "애니타임 터치다운",
-       "market": "td",
-       "line": null,
-       "prob_play": 45.7,
-       "prob_out": 47.4
-      },
-      {
-       "player_id": "00-0033908",
-       "name": "Cooper Kupp",
-       "label": "애니타임 터치다운",
-       "market": "td",
-       "line": null,
-       "prob_play": 29.9,
-       "prob_out": 31.2
-      },
-      {
-       "player_id": "00-0039793",
-       "name": "AJ Barner",
-       "label": "애니타임 터치다운",
-       "market": "td",
-       "line": null,
-       "prob_play": 27.7,
-       "prob_out": 28.7
-      }
-     ],
-     "replacement": {
-      "name": "Zach Charbonnet",
-      "pos": "RB",
-      "team": "SEA",
-      "games": 7,
-      "rush_yds": 488.0,
-      "rec_yds": 72.0,
-      "rec": 12.0,
-      "tds": 3.0,
-      "carry_share": 0.511,
-      "tgt_share": 0.088,
-      "last3": [
-       {
-        "wk": 13,
-        "opp": "DAL",
-        "car": 23.0,
-        "rush": 111.0,
-        "tgt": 2.0,
-        "rec": 2.0,
-        "recyd": 14.0,
-        "td": 2.0
-       },
-       {
-        "wk": 14,
-        "opp": "NYG",
-        "car": 18.0,
-        "rush": 65.0,
-        "tgt": 2.0,
-        "rec": 2.0,
-        "recyd": 24.0,
-        "td": 1.0
-       },
-       {
-        "wk": 15,
-        "opp": "PHI",
-        "car": 15.0,
-        "rush": 60.0,
-        "tgt": 2.0,
-        "rec": 1.0,
-        "recyd": 7.0,
-        "td": 0.0
-       }
-      ],
-      "picks": [
-       {
-        "label": "러싱 90야드 이상",
-        "market": "rush_yds",
-        "prob_out": 60.1,
-        "prob_play": 27.8
-       },
-       {
-        "label": "애니타임 터치다운",
-        "market": "td",
-        "prob_out": 53.4,
-        "prob_play": 39.6
-       }
-      ],
-      "mu_play": 71.0,
-      "mu_out": 119.6,
-      "stat": "rush_yds"
-     }
-    },
-    {
      "player_id": "00-0039165",
      "name": "Zach Charbonnet",
      "pos": "RB",
@@ -8622,8 +8401,8 @@
      "player_display_name": "Emanuel Wilson",
      "team": "SEA",
      "position": "RB",
-     "status": "Questionable",
-     "injury": "Shoulder"
+     "status": "Active",
+     "injury": ""
     },
     {
      "player_display_name": "Brycen Tremayne",
@@ -9292,7 +9071,7 @@
      "line": 49.5,
      "label": "러싱 50야드 이상",
      "prob": 58.7,
-     "status": "Questionable",
+     "status": "Active",
      "game_id": "2026_17_SEA_CAR",
      "detail": {
       "recent": [
@@ -9350,10 +9129,8 @@
       ],
       "new_role": false,
       "qb_ctx": false,
-      "conf": "mid",
-      "conf_why": [
-       "status"
-      ]
+      "conf": "high",
+      "conf_why": []
      }
     },
     {
@@ -9769,7 +9546,138 @@
     "precip_pct": 0
    },
    "notes": [],
-   "scenarios": [],
+   "scenarios": [
+    {
+     "player_id": "00-0041037",
+     "name": "Denzel Boston",
+     "pos": "WR",
+     "team": "CLE",
+     "status": "Questionable",
+     "injury": "Hamstring",
+     "carry_share": 0.0,
+     "tgt_share": 0.162,
+     "own_picks": [
+      {
+       "label": "애니타임 터치다운",
+       "prob": 27.1
+      }
+     ],
+     "effects": [
+      {
+       "player_id": "00-0040663",
+       "name": "Harold Fannin Jr.",
+       "label": "리셉션 5개 이상",
+       "market": "receptions",
+       "line": 4.5,
+       "prob_play": 59.5,
+       "prob_out": 64.9
+      },
+      {
+       "player_id": "00-0040663",
+       "name": "Harold Fannin Jr.",
+       "label": "리시빙 40야드 이상",
+       "market": "rec_yds",
+       "line": 39.5,
+       "prob_play": 65.9,
+       "prob_out": 70.8
+      },
+      {
+       "player_id": "00-0040663",
+       "name": "Harold Fannin Jr.",
+       "label": "애니타임 터치다운",
+       "market": "td",
+       "line": null,
+       "prob_play": 30.6,
+       "prob_out": 33.5
+      },
+      {
+       "player_id": "00-0041547",
+       "name": "KC Concepcion",
+       "label": "애니타임 터치다운",
+       "market": "td",
+       "line": null,
+       "prob_play": 29.1,
+       "prob_out": 31.8
+      },
+      {
+       "player_id": "00-0040162",
+       "name": "Dylan Sampson",
+       "label": "애니타임 터치다운",
+       "market": "td",
+       "line": null,
+       "prob_play": 29.0,
+       "prob_out": 30.2
+      }
+     ],
+     "replacement": {
+      "name": "KC Concepcion",
+      "pos": "WR",
+      "team": "CLE",
+      "games": 15,
+      "rush_yds": 44.0,
+      "rec_yds": 744.0,
+      "rec": 62.0,
+      "tds": 3.0,
+      "carry_share": 0.015,
+      "tgt_share": 0.2,
+      "last3": [
+       {
+        "wk": 14,
+        "opp": "ATL",
+        "car": 0.0,
+        "rush": 0.0,
+        "tgt": 10.0,
+        "rec": 9.0,
+        "recyd": 79.0,
+        "td": 0.0
+       },
+       {
+        "wk": 15,
+        "opp": "NYG",
+        "car": 0.0,
+        "rush": 0.0,
+        "tgt": 3.0,
+        "rec": 2.0,
+        "recyd": 36.0,
+        "td": 0.0
+       },
+       {
+        "wk": 16,
+        "opp": "BAL",
+        "car": 0.0,
+        "rush": 0.0,
+        "tgt": 7.0,
+        "rec": 3.0,
+        "recyd": 25.0,
+        "td": 0.0
+       }
+      ],
+      "picks": [
+       {
+        "label": "리시빙 40야드 이상",
+        "market": "rec_yds",
+        "prob_out": 61.0,
+        "prob_play": 54.9
+       },
+       {
+        "label": "리셉션 4개 이상",
+        "market": "receptions",
+        "prob_out": 60.6,
+        "prob_play": 51.8
+       },
+       {
+        "label": "애니타임 터치다운",
+        "market": "td",
+        "prob_out": 31.8,
+        "prob_play": 29.1
+       }
+      ],
+      "mu_play": 46.5,
+      "mu_out": 52.3,
+      "stat": "rec_yds"
+     }
+    }
+   ],
    "teams": {
     "IND": {
      "pass_att": 29.0,
@@ -9829,13 +9737,6 @@
      "injury": ""
     },
     {
-     "player_display_name": "Jerry Jeudy",
-     "team": "CLE",
-     "position": "WR",
-     "status": "Active",
-     "injury": ""
-    },
-    {
      "player_display_name": "Tylan Wallace",
      "team": "CLE",
      "position": "WR",
@@ -9890,6 +9791,13 @@
      "position": "WR",
      "status": "Active",
      "injury": ""
+    },
+    {
+     "player_display_name": "Denzel Boston",
+     "team": "CLE",
+     "position": "WR",
+     "status": "Questionable",
+     "injury": "Hamstring"
     },
     {
      "player_display_name": "Seth McGowan",
@@ -10884,7 +10792,7 @@
      "line": null,
      "label": "애니타임 터치다운",
      "prob": 27.1,
-     "status": "",
+     "status": "Questionable",
      "game_id": "2026_17_IND_CLE",
      "detail": {
       "recent": [
@@ -10932,6 +10840,7 @@
       "qb_ctx": true,
       "conf": "mid",
       "conf_why": [
+       "status",
        "qb_mid"
       ]
      }
@@ -10953,9 +10862,9 @@
     "home": 28.2
    },
    "weather": {
-    "temp_f": 61,
+    "temp_f": 62,
     "wind_mph": 10,
-    "precip_pct": 82
+    "precip_pct": 86
    },
    "notes": [
     {
@@ -11343,8 +11252,8 @@
      "player_display_name": "Darnell Mooney",
      "team": "NYG",
      "position": "WR",
-     "status": "Active",
-     "injury": ""
+     "status": "Questionable",
+     "injury": "Knee"
     },
     {
      "player_display_name": "CeeDee Lamb",
@@ -11378,13 +11287,6 @@
      "player_display_name": "KaVontae Turpin",
      "team": "DAL",
      "position": "WR",
-     "status": "Active",
-     "injury": ""
-    },
-    {
-     "player_display_name": "Isaiah Likely",
-     "team": "NYG",
-     "position": "TE",
      "status": "Active",
      "injury": ""
     },
@@ -11855,7 +11757,7 @@
      "line": 39.5,
      "label": "리시빙 40야드 이상",
      "prob": 62.3,
-     "status": "Active",
+     "status": "",
      "game_id": "2026_17_NYG_DAL",
      "detail": {
       "recent": [
@@ -11931,7 +11833,7 @@
      "line": 3.5,
      "label": "리셉션 4개 이상",
      "prob": 61.6,
-     "status": "Active",
+     "status": "",
      "game_id": "2026_17_NYG_DAL",
      "detail": {
       "recent": [
@@ -12514,7 +12416,7 @@
      "line": null,
      "label": "애니타임 터치다운",
      "prob": 46.4,
-     "status": "Active",
+     "status": "",
      "game_id": "2026_17_NYG_DAL",
      "detail": {
       "recent": [
@@ -12584,7 +12486,7 @@
    },
    "weather": {
     "temp_f": 73,
-    "wind_mph": 10,
+    "wind_mph": 9,
     "precip_pct": 0
    },
    "notes": [
@@ -12614,7 +12516,7 @@
       },
       {
        "label": "리시빙 50야드 이상",
-       "prob": 57.4
+       "prob": 56.9
       },
       {
        "label": "애니타임 터치다운",
@@ -12655,8 +12557,8 @@
        "label": "리시빙 50야드 이상",
        "market": "rec_yds",
        "line": 49.5,
-       "prob_play": 64.4,
-       "prob_out": 68.4
+       "prob_play": 64.0,
+       "prob_out": 68.1
       },
       {
        "player_id": "00-0037261",
@@ -12715,14 +12617,14 @@
        {
         "label": "리셉션 5개 이상",
         "market": "receptions",
-        "prob_out": 61.3,
-        "prob_play": 57.2
+        "prob_out": 61.4,
+        "prob_play": 57.4
        },
        {
         "label": "리시빙 60야드 이상",
         "market": "rec_yds",
         "prob_out": 59.9,
-        "prob_play": 55.0
+        "prob_play": 54.6
        },
        {
         "label": "애니타임 터치다운",
@@ -12731,8 +12633,8 @@
         "prob_play": 37.6
        }
       ],
-      "mu_play": 73.2,
-      "mu_out": 80.4,
+      "mu_play": 72.7,
+      "mu_out": 80.1,
       "stat": "rec_yds"
      }
     },
@@ -12756,7 +12658,7 @@
       },
       {
        "label": "애니타임 터치다운",
-       "prob": 31.6
+       "prob": 31.7
       }
      ],
      "effects": [
@@ -12775,8 +12677,8 @@
        "label": "리시빙 50야드 이상",
        "market": "rec_yds",
        "line": 49.5,
-       "prob_play": 64.4,
-       "prob_out": 67.2
+       "prob_play": 64.0,
+       "prob_out": 67.0
       },
       {
        "player_id": "00-0034827",
@@ -12784,8 +12686,8 @@
        "label": "리시빙 50야드 이상",
        "market": "rec_yds",
        "line": 49.5,
-       "prob_play": 57.4,
-       "prob_out": 60.0
+       "prob_play": 56.9,
+       "prob_out": 59.9
       },
       {
        "player_id": "00-0037261",
@@ -12844,110 +12746,6 @@
       "mu_play": 14.0,
       "mu_out": 15.2,
       "stat": "rec_yds"
-     }
-    },
-    {
-     "player_id": "00-0040198",
-     "name": "Ollie Gordon II",
-     "pos": "RB",
-     "team": "MIA",
-     "status": "Questionable",
-     "injury": "Ankle",
-     "carry_share": 0.579,
-     "tgt_share": 0.103,
-     "own_picks": [
-      {
-       "label": "러싱 40야드 이상",
-       "prob": 59.2
-      },
-      {
-       "label": "애니타임 터치다운",
-       "prob": 34.9
-      }
-     ],
-     "effects": [
-      {
-       "player_id": "00-0041523",
-       "name": "Caleb Douglas",
-       "label": "리시빙 40야드 이상",
-       "market": "rec_yds",
-       "line": 39.5,
-       "prob_play": 64.4,
-       "prob_out": 71.5
-      },
-      {
-       "player_id": "00-0041523",
-       "name": "Caleb Douglas",
-       "label": "리셉션 4개 이상",
-       "market": "receptions",
-       "line": 3.5,
-       "prob_play": 59.7,
-       "prob_out": 62.2
-      },
-      {
-       "player_id": "00-0041523",
-       "name": "Caleb Douglas",
-       "label": "애니타임 터치다운",
-       "market": "td",
-       "line": null,
-       "prob_play": 21.0,
-       "prob_out": 22.8
-      }
-     ],
-     "replacement": {
-      "name": "Kaytron Allen",
-      "pos": "RB",
-      "team": "MIA",
-      "games": 12,
-      "rush_yds": 147.0,
-      "rec_yds": 53.0,
-      "rec": 4.0,
-      "tds": 1.0,
-      "carry_share": 0.208,
-      "tgt_share": 0.016,
-      "last3": [
-       {
-        "wk": 14,
-        "opp": "CHI",
-        "car": 15.0,
-        "rush": 55.0,
-        "tgt": 2.0,
-        "rec": 1.0,
-        "recyd": 10.0,
-        "td": 0.0
-       },
-       {
-        "wk": 15,
-        "opp": "GB",
-        "car": 5.0,
-        "rush": 7.0,
-        "tgt": 0.0,
-        "rec": 0.0,
-        "recyd": 0.0,
-        "td": 0.0
-       },
-       {
-        "wk": 16,
-        "opp": "LAC",
-        "car": 7.0,
-        "rush": 25.0,
-        "tgt": 0.0,
-        "rec": 0.0,
-        "recyd": 0.0,
-        "td": 1.0
-       }
-      ],
-      "picks": [
-       {
-        "label": "애니타임 터치다운",
-        "market": "td",
-        "prob_out": 26.4,
-        "prob_play": 14.9
-       }
-      ],
-      "mu_play": 27.8,
-      "mu_out": 40.6,
-      "stat": "rush_yds"
      }
     }
    ],
@@ -13018,8 +12816,8 @@
      "player_display_name": "Jalen Reagor",
      "team": "MIA",
      "position": "WR",
-     "status": "Questionable",
-     "injury": "Groin"
+     "status": "Active",
+     "injury": ""
     },
     {
      "player_display_name": "James Cook",
@@ -13095,8 +12893,8 @@
      "player_display_name": "Ollie Gordon II",
      "team": "MIA",
      "position": "RB",
-     "status": "Questionable",
-     "injury": "Ankle"
+     "status": "Active",
+     "injury": ""
     },
     {
      "player_display_name": "Keleki Latu",
@@ -13145,7 +12943,7 @@
      "market": "td",
      "line": null,
      "label": "애니타임 터치다운",
-     "prob": 68.6,
+     "prob": 68.7,
      "status": "Active",
      "game_id": "2026_17_BUF_MIA",
      "detail": {
@@ -13186,7 +12984,7 @@
       "rz_share": 0.299,
       "implied_total": 30.0,
       "spread": 16.5,
-      "wind": 10.0,
+      "wind": 9.0,
       "td_rate": 0.75,
       "role": null,
       "range": null,
@@ -13247,7 +13045,7 @@
       "rz_share": 0.089,
       "implied_total": 30.0,
       "spread": 16.5,
-      "wind": 10.0,
+      "wind": 9.0,
       "td_rate": 0.312,
       "role": {
        "kind": "recs",
@@ -13262,7 +13060,7 @@
       },
       "range": [
        3.1,
-       6.4
+       6.5
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -13280,7 +13078,7 @@
      "market": "rec_yds",
      "line": 39.5,
      "label": "리시빙 40야드 이상",
-     "prob": 64.4,
+     "prob": 64.6,
      "status": "",
      "game_id": "2026_17_BUF_MIA",
      "detail": {
@@ -13313,7 +13111,7 @@
       ],
       "need": 40.0,
       "recent_hits": 3,
-      "mu": 58.6,
+      "mu": 58.7,
       "def_rank": 8.0,
       "def_allowed": 161.6,
       "carry_share": 0.0,
@@ -13321,7 +13119,7 @@
       "rz_share": 0.173,
       "implied_total": 13.5,
       "spread": -16.5,
-      "wind": 10.0,
+      "wind": 9.0,
       "td_rate": 0.154,
       "role": {
        "kind": "rec",
@@ -13332,7 +13130,7 @@
        "catch": 0.57,
        "def": 0.96,
        "role_mu": 75.1,
-       "model_mu": 55.1
+       "model_mu": 55.3
       },
       "range": [
        31.0,
@@ -13356,7 +13154,7 @@
      "market": "rec_yds",
      "line": 49.5,
      "label": "리시빙 50야드 이상",
-     "prob": 64.4,
+     "prob": 64.0,
      "status": "Active",
      "game_id": "2026_17_BUF_MIA",
      "detail": {
@@ -13389,7 +13187,7 @@
       ],
       "need": 50.0,
       "recent_hits": 4,
-      "mu": 73.2,
+      "mu": 72.7,
       "def_rank": 12.0,
       "def_allowed": 155.2,
       "carry_share": 0.02,
@@ -13397,7 +13195,7 @@
       "rz_share": 0.089,
       "implied_total": 30.0,
       "spread": 16.5,
-      "wind": 10.0,
+      "wind": 9.0,
       "td_rate": 0.312,
       "role": {
        "kind": "rec",
@@ -13408,11 +13206,11 @@
        "catch": 0.71,
        "def": 1.09,
        "role_mu": 65.7,
-       "model_mu": 73.2
+       "model_mu": 72.7
       },
       "range": [
        39.0,
-       97.0
+       96.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -13471,7 +13269,7 @@
       "rz_share": 0.096,
       "implied_total": 30.0,
       "spread": 16.5,
-      "wind": 10.0,
+      "wind": 9.0,
       "td_rate": 0.375,
       "role": {
        "kind": "recs",
@@ -13498,70 +13296,6 @@
     },
     {
      "rank": 6,
-     "player_id": "00-0034857",
-     "name": "Josh Allen",
-     "pos": "QB",
-     "team": "BUF",
-     "opp": "MIA",
-     "market": "pass_yds",
-     "line": 224.5,
-     "label": "패싱 225야드 이상",
-     "prob": 63.0,
-     "status": "Active",
-     "game_id": "2026_17_BUF_MIA",
-     "detail": {
-      "recent": [
-       {
-        "wk": 12,
-        "opp": "KC",
-        "val": 81.0
-       },
-       {
-        "wk": 13,
-        "opp": "NE",
-        "val": 217.0
-       },
-       {
-        "wk": 14,
-        "opp": "GB",
-        "val": 256.0
-       },
-       {
-        "wk": 15,
-        "opp": "CHI",
-        "val": 296.0
-       },
-       {
-        "wk": 16,
-        "opp": "DEN",
-        "val": 291.0
-       }
-      ],
-      "need": 225.0,
-      "recent_hits": 3,
-      "mu": 247.7,
-      "def_rank": 21.0,
-      "def_allowed": 219.8,
-      "carry_share": 0.22,
-      "tgt_share": 0.0,
-      "rz_share": 0.166,
-      "implied_total": 30.0,
-      "spread": 16.5,
-      "wind": 10.0,
-      "td_rate": 0.5,
-      "role": null,
-      "range": [
-       203.0,
-       303.0
-      ],
-      "new_role": false,
-      "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
-     }
-    },
-    {
-     "rank": 7,
      "player_id": "00-0034827",
      "name": "DJ Moore",
      "pos": "WR",
@@ -13611,7 +13345,7 @@
       "rz_share": 0.112,
       "implied_total": 30.0,
       "spread": 16.5,
-      "wind": 10.0,
+      "wind": 9.0,
       "td_rate": 0.562,
       "role": {
        "kind": "recs",
@@ -13634,6 +13368,70 @@
       "conf_why": [
        "status"
       ]
+     }
+    },
+    {
+     "rank": 7,
+     "player_id": "00-0034857",
+     "name": "Josh Allen",
+     "pos": "QB",
+     "team": "BUF",
+     "opp": "MIA",
+     "market": "pass_yds",
+     "line": 224.5,
+     "label": "패싱 225야드 이상",
+     "prob": 61.4,
+     "status": "Active",
+     "game_id": "2026_17_BUF_MIA",
+     "detail": {
+      "recent": [
+       {
+        "wk": 12,
+        "opp": "KC",
+        "val": 81.0
+       },
+       {
+        "wk": 13,
+        "opp": "NE",
+        "val": 217.0
+       },
+       {
+        "wk": 14,
+        "opp": "GB",
+        "val": 256.0
+       },
+       {
+        "wk": 15,
+        "opp": "CHI",
+        "val": 296.0
+       },
+       {
+        "wk": 16,
+        "opp": "DEN",
+        "val": 291.0
+       }
+      ],
+      "need": 225.0,
+      "recent_hits": 3,
+      "mu": 246.4,
+      "def_rank": 21.0,
+      "def_allowed": 219.8,
+      "carry_share": 0.22,
+      "tgt_share": 0.0,
+      "rz_share": 0.166,
+      "implied_total": 30.0,
+      "spread": 16.5,
+      "wind": 9.0,
+      "td_rate": 0.5,
+      "role": null,
+      "range": [
+       202.0,
+       301.0
+      ],
+      "new_role": false,
+      "qb_ctx": false,
+      "conf": "high",
+      "conf_why": []
      }
     },
     {
@@ -13687,7 +13485,7 @@
       "rz_share": 0.299,
       "implied_total": 30.0,
       "spread": 16.5,
-      "wind": 10.0,
+      "wind": 9.0,
       "td_rate": 0.75,
       "role": {
        "kind": "rush",
@@ -13760,7 +13558,7 @@
       "rz_share": 0.166,
       "implied_total": 30.0,
       "spread": 16.5,
-      "wind": 10.0,
+      "wind": 9.0,
       "td_rate": 0.5,
       "role": null,
       "range": [
@@ -13824,7 +13622,7 @@
       "rz_share": 0.173,
       "implied_total": 13.5,
       "spread": -16.5,
-      "wind": 10.0,
+      "wind": 9.0,
       "td_rate": 0.154,
       "role": {
        "kind": "recs",
@@ -13860,7 +13658,7 @@
      "line": 39.5,
      "label": "러싱 40야드 이상",
      "prob": 59.2,
-     "status": "Questionable",
+     "status": "Active",
      "game_id": "2026_17_BUF_MIA",
      "detail": {
       "recent": [
@@ -13892,7 +13690,7 @@
       ],
       "need": 40.0,
       "recent_hits": 4,
-      "mu": 49.7,
+      "mu": 49.8,
       "def_rank": 27.0,
       "def_allowed": 75.8,
       "carry_share": 0.579,
@@ -13900,7 +13698,7 @@
       "rz_share": 0.085,
       "implied_total": 13.5,
       "spread": -16.5,
-      "wind": 10.0,
+      "wind": 9.0,
       "td_rate": 0.312,
       "role": {
        "kind": "rush",
@@ -13910,7 +13708,7 @@
        "ypc": 4.13,
        "def": 1.0,
        "role_mu": 43.0,
-       "model_mu": 49.7
+       "model_mu": 49.8
       },
       "range": [
        27.0,
@@ -13920,7 +13718,6 @@
       "qb_ctx": true,
       "conf": "mid",
       "conf_why": [
-       "status",
        "qb_mid"
       ]
      }
@@ -13976,7 +13773,7 @@
       "rz_share": 0.096,
       "implied_total": 30.0,
       "spread": 16.5,
-      "wind": 10.0,
+      "wind": 9.0,
       "td_rate": 0.375,
       "role": {
        "kind": "rec",
@@ -14011,7 +13808,7 @@
      "market": "rec_yds",
      "line": 49.5,
      "label": "리시빙 50야드 이상",
-     "prob": 57.4,
+     "prob": 56.9,
      "status": "Questionable",
      "game_id": "2026_17_BUF_MIA",
      "detail": {
@@ -14044,7 +13841,7 @@
       ],
       "need": 50.0,
       "recent_hits": 3,
-      "mu": 63.4,
+      "mu": 62.9,
       "def_rank": 12.0,
       "def_allowed": 155.2,
       "carry_share": 0.011,
@@ -14052,7 +13849,7 @@
       "rz_share": 0.112,
       "implied_total": 30.0,
       "spread": 16.5,
-      "wind": 10.0,
+      "wind": 9.0,
       "td_rate": 0.562,
       "role": {
        "kind": "rec",
@@ -14063,11 +13860,11 @@
        "catch": 0.66,
        "def": 1.09,
        "role_mu": 56.1,
-       "model_mu": 63.4
+       "model_mu": 62.9
       },
       "range": [
-       34.0,
-       84.0
+       33.0,
+       83.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -14128,7 +13925,7 @@
       "rz_share": 0.112,
       "implied_total": 30.0,
       "spread": 16.5,
-      "wind": 10.0,
+      "wind": 9.0,
       "td_rate": 0.562,
       "role": null,
       "range": null,
@@ -14191,7 +13988,7 @@
       "rz_share": 0.166,
       "implied_total": 30.0,
       "spread": 16.5,
-      "wind": 10.0,
+      "wind": 9.0,
       "td_rate": 0.5,
       "role": null,
       "range": null,
@@ -14219,7 +14016,7 @@
    },
    "weather": {
     "temp_f": 42,
-    "wind_mph": 13,
+    "wind_mph": 12,
     "precip_pct": 0
    },
    "notes": [],
@@ -14475,7 +14272,7 @@
       "rz_share": 0.172,
       "implied_total": 21.0,
       "spread": 3.5,
-      "wind": 13.0,
+      "wind": 12.0,
       "td_rate": 0.312,
       "role": {
        "kind": "recs",
@@ -14549,7 +14346,7 @@
       "rz_share": 0.087,
       "implied_total": 17.5,
       "spread": -3.5,
-      "wind": 13.0,
+      "wind": 12.0,
       "td_rate": 0.312,
       "role": {
        "kind": "recs",
@@ -14625,7 +14422,7 @@
       "rz_share": 0.206,
       "implied_total": 21.0,
       "spread": 3.5,
-      "wind": 13.0,
+      "wind": 12.0,
       "td_rate": 0.312,
       "role": {
        "kind": "recs",
@@ -14699,7 +14496,7 @@
       "rz_share": 0.087,
       "implied_total": 17.5,
       "spread": -3.5,
-      "wind": 13.0,
+      "wind": 12.0,
       "td_rate": 0.312,
       "role": {
        "kind": "rec",
@@ -14734,7 +14531,7 @@
      "market": "rush_yds",
      "line": 39.5,
      "label": "러싱 40야드 이상",
-     "prob": 60.9,
+     "prob": 60.8,
      "status": "",
      "game_id": "2026_17_MIN_NYJ",
      "detail": {
@@ -14767,7 +14564,7 @@
       ],
       "need": 40.0,
       "recent_hits": 3,
-      "mu": 53.0,
+      "mu": 52.6,
       "def_rank": 12.0,
       "def_allowed": 99.6,
       "carry_share": 0.429,
@@ -14775,7 +14572,7 @@
       "rz_share": 0.217,
       "implied_total": 21.0,
       "spread": 3.5,
-      "wind": 13.0,
+      "wind": 12.0,
       "td_rate": 0.438,
       "role": {
        "kind": "rush",
@@ -14785,11 +14582,11 @@
        "ypc": 4.14,
        "def": 1.09,
        "role_mu": 50.5,
-       "model_mu": 53.0
+       "model_mu": 52.6
       },
       "range": [
        28.0,
-       76.0
+       75.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -14848,7 +14645,7 @@
       "rz_share": 0.172,
       "implied_total": 21.0,
       "spread": 3.5,
-      "wind": 13.0,
+      "wind": 12.0,
       "td_rate": 0.312,
       "role": {
        "kind": "rec",
@@ -14881,7 +14678,7 @@
      "market": "rush_yds",
      "line": 49.5,
      "label": "러싱 50야드 이상",
-     "prob": 63.9,
+     "prob": 63.7,
      "status": "Active",
      "game_id": "2026_17_MIN_NYJ",
      "detail": {
@@ -14914,7 +14711,7 @@
       ],
       "need": 50.0,
       "recent_hits": 5,
-      "mu": 65.3,
+      "mu": 65.1,
       "def_rank": 14.0,
       "def_allowed": 97.2,
       "carry_share": 0.501,
@@ -14922,7 +14719,7 @@
       "rz_share": 0.224,
       "implied_total": 17.5,
       "spread": -3.5,
-      "wind": 13.0,
+      "wind": 12.0,
       "td_rate": 0.312,
       "role": {
        "kind": "rush",
@@ -14932,11 +14729,11 @@
        "ypc": 4.66,
        "def": 0.97,
        "role_mu": 72.5,
-       "model_mu": 65.3
+       "model_mu": 65.1
       },
       "range": [
        38.0,
-       90.0
+       89.0
       ],
       "new_role": false,
       "qb_ctx": true,
@@ -14997,7 +14794,7 @@
       "rz_share": 0.206,
       "implied_total": 21.0,
       "spread": 3.5,
-      "wind": 13.0,
+      "wind": 12.0,
       "td_rate": 0.312,
       "role": {
        "kind": "rec",
@@ -15022,62 +14819,6 @@
     },
     {
      "rank": 9,
-     "player_id": "00-0041056",
-     "name": "Cade Klubnik",
-     "pos": "QB",
-     "team": "NYJ",
-     "opp": "MIN",
-     "market": "pass_yds",
-     "line": 199.5,
-     "label": "패싱 200야드 이상",
-     "prob": 62.2,
-     "status": "Active",
-     "game_id": "2026_17_MIN_NYJ",
-     "detail": {
-      "recent": [
-       {
-        "wk": 10,
-        "opp": "BUF",
-        "val": 137.0
-       },
-       {
-        "wk": 15,
-        "opp": "ARI",
-        "val": 42.0
-       },
-       {
-        "wk": 16,
-        "opp": "NE",
-        "val": 260.0
-       }
-      ],
-      "need": 200.0,
-      "recent_hits": 1,
-      "mu": 209.3,
-      "def_rank": 27.0,
-      "def_allowed": 211.9,
-      "carry_share": 0.043,
-      "tgt_share": 0.0,
-      "rz_share": 0.0,
-      "implied_total": 17.5,
-      "spread": -3.5,
-      "wind": 13.0,
-      "td_rate": 0.0,
-      "role": null,
-      "range": [
-       169.0,
-       272.0
-      ],
-      "new_role": false,
-      "qb_ctx": false,
-      "conf": "low",
-      "conf_why": [
-       "qb_few"
-      ]
-     }
-    },
-    {
-     "rank": 10,
      "player_id": "00-0029604",
      "name": "Kirk Cousins",
      "pos": "QB",
@@ -15119,7 +14860,7 @@
       ],
       "need": 225.0,
       "recent_hits": 4,
-      "mu": 231.2,
+      "mu": 230.9,
       "def_rank": 28.0,
       "def_allowed": 208.1,
       "carry_share": 0.09,
@@ -15127,7 +14868,7 @@
       "rz_share": 0.09,
       "implied_total": 21.0,
       "spread": 3.5,
-      "wind": 13.0,
+      "wind": 12.0,
       "td_rate": 0.188,
       "role": null,
       "range": [
@@ -15138,6 +14879,62 @@
       "qb_ctx": false,
       "conf": "high",
       "conf_why": []
+     }
+    },
+    {
+     "rank": 10,
+     "player_id": "00-0041056",
+     "name": "Cade Klubnik",
+     "pos": "QB",
+     "team": "NYJ",
+     "opp": "MIN",
+     "market": "pass_yds",
+     "line": 199.5,
+     "label": "패싱 200야드 이상",
+     "prob": 61.4,
+     "status": "Active",
+     "game_id": "2026_17_MIN_NYJ",
+     "detail": {
+      "recent": [
+       {
+        "wk": 10,
+        "opp": "BUF",
+        "val": 137.0
+       },
+       {
+        "wk": 15,
+        "opp": "ARI",
+        "val": 42.0
+       },
+       {
+        "wk": 16,
+        "opp": "NE",
+        "val": 260.0
+       }
+      ],
+      "need": 200.0,
+      "recent_hits": 1,
+      "mu": 208.8,
+      "def_rank": 27.0,
+      "def_allowed": 211.9,
+      "carry_share": 0.043,
+      "tgt_share": 0.0,
+      "rz_share": 0.0,
+      "implied_total": 17.5,
+      "spread": -3.5,
+      "wind": 12.0,
+      "td_rate": 0.0,
+      "role": null,
+      "range": [
+       169.0,
+       271.0
+      ],
+      "new_role": false,
+      "qb_ctx": false,
+      "conf": "low",
+      "conf_why": [
+       "qb_few"
+      ]
      }
     },
     {
@@ -15191,7 +14988,7 @@
       "rz_share": 0.224,
       "implied_total": 17.5,
       "spread": -3.5,
-      "wind": 13.0,
+      "wind": 12.0,
       "td_rate": 0.312,
       "role": null,
       "range": null,
@@ -15205,6 +15002,67 @@
     },
     {
      "rank": 12,
+     "player_id": "00-0036322",
+     "name": "Justin Jefferson",
+     "pos": "WR",
+     "team": "MIN",
+     "opp": "NYJ",
+     "market": "td",
+     "line": null,
+     "label": "애니타임 터치다운",
+     "prob": 29.1,
+     "status": "Active",
+     "game_id": "2026_17_MIN_NYJ",
+     "detail": {
+      "recent": [
+       {
+        "wk": 12,
+        "opp": "ATL",
+        "val": 0.0
+       },
+       {
+        "wk": 13,
+        "opp": "CAR",
+        "val": 1.0
+       },
+       {
+        "wk": 14,
+        "opp": "NE",
+        "val": 0.0
+       },
+       {
+        "wk": 15,
+        "opp": "DET",
+        "val": 1.0
+       },
+       {
+        "wk": 16,
+        "opp": "WAS",
+        "val": 0.0
+       }
+      ],
+      "need": null,
+      "recent_hits": 2,
+      "mu": null,
+      "def_rank": 21.0,
+      "def_allowed": 0.9,
+      "carry_share": 0.004,
+      "tgt_share": 0.33,
+      "rz_share": 0.172,
+      "implied_total": 21.0,
+      "spread": 3.5,
+      "wind": 12.0,
+      "td_rate": 0.312,
+      "role": null,
+      "range": null,
+      "new_role": false,
+      "qb_ctx": false,
+      "conf": "high",
+      "conf_why": []
+     }
+    },
+    {
+     "rank": 13,
      "player_id": "00-0037525",
      "name": "Jordan Mason",
      "pos": "RB",
@@ -15254,68 +15112,7 @@
       "rz_share": 0.306,
       "implied_total": 21.0,
       "spread": 3.5,
-      "wind": 13.0,
-      "td_rate": 0.312,
-      "role": null,
-      "range": null,
-      "new_role": false,
-      "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
-     }
-    },
-    {
-     "rank": 13,
-     "player_id": "00-0036322",
-     "name": "Justin Jefferson",
-     "pos": "WR",
-     "team": "MIN",
-     "opp": "NYJ",
-     "market": "td",
-     "line": null,
-     "label": "애니타임 터치다운",
-     "prob": 28.9,
-     "status": "Active",
-     "game_id": "2026_17_MIN_NYJ",
-     "detail": {
-      "recent": [
-       {
-        "wk": 12,
-        "opp": "ATL",
-        "val": 0.0
-       },
-       {
-        "wk": 13,
-        "opp": "CAR",
-        "val": 1.0
-       },
-       {
-        "wk": 14,
-        "opp": "NE",
-        "val": 0.0
-       },
-       {
-        "wk": 15,
-        "opp": "DET",
-        "val": 1.0
-       },
-       {
-        "wk": 16,
-        "opp": "WAS",
-        "val": 0.0
-       }
-      ],
-      "need": null,
-      "recent_hits": 2,
-      "mu": null,
-      "def_rank": 21.0,
-      "def_allowed": 0.9,
-      "carry_share": 0.004,
-      "tgt_share": 0.33,
-      "rz_share": 0.172,
-      "implied_total": 21.0,
-      "spread": 3.5,
-      "wind": 13.0,
+      "wind": 12.0,
       "td_rate": 0.312,
       "role": null,
       "range": null,
@@ -15376,7 +15173,7 @@
       "rz_share": 0.217,
       "implied_total": 21.0,
       "spread": 3.5,
-      "wind": 13.0,
+      "wind": 12.0,
       "td_rate": 0.438,
       "role": null,
       "range": null,
@@ -15437,7 +15234,7 @@
       "rz_share": 0.299,
       "implied_total": 17.5,
       "spread": -3.5,
-      "wind": 13.0,
+      "wind": 12.0,
       "td_rate": 0.25,
       "role": null,
       "range": null,
@@ -15619,13 +15416,6 @@
      "player_display_name": "Baker Mayfield",
      "team": "TB",
      "position": "QB",
-     "status": "Active",
-     "injury": ""
-    },
-    {
-     "player_display_name": "Craig Reynolds",
-     "team": "TB",
-     "position": "RB",
      "status": "Active",
      "injury": ""
     },
@@ -16694,9 +16484,9 @@
     "home": 18.0
    },
    "weather": {
-    "temp_f": 54,
+    "temp_f": 52,
     "wind_mph": 7,
-    "precip_pct": 11
+    "precip_pct": 12
    },
    "notes": [],
    "scenarios": [
@@ -19524,7 +19314,7 @@
    },
    "weather": {
     "temp_f": 43,
-    "wind_mph": 12,
+    "wind_mph": 11,
     "precip_pct": 1
    },
    "notes": [
@@ -19539,6 +19329,147 @@
    ],
    "scenarios": [
     {
+     "player_id": "00-0039139",
+     "name": "Jahmyr Gibbs",
+     "pos": "RB",
+     "team": "DET",
+     "status": "Questionable",
+     "injury": "Ankle",
+     "carry_share": 0.747,
+     "tgt_share": 0.171,
+     "own_picks": [
+      {
+       "label": "리셉션 4개 이상",
+       "prob": 61.6
+      },
+      {
+       "label": "러싱 80야드 이상",
+       "prob": 58.7
+      },
+      {
+       "label": "애니타임 터치다운",
+       "prob": 55.3
+      }
+     ],
+     "effects": [
+      {
+       "player_id": "00-0037197",
+       "name": "Isiah Pacheco",
+       "label": "애니타임 터치다운",
+       "market": "td",
+       "line": null,
+       "prob_play": 25.3,
+       "prob_out": 40.8
+      },
+      {
+       "player_id": "00-0036963",
+       "name": "Amon-Ra St. Brown",
+       "label": "리시빙 40야드 이상",
+       "market": "rec_yds",
+       "line": 39.5,
+       "prob_play": 64.3,
+       "prob_out": 74.9
+      },
+      {
+       "player_id": "00-0036963",
+       "name": "Amon-Ra St. Brown",
+       "label": "리셉션 5개 이상",
+       "market": "receptions",
+       "line": 4.5,
+       "prob_play": 59.4,
+       "prob_out": 67.7
+      },
+      {
+       "player_id": "00-0039065",
+       "name": "Sam LaPorta",
+       "label": "리셉션 3개 이상",
+       "market": "receptions",
+       "line": 2.5,
+       "prob_play": 63.7,
+       "prob_out": 71.9
+      },
+      {
+       "player_id": "00-0037240",
+       "name": "Jameson Williams",
+       "label": "리시빙 50야드 이상",
+       "market": "rec_yds",
+       "line": 49.5,
+       "prob_play": 60.3,
+       "prob_out": 67.3
+      },
+      {
+       "player_id": "00-0037240",
+       "name": "Jameson Williams",
+       "label": "리셉션 4개 이상",
+       "market": "receptions",
+       "line": 3.5,
+       "prob_play": 63.0,
+       "prob_out": 68.8
+      }
+     ],
+     "replacement": {
+      "name": "Isiah Pacheco",
+      "pos": "RB",
+      "team": "DET",
+      "games": 1,
+      "rush_yds": 57.0,
+      "rec_yds": 20.0,
+      "rec": 1.0,
+      "tds": 0.0,
+      "carry_share": 0.427,
+      "tgt_share": 0.066,
+      "last3": [
+       {
+        "wk": 16,
+        "opp": "TEN",
+        "car": 8.0,
+        "rush": 34.0,
+        "tgt": 7.0,
+        "rec": 6.0,
+        "recyd": 41.0,
+        "td": 0.0
+       },
+       {
+        "wk": 17,
+        "opp": "DEN",
+        "car": 9.0,
+        "rush": 32.0,
+        "tgt": 0.0,
+        "rec": 0.0,
+        "recyd": 0.0,
+        "td": 0.0
+       },
+       {
+        "wk": 14,
+        "opp": "TEN",
+        "car": 15.0,
+        "rush": 57.0,
+        "tgt": 1.0,
+        "rec": 1.0,
+        "recyd": 20.0,
+        "td": 0.0
+       }
+      ],
+      "picks": [
+       {
+        "label": "러싱 60야드 이상",
+        "market": "rush_yds",
+        "prob_out": 61.7,
+        "prob_play": 25.4
+       },
+       {
+        "label": "애니타임 터치다운",
+        "market": "td",
+        "prob_out": 40.8,
+        "prob_play": 25.3
+       }
+      ],
+      "mu_play": 38.4,
+      "mu_out": 81.8,
+      "stat": "rush_yds"
+     }
+    },
+    {
      "player_id": "00-0039364",
      "name": "Sione Vaki",
      "pos": "RB",
@@ -19550,22 +19481,13 @@
      "own_picks": [],
      "effects": [
       {
-       "player_id": "00-0039139",
-       "name": "Jahmyr Gibbs",
-       "label": "리셉션 3개 이상",
-       "market": "receptions",
-       "line": 2.5,
-       "prob_play": 63.7,
-       "prob_out": 71.9
-      },
-      {
        "player_id": "00-0036963",
        "name": "Amon-Ra St. Brown",
        "label": "리시빙 40야드 이상",
        "market": "rec_yds",
        "line": 39.5,
-       "prob_play": 64.2,
-       "prob_out": 72.1
+       "prob_play": 64.3,
+       "prob_out": 72.2
       },
       {
        "player_id": "00-0036963",
@@ -19574,16 +19496,7 @@
        "market": "receptions",
        "line": 4.5,
        "prob_play": 59.4,
-       "prob_out": 65.4
-      },
-      {
-       "player_id": "00-0037240",
-       "name": "Jameson Williams",
-       "label": "리시빙 50야드 이상",
-       "market": "rec_yds",
-       "line": 49.5,
-       "prob_play": 59.2,
-       "prob_out": 63.5
+       "prob_out": 65.5
       },
       {
        "player_id": "00-0039139",
@@ -19591,8 +19504,17 @@
        "label": "러싱 80야드 이상",
        "market": "rush_yds",
        "line": 79.5,
-       "prob_play": 59.4,
+       "prob_play": 58.7,
        "prob_out": 63.6
+      },
+      {
+       "player_id": "00-0037240",
+       "name": "Jameson Williams",
+       "label": "리시빙 50야드 이상",
+       "market": "rec_yds",
+       "line": 49.5,
+       "prob_play": 60.3,
+       "prob_out": 64.0
       },
       {
        "player_id": "00-0039139",
@@ -19600,8 +19522,17 @@
        "label": "애니타임 터치다운",
        "market": "td",
        "line": null,
-       "prob_play": 55.0,
-       "prob_out": 57.3
+       "prob_play": 55.3,
+       "prob_out": 57.6
+      },
+      {
+       "player_id": "00-0036963",
+       "name": "Amon-Ra St. Brown",
+       "label": "애니타임 터치다운",
+       "market": "td",
+       "line": null,
+       "prob_play": 32.0,
+       "prob_out": 33.0
       }
      ],
      "replacement": {
@@ -19657,8 +19588,8 @@
        {
         "label": "애니타임 터치다운",
         "market": "td",
-        "prob_out": 26.7,
-        "prob_play": 24.9
+        "prob_out": 27.1,
+        "prob_play": 25.3
        }
       ],
       "mu_play": 38.4,
@@ -19692,7 +19623,7 @@
        "label": "리시빙 30야드 이상",
        "market": "rec_yds",
        "line": 29.5,
-       "prob_play": 66.5,
+       "prob_play": 66.4,
        "prob_out": 57.4
       },
       {
@@ -19701,8 +19632,17 @@
        "label": "러싱 60야드 이상",
        "market": "rush_yds",
        "line": 59.5,
-       "prob_play": 49.2,
-       "prob_out": 58.3
+       "prob_play": 49.8,
+       "prob_out": 58.5
+      },
+      {
+       "player_id": "00-0040126",
+       "name": "Colston Loveland",
+       "label": "리셉션 3개 이상",
+       "market": "receptions",
+       "line": 2.5,
+       "prob_play": 71.9,
+       "prob_out": 63.7
       },
       {
        "player_id": "00-0040735",
@@ -19710,8 +19650,8 @@
        "label": "리시빙 40야드 이상",
        "market": "rec_yds",
        "line": 39.5,
-       "prob_play": 64.9,
-       "prob_out": 60.8
+       "prob_play": 65.4,
+       "prob_out": 61.1
       },
       {
        "player_id": "00-0039919",
@@ -19719,7 +19659,7 @@
        "label": "리시빙 40야드 이상",
        "market": "rec_yds",
        "line": 39.5,
-       "prob_play": 65.2,
+       "prob_play": 65.3,
        "prob_out": 62.3
       }
      ],
@@ -19776,12 +19716,12 @@
        {
         "label": "러싱 60야드 이상",
         "market": "rush_yds",
-        "prob_out": 58.3,
-        "prob_play": 49.2
+        "prob_out": 58.5,
+        "prob_play": 49.8
        }
       ],
-      "mu_play": 59.2,
-      "mu_out": 78.1,
+      "mu_play": 59.8,
+      "mu_out": 78.5,
       "stat": "rush_yds"
      }
     }
@@ -19893,8 +19833,8 @@
      "player_display_name": "Jahmyr Gibbs",
      "team": "DET",
      "position": "RB",
-     "status": "Active",
-     "injury": ""
+     "status": "Questionable",
+     "injury": "Ankle"
     },
     {
      "player_display_name": "Sione Vaki",
@@ -19970,6 +19910,70 @@
    "best15_prob": [
     {
      "rank": 1,
+     "player_id": "00-0033106",
+     "name": "Jared Goff",
+     "pos": "QB",
+     "team": "DET",
+     "opp": "CHI",
+     "market": "pass_yds",
+     "line": 199.5,
+     "label": "패싱 200야드 이상",
+     "prob": 68.8,
+     "status": "Active",
+     "game_id": "2026_17_DET_CHI",
+     "detail": {
+      "recent": [
+       {
+        "wk": 12,
+        "opp": "CHI",
+        "val": 313.0
+       },
+       {
+        "wk": 13,
+        "opp": "ATL",
+        "val": 258.0
+       },
+       {
+        "wk": 14,
+        "opp": "TEN",
+        "val": 286.0
+       },
+       {
+        "wk": 15,
+        "opp": "MIN",
+        "val": 167.0
+       },
+       {
+        "wk": 16,
+        "opp": "NYG",
+        "val": 275.0
+       }
+      ],
+      "need": 200.0,
+      "recent_hits": 4,
+      "mu": 221.6,
+      "def_rank": 7.0,
+      "def_allowed": 249.5,
+      "carry_share": 0.087,
+      "tgt_share": 0.0,
+      "rz_share": 0.026,
+      "implied_total": 22.0,
+      "spread": -5.5,
+      "wind": 11.0,
+      "td_rate": 0.125,
+      "role": null,
+      "range": [
+       189.0,
+       277.0
+      ],
+      "new_role": false,
+      "qb_ctx": false,
+      "conf": "high",
+      "conf_why": []
+     }
+    },
+    {
+     "rank": 2,
      "player_id": "00-0036963",
      "name": "Amon-Ra St. Brown",
      "pos": "WR",
@@ -19978,7 +19982,7 @@
      "market": "rec_yds",
      "line": 39.5,
      "label": "리시빙 40야드 이상",
-     "prob": 64.2,
+     "prob": 64.3,
      "status": "Active",
      "game_id": "2026_17_DET_CHI",
      "detail": {
@@ -20011,7 +20015,7 @@
       ],
       "need": 40.0,
       "recent_hits": 4,
-      "mu": 56.4,
+      "mu": 56.5,
       "def_rank": 2.0,
       "def_allowed": 186.5,
       "carry_share": 0.002,
@@ -20019,7 +20023,7 @@
       "rz_share": 0.086,
       "implied_total": 22.0,
       "spread": -5.5,
-      "wind": 12.0,
+      "wind": 11.0,
       "td_rate": 0.375,
       "role": {
        "kind": "rec",
@@ -20030,7 +20034,7 @@
        "catch": 0.7,
        "def": 1.08,
        "role_mu": 79.2,
-       "model_mu": 56.4
+       "model_mu": 56.5
       },
       "range": [
        29.0,
@@ -20043,7 +20047,7 @@
      }
     },
     {
-     "rank": 2,
+     "rank": 3,
      "player_id": "00-0039065",
      "name": "Sam LaPorta",
      "pos": "TE",
@@ -20093,7 +20097,7 @@
       "rz_share": 0.058,
       "implied_total": 22.0,
       "spread": -5.5,
-      "wind": 12.0,
+      "wind": 11.0,
       "td_rate": 0.25,
       "role": {
        "kind": "recs",
@@ -20108,81 +20112,7 @@
       },
       "range": [
        1.9,
-       4.7
-      ],
-      "new_role": false,
-      "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
-     }
-    },
-    {
-     "rank": 3,
-     "player_id": "00-0039139",
-     "name": "Jahmyr Gibbs",
-     "pos": "RB",
-     "team": "DET",
-     "opp": "CHI",
-     "market": "receptions",
-     "line": 2.5,
-     "label": "리셉션 3개 이상",
-     "prob": 63.7,
-     "status": "Active",
-     "game_id": "2026_17_DET_CHI",
-     "detail": {
-      "recent": [
-       {
-        "wk": 11,
-        "opp": "TB",
-        "val": 4.0
-       },
-       {
-        "wk": 12,
-        "opp": "CHI",
-        "val": 5.0
-       },
-       {
-        "wk": 13,
-        "opp": "ATL",
-        "val": 5.0
-       },
-       {
-        "wk": 15,
-        "opp": "MIN",
-        "val": 3.0
-       },
-       {
-        "wk": 16,
-        "opp": "NYG",
-        "val": 4.0
-       }
-      ],
-      "need": 3.0,
-      "recent_hits": 5,
-      "mu": 3.8,
-      "def_rank": 9.0,
-      "def_allowed": 4.5,
-      "carry_share": 0.747,
-      "tgt_share": 0.171,
-      "rz_share": 0.662,
-      "implied_total": 22.0,
-      "spread": -5.5,
-      "wind": 12.0,
-      "td_rate": 0.875,
-      "role": {
-       "kind": "recs",
-       "team_pass": 32.5,
-       "share": 0.171,
-       "exp_tgt": 5.3,
-       "ypt": 6.91,
-       "catch": 0.78,
-       "def": 0.97,
-       "role_mu": 4.1,
-       "model_mu": 3.8
-      },
-      "range": [
-       2.2,
-       5.4
+       4.8
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -20241,7 +20171,7 @@
       "rz_share": 0.422,
       "implied_total": 27.5,
       "spread": 5.5,
-      "wind": 12.0,
+      "wind": 11.0,
       "td_rate": 0.625,
       "role": null,
       "range": null,
@@ -20263,7 +20193,7 @@
      "market": "receptions",
      "line": 3.5,
      "label": "리셉션 4개 이상",
-     "prob": 62.4,
+     "prob": 63.0,
      "status": "Active",
      "game_id": "2026_17_DET_CHI",
      "detail": {
@@ -20304,7 +20234,7 @@
       "rz_share": 0.1,
       "implied_total": 22.0,
       "spread": -5.5,
-      "wind": 12.0,
+      "wind": 11.0,
       "td_rate": 0.312,
       "role": {
        "kind": "recs",
@@ -20319,7 +20249,7 @@
       },
       "range": [
        3.0,
-       6.2
+       6.3
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -20329,102 +20259,114 @@
     },
     {
      "rank": 6,
-     "player_id": "00-0033106",
-     "name": "Jared Goff",
-     "pos": "QB",
-     "team": "DET",
-     "opp": "CHI",
-     "market": "pass_yds",
-     "line": 199.5,
-     "label": "패싱 200야드 이상",
-     "prob": 59.8,
-     "status": "Active",
-     "game_id": "2026_17_DET_CHI",
-     "detail": {
-      "recent": [
-       {
-        "wk": 12,
-        "opp": "CHI",
-        "val": 313.0
-       },
-       {
-        "wk": 13,
-        "opp": "ATL",
-        "val": 258.0
-       },
-       {
-        "wk": 14,
-        "opp": "TEN",
-        "val": 286.0
-       },
-       {
-        "wk": 15,
-        "opp": "MIN",
-        "val": 167.0
-       },
-       {
-        "wk": 16,
-        "opp": "NYG",
-        "val": 275.0
-       }
-      ],
-      "need": 200.0,
-      "recent_hits": 4,
-      "mu": 217.6,
-      "def_rank": 7.0,
-      "def_allowed": 249.5,
-      "carry_share": 0.087,
-      "tgt_share": 0.0,
-      "rz_share": 0.026,
-      "implied_total": 22.0,
-      "spread": -5.5,
-      "wind": 12.0,
-      "td_rate": 0.125,
-      "role": null,
-      "range": [
-       163.0,
-       283.0
-      ],
-      "new_role": false,
-      "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
-     }
-    },
-    {
-     "rank": 7,
      "player_id": "00-0039139",
      "name": "Jahmyr Gibbs",
      "pos": "RB",
      "team": "DET",
      "opp": "CHI",
-     "market": "rush_yds",
-     "line": 79.5,
-     "label": "러싱 80야드 이상",
-     "prob": 59.4,
-     "status": "Active",
+     "market": "receptions",
+     "line": 3.5,
+     "label": "리셉션 4개 이상",
+     "prob": 61.6,
+     "status": "Questionable",
      "game_id": "2026_17_DET_CHI",
      "detail": {
       "recent": [
        {
         "wk": 11,
         "opp": "TB",
-        "val": 98.0
+        "val": 4.0
        },
        {
         "wk": 12,
         "opp": "CHI",
-        "val": 205.0
+        "val": 5.0
        },
        {
         "wk": 13,
         "opp": "ATL",
-        "val": 34.0
+        "val": 5.0
        },
        {
         "wk": 15,
         "opp": "MIN",
-        "val": 133.0
+        "val": 3.0
+       },
+       {
+        "wk": 16,
+        "opp": "NYG",
+        "val": 4.0
+       }
+      ],
+      "need": 4.0,
+      "recent_hits": 4,
+      "mu": 4.1,
+      "def_rank": 9.0,
+      "def_allowed": 4.5,
+      "carry_share": 0.747,
+      "tgt_share": 0.171,
+      "rz_share": 0.662,
+      "implied_total": 22.0,
+      "spread": -5.5,
+      "wind": 11.0,
+      "td_rate": 0.875,
+      "role": {
+       "kind": "recs",
+       "team_pass": 32.5,
+       "share": 0.171,
+       "exp_tgt": 5.3,
+       "ypt": 6.91,
+       "catch": 0.78,
+       "def": 0.97,
+       "role_mu": 4.1,
+       "model_mu": 4.1
+      },
+      "range": [
+       2.7,
+       5.6
+      ],
+      "new_role": false,
+      "qb_ctx": false,
+      "conf": "mid",
+      "conf_why": [
+       "status"
+      ]
+     }
+    },
+    {
+     "rank": 7,
+     "player_id": "00-0037240",
+     "name": "Jameson Williams",
+     "pos": "WR",
+     "team": "DET",
+     "opp": "CHI",
+     "market": "rec_yds",
+     "line": 49.5,
+     "label": "리시빙 50야드 이상",
+     "prob": 60.3,
+     "status": "Active",
+     "game_id": "2026_17_DET_CHI",
+     "detail": {
+      "recent": [
+       {
+        "wk": 12,
+        "opp": "CHI",
+        "val": 68.0
+       },
+       {
+        "wk": 13,
+        "opp": "ATL",
+        "val": 28.0
+       },
+       {
+        "wk": 14,
+        "opp": "TEN",
+        "val": 132.0
+       },
+       {
+        "wk": 15,
+        "opp": "MIN",
+        "val": 78.0
        },
        {
         "wk": 16,
@@ -20432,31 +20374,32 @@
         "val": 94.0
        }
       ],
-      "need": 80.0,
+      "need": 50.0,
       "recent_hits": 4,
-      "mu": 105.8,
-      "def_rank": 16.0,
-      "def_allowed": 95.6,
-      "carry_share": 0.747,
-      "tgt_share": 0.171,
-      "rz_share": 0.662,
+      "mu": 67.5,
+      "def_rank": 2.0,
+      "def_allowed": 186.5,
+      "carry_share": 0.019,
+      "tgt_share": 0.212,
+      "rz_share": 0.1,
       "implied_total": 22.0,
       "spread": -5.5,
-      "wind": 12.0,
-      "td_rate": 0.875,
+      "wind": 11.0,
+      "td_rate": 0.312,
       "role": {
-       "kind": "rush",
-       "team_car": 27.8,
-       "share": 0.747,
-       "exp_car": 20.8,
-       "ypc": 4.79,
-       "def": 1.07,
-       "role_mu": 106.3,
-       "model_mu": 105.8
+       "kind": "rec",
+       "team_pass": 32.5,
+       "share": 0.212,
+       "exp_tgt": 6.5,
+       "ypt": 10.19,
+       "catch": 0.66,
+       "def": 1.08,
+       "role_mu": 72.0,
+       "model_mu": 67.5
       },
       "range": [
-       58.0,
-       130.0
+       36.0,
+       89.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -20466,6 +20409,70 @@
     },
     {
      "rank": 8,
+     "player_id": "00-0039918",
+     "name": "Caleb Williams",
+     "pos": "QB",
+     "team": "CHI",
+     "opp": "DET",
+     "market": "pass_yds",
+     "line": 224.5,
+     "label": "패싱 225야드 이상",
+     "prob": 60.2,
+     "status": "Active",
+     "game_id": "2026_17_DET_CHI",
+     "detail": {
+      "recent": [
+       {
+        "wk": 12,
+        "opp": "DET",
+        "val": 345.0
+       },
+       {
+        "wk": 13,
+        "opp": "JAX",
+        "val": 234.0
+       },
+       {
+        "wk": 14,
+        "opp": "MIA",
+        "val": 222.0
+       },
+       {
+        "wk": 15,
+        "opp": "BUF",
+        "val": 391.0
+       },
+       {
+        "wk": 16,
+        "opp": "GB",
+        "val": 120.0
+       }
+      ],
+      "need": 225.0,
+      "recent_hits": 3,
+      "mu": 241.3,
+      "def_rank": 20.0,
+      "def_allowed": 221.0,
+      "carry_share": 0.152,
+      "tgt_share": 0.005,
+      "rz_share": 0.065,
+      "implied_total": 27.5,
+      "spread": 5.5,
+      "wind": 11.0,
+      "td_rate": 0.125,
+      "role": null,
+      "range": [
+       198.0,
+       295.0
+      ],
+      "new_role": false,
+      "qb_ctx": false,
+      "conf": "high",
+      "conf_why": []
+     }
+    },
+    {
+     "rank": 9,
      "player_id": "00-0036963",
      "name": "Amon-Ra St. Brown",
      "pos": "WR",
@@ -20515,7 +20522,7 @@
       "rz_share": 0.086,
       "implied_total": 22.0,
       "spread": -5.5,
-      "wind": 12.0,
+      "wind": 11.0,
       "td_rate": 0.375,
       "role": {
        "kind": "recs",
@@ -20539,145 +20546,7 @@
      }
     },
     {
-     "rank": 9,
-     "player_id": "00-0039918",
-     "name": "Caleb Williams",
-     "pos": "QB",
-     "team": "CHI",
-     "opp": "DET",
-     "market": "pass_yds",
-     "line": 224.5,
-     "label": "패싱 225야드 이상",
-     "prob": 59.4,
-     "status": "Active",
-     "game_id": "2026_17_DET_CHI",
-     "detail": {
-      "recent": [
-       {
-        "wk": 12,
-        "opp": "DET",
-        "val": 345.0
-       },
-       {
-        "wk": 13,
-        "opp": "JAX",
-        "val": 234.0
-       },
-       {
-        "wk": 14,
-        "opp": "MIA",
-        "val": 222.0
-       },
-       {
-        "wk": 15,
-        "opp": "BUF",
-        "val": 391.0
-       },
-       {
-        "wk": 16,
-        "opp": "GB",
-        "val": 120.0
-       }
-      ],
-      "need": 225.0,
-      "recent_hits": 3,
-      "mu": 239.6,
-      "def_rank": 20.0,
-      "def_allowed": 221.0,
-      "carry_share": 0.152,
-      "tgt_share": 0.005,
-      "rz_share": 0.065,
-      "implied_total": 27.5,
-      "spread": 5.5,
-      "wind": 12.0,
-      "td_rate": 0.125,
-      "role": null,
-      "range": [
-       197.0,
-       293.0
-      ],
-      "new_role": false,
-      "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
-     }
-    },
-    {
      "rank": 10,
-     "player_id": "00-0037240",
-     "name": "Jameson Williams",
-     "pos": "WR",
-     "team": "DET",
-     "opp": "CHI",
-     "market": "rec_yds",
-     "line": 49.5,
-     "label": "리시빙 50야드 이상",
-     "prob": 59.2,
-     "status": "Active",
-     "game_id": "2026_17_DET_CHI",
-     "detail": {
-      "recent": [
-       {
-        "wk": 12,
-        "opp": "CHI",
-        "val": 68.0
-       },
-       {
-        "wk": 13,
-        "opp": "ATL",
-        "val": 28.0
-       },
-       {
-        "wk": 14,
-        "opp": "TEN",
-        "val": 132.0
-       },
-       {
-        "wk": 15,
-        "opp": "MIN",
-        "val": 78.0
-       },
-       {
-        "wk": 16,
-        "opp": "NYG",
-        "val": 94.0
-       }
-      ],
-      "need": 50.0,
-      "recent_hits": 4,
-      "mu": 65.8,
-      "def_rank": 2.0,
-      "def_allowed": 186.5,
-      "carry_share": 0.019,
-      "tgt_share": 0.212,
-      "rz_share": 0.1,
-      "implied_total": 22.0,
-      "spread": -5.5,
-      "wind": 12.0,
-      "td_rate": 0.312,
-      "role": {
-       "kind": "rec",
-       "team_pass": 32.5,
-       "share": 0.212,
-       "exp_tgt": 6.5,
-       "ypt": 10.19,
-       "catch": 0.66,
-       "def": 1.08,
-       "role_mu": 72.0,
-       "model_mu": 65.8
-      },
-      "range": [
-       35.0,
-       87.0
-      ],
-      "new_role": false,
-      "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
-     }
-    },
-    {
-     "rank": 11,
      "player_id": "00-0040126",
      "name": "Colston Loveland",
      "pos": "TE",
@@ -20719,7 +20588,7 @@
       ],
       "need": 3.0,
       "recent_hits": 4,
-      "mu": 3.7,
+      "mu": 3.8,
       "def_rank": 11.0,
       "def_allowed": 5.2,
       "carry_share": 0.0,
@@ -20727,7 +20596,7 @@
       "rz_share": 0.022,
       "implied_total": 27.5,
       "spread": 5.5,
-      "wind": 12.0,
+      "wind": 11.0,
       "td_rate": 0.312,
       "role": {
        "kind": "recs",
@@ -20738,17 +20607,92 @@
        "catch": 0.65,
        "def": 0.91,
        "role_mu": 3.5,
-       "model_mu": 3.8
+       "model_mu": 4.0
       },
       "range": [
        2.1,
-       5.2
+       5.3
       ],
       "new_role": true,
       "qb_ctx": false,
       "conf": "low",
       "conf_why": [
        "role"
+      ]
+     }
+    },
+    {
+     "rank": 11,
+     "player_id": "00-0039139",
+     "name": "Jahmyr Gibbs",
+     "pos": "RB",
+     "team": "DET",
+     "opp": "CHI",
+     "market": "rush_yds",
+     "line": 79.5,
+     "label": "러싱 80야드 이상",
+     "prob": 58.7,
+     "status": "Questionable",
+     "game_id": "2026_17_DET_CHI",
+     "detail": {
+      "recent": [
+       {
+        "wk": 11,
+        "opp": "TB",
+        "val": 98.0
+       },
+       {
+        "wk": 12,
+        "opp": "CHI",
+        "val": 205.0
+       },
+       {
+        "wk": 13,
+        "opp": "ATL",
+        "val": 34.0
+       },
+       {
+        "wk": 15,
+        "opp": "MIN",
+        "val": 133.0
+       },
+       {
+        "wk": 16,
+        "opp": "NYG",
+        "val": 94.0
+       }
+      ],
+      "need": 80.0,
+      "recent_hits": 4,
+      "mu": 105.2,
+      "def_rank": 16.0,
+      "def_allowed": 95.6,
+      "carry_share": 0.747,
+      "tgt_share": 0.171,
+      "rz_share": 0.662,
+      "implied_total": 22.0,
+      "spread": -5.5,
+      "wind": 11.0,
+      "td_rate": 0.875,
+      "role": {
+       "kind": "rush",
+       "team_car": 27.8,
+       "share": 0.747,
+       "exp_car": 20.8,
+       "ypc": 4.79,
+       "def": 1.07,
+       "role_mu": 106.3,
+       "model_mu": 105.2
+      },
+      "range": [
+       58.0,
+       129.0
+      ],
+      "new_role": false,
+      "qb_ctx": false,
+      "conf": "mid",
+      "conf_why": [
+       "status"
       ]
      }
     },
@@ -20795,7 +20739,7 @@
       ],
       "need": 40.0,
       "recent_hits": 4,
-      "mu": 53.8,
+      "mu": 53.9,
       "def_rank": 26.0,
       "def_allowed": 124.1,
       "carry_share": 0.0,
@@ -20803,7 +20747,7 @@
       "rz_share": 0.075,
       "implied_total": 27.5,
       "spread": 5.5,
-      "wind": 12.0,
+      "wind": 11.0,
       "td_rate": 0.25,
       "role": {
        "kind": "rec",
@@ -20814,11 +20758,11 @@
        "catch": 0.65,
        "def": 0.85,
        "role_mu": 47.4,
-       "model_mu": 58.0
+       "model_mu": 58.2
       },
       "range": [
        27.0,
-       77.0
+       78.0
       ],
       "new_role": true,
       "qb_ctx": false,
@@ -20871,7 +20815,7 @@
       ],
       "need": 4.0,
       "recent_hits": 2,
-      "mu": 4.2,
+      "mu": 4.3,
       "def_rank": 9.0,
       "def_allowed": 12.0,
       "carry_share": 0.012,
@@ -20879,7 +20823,7 @@
       "rz_share": 0.071,
       "implied_total": 27.5,
       "spread": 5.5,
-      "wind": 12.0,
+      "wind": 11.0,
       "td_rate": 0.375,
       "role": {
        "kind": "recs",
@@ -20890,11 +20834,11 @@
        "catch": 0.67,
        "def": 0.85,
        "role_mu": 4.1,
-       "model_mu": 4.2
+       "model_mu": 4.3
       },
       "range": [
-       2.7,
-       5.7
+       2.8,
+       5.8
       ],
       "new_role": true,
       "qb_ctx": false,
@@ -20914,7 +20858,7 @@
      "market": "rec_yds",
      "line": 39.5,
      "label": "리시빙 40야드 이상",
-     "prob": 60.8,
+     "prob": 61.1,
      "status": "Active",
      "game_id": "2026_17_DET_CHI",
      "detail": {
@@ -20947,7 +20891,7 @@
       ],
       "need": 40.0,
       "recent_hits": 3,
-      "mu": 52.0,
+      "mu": 52.5,
       "def_rank": 26.0,
       "def_allowed": 124.1,
       "carry_share": 0.012,
@@ -20955,7 +20899,7 @@
       "rz_share": 0.071,
       "implied_total": 27.5,
       "spread": 5.5,
-      "wind": 12.0,
+      "wind": 11.0,
       "td_rate": 0.375,
       "role": {
        "kind": "rec",
@@ -20966,11 +20910,11 @@
        "catch": 0.67,
        "def": 0.85,
        "role_mu": 44.6,
-       "model_mu": 57.2
+       "model_mu": 58.2
       },
       "range": [
-       26.0,
-       75.0
+       27.0,
+       76.0
       ],
       "new_role": true,
       "qb_ctx": false,
@@ -20990,8 +20934,8 @@
      "market": "td",
      "line": null,
      "label": "애니타임 터치다운",
-     "prob": 55.0,
-     "status": "Active",
+     "prob": 55.3,
+     "status": "Questionable",
      "game_id": "2026_17_DET_CHI",
      "detail": {
       "recent": [
@@ -21031,14 +20975,16 @@
       "rz_share": 0.662,
       "implied_total": 22.0,
       "spread": -5.5,
-      "wind": 12.0,
+      "wind": 11.0,
       "td_rate": 0.875,
       "role": null,
       "range": null,
       "new_role": false,
       "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
+      "conf": "mid",
+      "conf_why": [
+       "status"
+      ]
      }
     }
    ],
@@ -21058,11 +21004,20 @@
     "home": 29.0
    },
    "weather": {
-    "temp_f": 52,
-    "wind_mph": 10,
-    "precip_pct": 79
+    "temp_f": 51,
+    "wind_mph": 6,
+    "precip_pct": 64
    },
-   "notes": [],
+   "notes": [
+    {
+     "game_id": "2026_17_PHI_SF",
+     "team": "SF",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "status": "Doubtful",
+     "effect": "동료 타깃 x1.12, RB 캐리 x2.00"
+    }
+   ],
    "scenarios": [
     {
      "player_id": "00-0031408",
@@ -21076,21 +21031,21 @@
      "own_picks": [
       {
        "label": "리셉션 4개 이상",
-       "prob": 61.2
+       "prob": 61.3
       },
       {
        "label": "리시빙 50야드 이상",
-       "prob": 58.3
+       "prob": 59.6
       },
       {
        "label": "애니타임 터치다운",
-       "prob": 39.5
+       "prob": 44.4
       }
      ],
      "effects": [
       {
-       "player_id": "00-0033280",
-       "name": "Christian McCaffrey",
+       "player_id": "00-0033288",
+       "name": "George Kittle",
        "label": "리셉션 3개 이상",
        "market": "receptions",
        "line": 2.5,
@@ -21100,38 +21055,47 @@
       {
        "player_id": "00-0033288",
        "name": "George Kittle",
-       "label": "애니타임 터치다운",
-       "market": "td",
-       "line": null,
-       "prob_play": 36.6,
-       "prob_out": 40.3
+       "label": "리시빙 40야드 이상",
+       "market": "rec_yds",
+       "line": 39.5,
+       "prob_play": 61.0,
+       "prob_out": 66.3
       },
       {
-       "player_id": "00-0030279",
-       "name": "Keenan Allen",
-       "label": "애니타임 터치다운",
-       "market": "td",
-       "line": null,
-       "prob_play": 30.8,
-       "prob_out": 34.2
+       "player_id": "00-0035719",
+       "name": "Deebo Samuel Sr.",
+       "label": "리시빙 40야드 이상",
+       "market": "rec_yds",
+       "line": 39.5,
+       "prob_play": 60.7,
+       "prob_out": 65.9
       },
       {
        "player_id": "00-0033288",
        "name": "George Kittle",
-       "label": "리시빙 40야드 이상",
-       "market": "rec_yds",
-       "line": 39.5,
-       "prob_play": 59.2,
-       "prob_out": 61.1
-      },
-      {
-       "player_id": "00-0033280",
-       "name": "Christian McCaffrey",
        "label": "애니타임 터치다운",
        "market": "td",
        "line": null,
-       "prob_play": 65.9,
-       "prob_out": 67.4
+       "prob_play": 41.6,
+       "prob_out": 46.6
+      },
+      {
+       "player_id": "00-0030279",
+       "name": "Keenan Allen",
+       "label": "리셉션 4개 이상",
+       "market": "receptions",
+       "line": 3.5,
+       "prob_play": 58.1,
+       "prob_out": 61.8
+      },
+      {
+       "player_id": "00-0035719",
+       "name": "Deebo Samuel Sr.",
+       "label": "리셉션 4개 이상",
+       "market": "receptions",
+       "line": 3.5,
+       "prob_play": 59.9,
+       "prob_out": 63.0
       }
      ],
      "replacement": {
@@ -21181,25 +21145,153 @@
        {
         "label": "리시빙 40야드 이상",
         "market": "rec_yds",
-        "prob_out": 60.2,
-        "prob_play": 54.6
+        "prob_out": 65.9,
+        "prob_play": 60.7
        },
        {
         "label": "리셉션 4개 이상",
         "market": "receptions",
-        "prob_out": 60.1,
-        "prob_play": 51.8
+        "prob_out": 63.0,
+        "prob_play": 59.9
        },
        {
         "label": "애니타임 터치다운",
         "market": "td",
-        "prob_out": 28.0,
-        "prob_play": 25.8
+        "prob_out": 32.6,
+        "prob_play": 29.3
        }
       ],
-      "mu_play": 46.1,
-      "mu_out": 51.4,
+      "mu_play": 51.8,
+      "mu_out": 60.5,
       "stat": "rec_yds"
+     }
+    },
+    {
+     "player_id": "00-0033280",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "team": "SF",
+     "status": "Doubtful",
+     "injury": "Abdomen",
+     "carry_share": 0.506,
+     "tgt_share": 0.193,
+     "own_picks": [],
+     "effects": [
+      {
+       "player_id": "00-0041052",
+       "name": "Kaelon Black",
+       "label": "러싱 50야드 이상",
+       "market": "rush_yds",
+       "line": 49.5,
+       "prob_play": 20.3,
+       "prob_out": 59.8
+      },
+      {
+       "player_id": "00-0035719",
+       "name": "Deebo Samuel Sr.",
+       "label": "리셉션 4개 이상",
+       "market": "receptions",
+       "line": 3.5,
+       "prob_play": 51.8,
+       "prob_out": 59.9
+      },
+      {
+       "player_id": "00-0030279",
+       "name": "Keenan Allen",
+       "label": "리셉션 4개 이상",
+       "market": "receptions",
+       "line": 3.5,
+       "prob_play": 51.8,
+       "prob_out": 58.1
+      },
+      {
+       "player_id": "00-0035719",
+       "name": "Deebo Samuel Sr.",
+       "label": "리시빙 40야드 이상",
+       "market": "rec_yds",
+       "line": 39.5,
+       "prob_play": 56.1,
+       "prob_out": 60.7
+      },
+      {
+       "player_id": "00-0033288",
+       "name": "George Kittle",
+       "label": "리시빙 40야드 이상",
+       "market": "rec_yds",
+       "line": 39.5,
+       "prob_play": 59.4,
+       "prob_out": 61.0
+      },
+      {
+       "player_id": "00-0031408",
+       "name": "Mike Evans",
+       "label": "리시빙 50야드 이상",
+       "market": "rec_yds",
+       "line": 49.5,
+       "prob_play": 60.6,
+       "prob_out": 59.6
+      }
+     ],
+     "replacement": {
+      "name": "Kaelon Black",
+      "pos": "RB",
+      "team": "SF",
+      "games": 15,
+      "rush_yds": 490.0,
+      "rec_yds": 36.0,
+      "rec": 8.0,
+      "tds": 4.0,
+      "carry_share": 0.231,
+      "tgt_share": 0.024,
+      "last3": [
+       {
+        "wk": 14,
+        "opp": "LA",
+        "car": 6.0,
+        "rush": 54.0,
+        "tgt": 1.0,
+        "rec": 1.0,
+        "recyd": 6.0,
+        "td": 1.0
+       },
+       {
+        "wk": 15,
+        "opp": "LAC",
+        "car": 9.0,
+        "rush": 31.0,
+        "tgt": 1.0,
+        "rec": 0.0,
+        "recyd": 0.0,
+        "td": 1.0
+       },
+       {
+        "wk": 16,
+        "opp": "KC",
+        "car": 3.0,
+        "rush": 10.0,
+        "tgt": 0.0,
+        "rec": 0.0,
+        "recyd": 0.0,
+        "td": 0.0
+       }
+      ],
+      "picks": [
+       {
+        "label": "러싱 50야드 이상",
+        "market": "rush_yds",
+        "prob_out": 59.8,
+        "prob_play": 20.3
+       },
+       {
+        "label": "애니타임 터치다운",
+        "market": "td",
+        "prob_out": 46.9,
+        "prob_play": 27.6
+       }
+      ],
+      "mu_play": 25.0,
+      "mu_out": 59.4,
+      "stat": "rush_yds"
      }
     },
     {
@@ -21213,14 +21305,22 @@
      "tgt_share": 0.187,
      "own_picks": [
       {
+       "label": "리시빙 40야드 이상",
+       "prob": 60.7
+      },
+      {
+       "label": "리셉션 4개 이상",
+       "prob": 59.9
+      },
+      {
        "label": "애니타임 터치다운",
-       "prob": 25.8
+       "prob": 29.3
       }
      ],
      "effects": [
       {
-       "player_id": "00-0033280",
-       "name": "Christian McCaffrey",
+       "player_id": "00-0033288",
+       "name": "George Kittle",
        "label": "리셉션 3개 이상",
        "market": "receptions",
        "line": 2.5,
@@ -21228,44 +21328,81 @@
        "prob_out": 71.9
       },
       {
+       "player_id": "00-0031408",
+       "name": "Mike Evans",
+       "label": "리시빙 50야드 이상",
+       "market": "rec_yds",
+       "line": 49.5,
+       "prob_play": 59.6,
+       "prob_out": 66.3
+      },
+      {
+       "player_id": "00-0031408",
+       "name": "Mike Evans",
+       "label": "애니타임 터치다운",
+       "market": "td",
+       "line": null,
+       "prob_play": 44.4,
+       "prob_out": 49.1
+      },
+      {
        "player_id": "00-0033288",
        "name": "George Kittle",
        "label": "리시빙 40야드 이상",
        "market": "rec_yds",
        "line": 39.5,
-       "prob_play": 59.2,
-       "prob_out": 60.8
+       "prob_play": 61.0,
+       "prob_out": 65.5
       },
       {
-       "player_id": "00-0033280",
-       "name": "Christian McCaffrey",
-       "label": "애니타임 터치다운",
-       "market": "td",
-       "line": null,
-       "prob_play": 65.9,
-       "prob_out": 67.2
+       "player_id": "00-0030279",
+       "name": "Keenan Allen",
+       "label": "리셉션 4개 이상",
+       "market": "receptions",
+       "line": 3.5,
+       "prob_play": 58.1,
+       "prob_out": 61.6
+      },
+      {
+       "player_id": "00-0031408",
+       "name": "Mike Evans",
+       "label": "리셉션 4개 이상",
+       "market": "receptions",
+       "line": 3.5,
+       "prob_play": 61.3,
+       "prob_out": 63.6
       }
      ],
      "replacement": {
-      "name": "Demarcus Robinson",
+      "name": "Mike Evans",
       "pos": "WR",
       "team": "SF",
-      "games": 6,
+      "games": 11,
       "rush_yds": 0.0,
-      "rec_yds": 196.0,
-      "rec": 14.0,
-      "tds": 1.0,
+      "rec_yds": 746.0,
+      "rec": 45.0,
+      "tds": 4.0,
       "carry_share": 0.0,
-      "tgt_share": 0.129,
+      "tgt_share": 0.207,
       "last3": [
+       {
+        "wk": 13,
+        "opp": "NYG",
+        "car": 0.0,
+        "rush": 0.0,
+        "tgt": 6.0,
+        "rec": 4.0,
+        "recyd": 54.0,
+        "td": 0.0
+       },
        {
         "wk": 14,
         "opp": "LA",
         "car": 0.0,
         "rush": 0.0,
-        "tgt": 1.0,
+        "tgt": 3.0,
         "rec": 1.0,
-        "recyd": 16.0,
+        "recyd": 18.0,
         "td": 0.0
        },
        {
@@ -21273,32 +21410,34 @@
         "opp": "LAC",
         "car": 0.0,
         "rush": 0.0,
-        "tgt": 1.0,
-        "rec": 0.0,
-        "recyd": 0.0,
-        "td": 0.0
-       },
-       {
-        "wk": 16,
-        "opp": "KC",
-        "car": 0.0,
-        "rush": 0.0,
-        "tgt": 9.0,
+        "tgt": 7.0,
         "rec": 5.0,
-        "recyd": 74.0,
+        "recyd": 106.0,
         "td": 0.0
        }
       ],
       "picks": [
        {
+        "label": "리셉션 4개 이상",
+        "market": "receptions",
+        "prob_out": 63.6,
+        "prob_play": 61.3
+       },
+       {
+        "label": "리시빙 60야드 이상",
+        "market": "rec_yds",
+        "prob_out": 57.5,
+        "prob_play": 49.6
+       },
+       {
         "label": "애니타임 터치다운",
         "market": "td",
-        "prob_out": 20.3,
-        "prob_play": 18.3
+        "prob_out": 49.1,
+        "prob_play": 44.4
        }
       ],
-      "mu_play": 33.6,
-      "mu_out": 36.8,
+      "mu_play": 66.2,
+      "mu_out": 76.2,
       "stat": "rec_yds"
      }
     },
@@ -21318,11 +21457,11 @@
       },
       {
        "label": "리시빙 40야드 이상",
-       "prob": 64.9
+       "prob": 64.8
       },
       {
        "label": "애니타임 터치다운",
-       "prob": 38.7
+       "prob": 36.5
       }
      ],
      "effects": [
@@ -21341,8 +21480,8 @@
        "label": "애니타임 터치다운",
        "market": "td",
        "line": null,
-       "prob_play": 23.2,
-       "prob_out": 26.7
+       "prob_play": 24.9,
+       "prob_out": 28.6
       }
      ],
      "replacement": {
@@ -21398,18 +21537,18 @@
        {
         "label": "리시빙 40야드 이상",
         "market": "rec_yds",
-        "prob_out": 63.1,
-        "prob_play": 49.4
+        "prob_out": 63.3,
+        "prob_play": 49.6
        },
        {
         "label": "애니타임 터치다운",
         "market": "td",
-        "prob_out": 26.7,
-        "prob_play": 23.2
+        "prob_out": 28.6,
+        "prob_play": 24.9
        }
       ],
-      "mu_play": 44.1,
-      "mu_out": 55.6,
+      "mu_play": 44.4,
+      "mu_out": 55.8,
       "stat": "rec_yds"
      }
     },
@@ -21439,8 +21578,8 @@
        "label": "애니타임 터치다운",
        "market": "td",
        "line": null,
-       "prob_play": 27.7,
-       "prob_out": 33.0
+       "prob_play": 27.3,
+       "prob_out": 32.5
       },
       {
        "player_id": "00-0036912",
@@ -21448,8 +21587,8 @@
        "label": "리시빙 40야드 이상",
        "market": "rec_yds",
        "line": 39.5,
-       "prob_play": 64.9,
-       "prob_out": 68.5
+       "prob_play": 64.8,
+       "prob_out": 68.3
       },
       {
        "player_id": "00-0036912",
@@ -21508,12 +21647,12 @@
        {
         "label": "애니타임 터치다운",
         "market": "td",
-        "prob_out": 33.0,
-        "prob_play": 27.7
+        "prob_out": 32.5,
+        "prob_play": 27.3
        }
       ],
-      "mu_play": 30.8,
-      "mu_out": 32.0,
+      "mu_play": 30.7,
+      "mu_out": 31.9,
       "stat": "rush_yds"
      }
     },
@@ -21543,8 +21682,8 @@
        "label": "리시빙 40야드 이상",
        "market": "rec_yds",
        "line": 39.5,
-       "prob_play": 64.9,
-       "prob_out": 71.4
+       "prob_play": 64.8,
+       "prob_out": 71.3
       },
       {
        "player_id": "00-0036912",
@@ -21561,8 +21700,8 @@
        "label": "애니타임 터치다운",
        "market": "td",
        "line": null,
-       "prob_play": 38.7,
-       "prob_out": 41.3
+       "prob_play": 36.5,
+       "prob_out": 39.0
       },
       {
        "player_id": "00-0040867",
@@ -21570,8 +21709,8 @@
        "label": "애니타임 터치다운",
        "market": "td",
        "line": null,
-       "prob_play": 23.2,
-       "prob_out": 25.0
+       "prob_play": 24.9,
+       "prob_out": 26.8
       }
      ],
      "replacement": {
@@ -21627,18 +21766,18 @@
        {
         "label": "리시빙 50야드 이상",
         "market": "rec_yds",
-        "prob_out": 61.4,
-        "prob_play": 54.3
+        "prob_out": 61.3,
+        "prob_play": 54.0
        },
        {
         "label": "애니타임 터치다운",
         "market": "td",
-        "prob_out": 41.3,
-        "prob_play": 38.7
+        "prob_out": 39.0,
+        "prob_play": 36.5
        }
       ],
-      "mu_play": 57.3,
-      "mu_out": 68.8,
+      "mu_play": 57.0,
+      "mu_out": 68.6,
       "stat": "rec_yds"
      }
     }
@@ -21681,13 +21820,6 @@
    },
    "injuries": [
     {
-     "player_display_name": "Zach Ertz",
-     "team": "PHI",
-     "position": "TE",
-     "status": "Active",
-     "injury": ""
-    },
-    {
      "player_display_name": "Keenan Allen",
      "team": "SF",
      "position": "WR",
@@ -21719,8 +21851,8 @@
      "player_display_name": "Christian McCaffrey",
      "team": "SF",
      "position": "RB",
-     "status": "Active",
-     "injury": ""
+     "status": "Doubtful",
+     "injury": "Abdomen"
     },
     {
      "player_display_name": "George Kittle",
@@ -21754,13 +21886,6 @@
      "player_display_name": "Grant Calcaterra",
      "team": "PHI",
      "position": "TE",
-     "status": "Active",
-     "injury": ""
-    },
-    {
-     "player_display_name": "Brock Purdy",
-     "team": "SF",
-     "position": "QB",
      "status": "Active",
      "injury": ""
     },
@@ -21852,7 +21977,7 @@
       "rz_share": 0.086,
       "implied_total": 12.5,
       "spread": -16.5,
-      "wind": 10.0,
+      "wind": 6.0,
       "td_rate": 0.375,
       "role": {
        "kind": "recs",
@@ -21880,67 +22005,6 @@
     },
     {
      "rank": 2,
-     "player_id": "00-0033280",
-     "name": "Christian McCaffrey",
-     "pos": "RB",
-     "team": "SF",
-     "opp": "PHI",
-     "market": "td",
-     "line": null,
-     "label": "애니타임 터치다운",
-     "prob": 65.9,
-     "status": "Active",
-     "game_id": "2026_17_PHI_SF",
-     "detail": {
-      "recent": [
-       {
-        "wk": 12,
-        "opp": "SEA",
-        "val": 1.0
-       },
-       {
-        "wk": 13,
-        "opp": "NYG",
-        "val": 1.0
-       },
-       {
-        "wk": 14,
-        "opp": "LA",
-        "val": 0.0
-       },
-       {
-        "wk": 15,
-        "opp": "LAC",
-        "val": 1.0
-       },
-       {
-        "wk": 16,
-        "opp": "KC",
-        "val": 0.0
-       }
-      ],
-      "need": null,
-      "recent_hits": 3,
-      "mu": null,
-      "def_rank": 18.0,
-      "def_allowed": 0.8,
-      "carry_share": 0.506,
-      "tgt_share": 0.193,
-      "rz_share": 0.398,
-      "implied_total": 29.0,
-      "spread": 16.5,
-      "wind": 10.0,
-      "td_rate": 0.75,
-      "role": null,
-      "range": null,
-      "new_role": false,
-      "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
-     }
-    },
-    {
-     "rank": 3,
      "player_id": "00-0036912",
      "name": "DeVonta Smith",
      "pos": "WR",
@@ -21949,7 +22013,7 @@
      "market": "rec_yds",
      "line": 39.5,
      "label": "리시빙 40야드 이상",
-     "prob": 64.9,
+     "prob": 64.8,
      "status": "Questionable",
      "game_id": "2026_17_PHI_SF",
      "detail": {
@@ -21982,7 +22046,7 @@
       ],
       "need": 40.0,
       "recent_hits": 4,
-      "mu": 57.3,
+      "mu": 57.0,
       "def_rank": 10.0,
       "def_allowed": 160.2,
       "carry_share": 0.0,
@@ -21990,7 +22054,7 @@
       "rz_share": 0.086,
       "implied_total": 12.5,
       "spread": -16.5,
-      "wind": 10.0,
+      "wind": 6.0,
       "td_rate": 0.375,
       "role": {
        "kind": "rec",
@@ -22001,11 +22065,11 @@
        "catch": 0.6,
        "def": 0.95,
        "role_mu": 68.9,
-       "model_mu": 45.7
+       "model_mu": 45.1
       },
       "range": [
        29.0,
-       83.0
+       82.0
       ],
       "new_role": false,
       "qb_ctx": true,
@@ -22017,155 +22081,7 @@
      }
     },
     {
-     "rank": 4,
-     "player_id": "00-0033280",
-     "name": "Christian McCaffrey",
-     "pos": "RB",
-     "team": "SF",
-     "opp": "PHI",
-     "market": "receptions",
-     "line": 2.5,
-     "label": "리셉션 3개 이상",
-     "prob": 63.7,
-     "status": "Active",
-     "game_id": "2026_17_PHI_SF",
-     "detail": {
-      "recent": [
-       {
-        "wk": 12,
-        "opp": "SEA",
-        "val": 5.0
-       },
-       {
-        "wk": 13,
-        "opp": "NYG",
-        "val": 5.0
-       },
-       {
-        "wk": 14,
-        "opp": "LA",
-        "val": 3.0
-       },
-       {
-        "wk": 15,
-        "opp": "LAC",
-        "val": 7.0
-       },
-       {
-        "wk": 16,
-        "opp": "KC",
-        "val": 5.0
-       }
-      ],
-      "need": 3.0,
-      "recent_hits": 5,
-      "mu": 3.8,
-      "def_rank": 27.0,
-      "def_allowed": 3.5,
-      "carry_share": 0.506,
-      "tgt_share": 0.193,
-      "rz_share": 0.398,
-      "implied_total": 29.0,
-      "spread": 16.5,
-      "wind": 10.0,
-      "td_rate": 0.75,
-      "role": {
-       "kind": "recs",
-       "team_pass": 27.2,
-       "share": 0.193,
-       "exp_tgt": 5.0,
-       "ypt": 7.53,
-       "catch": 0.79,
-       "def": 0.9,
-       "role_mu": 4.0,
-       "model_mu": 3.8
-      },
-      "range": [
-       2.2,
-       5.4
-      ],
-      "new_role": false,
-      "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
-     }
-    },
-    {
-     "rank": 5,
-     "player_id": "00-0033288",
-     "name": "George Kittle",
-     "pos": "TE",
-     "team": "SF",
-     "opp": "PHI",
-     "market": "receptions",
-     "line": 2.5,
-     "label": "리셉션 3개 이상",
-     "prob": 63.7,
-     "status": "Active",
-     "game_id": "2026_17_PHI_SF",
-     "detail": {
-      "recent": [
-       {
-        "wk": 12,
-        "opp": "SEA",
-        "val": 2.0
-       },
-       {
-        "wk": 13,
-        "opp": "NYG",
-        "val": 3.0
-       },
-       {
-        "wk": 14,
-        "opp": "LA",
-        "val": 3.0
-       },
-       {
-        "wk": 15,
-        "opp": "LAC",
-        "val": 4.0
-       },
-       {
-        "wk": 16,
-        "opp": "KC",
-        "val": 2.0
-       }
-      ],
-      "need": 3.0,
-      "recent_hits": 3,
-      "mu": 3.6,
-      "def_rank": 29.0,
-      "def_allowed": 3.6,
-      "carry_share": 0.0,
-      "tgt_share": 0.183,
-      "rz_share": 0.122,
-      "implied_total": 29.0,
-      "spread": 16.5,
-      "wind": 10.0,
-      "td_rate": 0.562,
-      "role": {
-       "kind": "recs",
-       "team_pass": 27.2,
-       "share": 0.183,
-       "exp_tgt": 4.7,
-       "ypt": 8.16,
-       "catch": 0.67,
-       "def": 1.09,
-       "role_mu": 3.2,
-       "model_mu": 3.6
-      },
-      "range": [
-       2.0,
-       5.0
-      ],
-      "new_role": false,
-      "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
-     }
-    },
-    {
-     "rank": 6,
+     "rank": 3,
      "player_id": "00-0037834",
      "name": "Brock Purdy",
      "pos": "QB",
@@ -22175,7 +22091,7 @@
      "line": 1.5,
      "label": "패싱 TD 2개 이상",
      "prob": 61.6,
-     "status": "Active",
+     "status": "",
      "game_id": "2026_17_PHI_SF",
      "detail": {
       "recent": [
@@ -22215,12 +22131,12 @@
       "rz_share": 0.071,
       "implied_total": 29.0,
       "spread": 16.5,
-      "wind": 10.0,
+      "wind": 6.0,
       "td_rate": 0.125,
       "role": null,
       "range": [
        1.0,
-       2.8
+       2.9
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -22229,7 +22145,7 @@
      }
     },
     {
-     "rank": 7,
+     "rank": 4,
      "player_id": "00-0040867",
      "name": "Makai Lemon",
      "pos": "WR",
@@ -22279,7 +22195,7 @@
       "rz_share": 0.009,
       "implied_total": 12.5,
       "spread": -16.5,
-      "wind": 10.0,
+      "wind": 6.0,
       "td_rate": 0.125,
       "role": {
        "kind": "recs",
@@ -22305,7 +22221,83 @@
      }
     },
     {
-     "rank": 8,
+     "rank": 5,
+     "player_id": "00-0033288",
+     "name": "George Kittle",
+     "pos": "TE",
+     "team": "SF",
+     "opp": "PHI",
+     "market": "receptions",
+     "line": 2.5,
+     "label": "리셉션 3개 이상",
+     "prob": 63.7,
+     "status": "Active",
+     "game_id": "2026_17_PHI_SF",
+     "detail": {
+      "recent": [
+       {
+        "wk": 12,
+        "opp": "SEA",
+        "val": 2.0
+       },
+       {
+        "wk": 13,
+        "opp": "NYG",
+        "val": 3.0
+       },
+       {
+        "wk": 14,
+        "opp": "LA",
+        "val": 3.0
+       },
+       {
+        "wk": 15,
+        "opp": "LAC",
+        "val": 4.0
+       },
+       {
+        "wk": 16,
+        "opp": "KC",
+        "val": 2.0
+       }
+      ],
+      "need": 3.0,
+      "recent_hits": 3,
+      "mu": 3.8,
+      "def_rank": 29.0,
+      "def_allowed": 3.6,
+      "carry_share": 0.0,
+      "tgt_share": 0.183,
+      "rz_share": 0.122,
+      "implied_total": 29.0,
+      "spread": 16.5,
+      "wind": 6.0,
+      "td_rate": 0.562,
+      "role": {
+       "kind": "recs",
+       "team_pass": 27.2,
+       "share": 0.205,
+       "exp_tgt": 5.3,
+       "ypt": 8.16,
+       "catch": 0.67,
+       "def": 1.09,
+       "role_mu": 3.6,
+       "model_mu": 3.6
+      },
+      "range": [
+       2.1,
+       5.3
+      ],
+      "new_role": true,
+      "qb_ctx": false,
+      "conf": "low",
+      "conf_why": [
+       "role"
+      ]
+     }
+    },
+    {
+     "rank": 6,
      "player_id": "00-0031408",
      "name": "Mike Evans",
      "pos": "WR",
@@ -22314,7 +22306,7 @@
      "market": "receptions",
      "line": 3.5,
      "label": "리셉션 4개 이상",
-     "prob": 61.2,
+     "prob": 61.3,
      "status": "Questionable",
      "game_id": "2026_17_PHI_SF",
      "detail": {
@@ -22355,106 +22347,34 @@
       "rz_share": 0.086,
       "implied_total": 29.0,
       "spread": 16.5,
-      "wind": 10.0,
+      "wind": 6.0,
       "td_rate": 0.375,
       "role": {
        "kind": "recs",
        "team_pass": 27.2,
-       "share": 0.207,
-       "exp_tgt": 5.3,
+       "share": 0.232,
+       "exp_tgt": 6.0,
        "ypt": 9.06,
        "catch": 0.59,
        "def": 1.03,
-       "role_mu": 3.2,
+       "role_mu": 3.6,
        "model_mu": 4.1
       },
       "range": [
        2.6,
        5.5
       ],
-      "new_role": false,
+      "new_role": true,
       "qb_ctx": false,
-      "conf": "mid",
+      "conf": "low",
       "conf_why": [
+       "role",
        "status"
       ]
      }
     },
     {
-     "rank": 9,
-     "player_id": "00-0033280",
-     "name": "Christian McCaffrey",
-     "pos": "RB",
-     "team": "SF",
-     "opp": "PHI",
-     "market": "rush_yds",
-     "line": 49.5,
-     "label": "러싱 50야드 이상",
-     "prob": 60.1,
-     "status": "Active",
-     "game_id": "2026_17_PHI_SF",
-     "detail": {
-      "recent": [
-       {
-        "wk": 12,
-        "opp": "SEA",
-        "val": 55.0
-       },
-       {
-        "wk": 13,
-        "opp": "NYG",
-        "val": 95.0
-       },
-       {
-        "wk": 14,
-        "opp": "LA",
-        "val": 69.0
-       },
-       {
-        "wk": 15,
-        "opp": "LAC",
-        "val": 39.0
-       },
-       {
-        "wk": 16,
-        "opp": "KC",
-        "val": 20.0
-       }
-      ],
-      "need": 50.0,
-      "recent_hits": 3,
-      "mu": 59.7,
-      "def_rank": 9.0,
-      "def_allowed": 104.1,
-      "carry_share": 0.506,
-      "tgt_share": 0.193,
-      "rz_share": 0.398,
-      "implied_total": 29.0,
-      "spread": 16.5,
-      "wind": 10.0,
-      "td_rate": 0.75,
-      "role": {
-       "kind": "rush",
-       "team_car": 32.7,
-       "share": 0.506,
-       "exp_car": 16.5,
-       "ypc": 4.25,
-       "def": 0.91,
-       "role_mu": 64.1,
-       "model_mu": 59.7
-      },
-      "range": [
-       35.0,
-       82.0
-      ],
-      "new_role": false,
-      "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
-     }
-    },
-    {
-     "rank": 10,
+     "rank": 7,
      "player_id": "00-0033288",
      "name": "George Kittle",
      "pos": "TE",
@@ -22463,7 +22383,7 @@
      "market": "rec_yds",
      "line": 39.5,
      "label": "리시빙 40야드 이상",
-     "prob": 59.2,
+     "prob": 61.0,
      "status": "Active",
      "game_id": "2026_17_PHI_SF",
      "detail": {
@@ -22496,7 +22416,7 @@
       ],
       "need": 40.0,
       "recent_hits": 2,
-      "mu": 50.7,
+      "mu": 52.2,
       "def_rank": 25.0,
       "def_allowed": 42.8,
       "carry_share": 0.0,
@@ -22504,22 +22424,88 @@
       "rz_share": 0.122,
       "implied_total": 29.0,
       "spread": 16.5,
-      "wind": 10.0,
+      "wind": 6.0,
       "td_rate": 0.562,
       "role": {
        "kind": "rec",
        "team_pass": 27.2,
-       "share": 0.183,
-       "exp_tgt": 4.7,
+       "share": 0.205,
+       "exp_tgt": 5.3,
        "ypt": 8.16,
        "catch": 0.67,
        "def": 1.09,
-       "role_mu": 42.1,
-       "model_mu": 50.7
+       "role_mu": 47.3,
+       "model_mu": 50.8
       },
       "range": [
-       26.0,
-       73.0
+       27.0,
+       75.0
+      ],
+      "new_role": true,
+      "qb_ctx": false,
+      "conf": "low",
+      "conf_why": [
+       "role"
+      ]
+     }
+    },
+    {
+     "rank": 8,
+     "player_id": "00-0037834",
+     "name": "Brock Purdy",
+     "pos": "QB",
+     "team": "SF",
+     "opp": "PHI",
+     "market": "pass_yds",
+     "line": 249.5,
+     "label": "패싱 250야드 이상",
+     "prob": 55.7,
+     "status": "",
+     "game_id": "2026_17_PHI_SF",
+     "detail": {
+      "recent": [
+       {
+        "wk": 11,
+        "opp": "MIN",
+        "val": 255.0
+       },
+       {
+        "wk": 13,
+        "opp": "NYG",
+        "val": 308.0
+       },
+       {
+        "wk": 14,
+        "opp": "LA",
+        "val": 217.0
+       },
+       {
+        "wk": 15,
+        "opp": "LAC",
+        "val": 327.0
+       },
+       {
+        "wk": 16,
+        "opp": "KC",
+        "val": 206.0
+       }
+      ],
+      "need": 250.0,
+      "recent_hits": 3,
+      "mu": 270.5,
+      "def_rank": 18.0,
+      "def_allowed": 224.1,
+      "carry_share": 0.132,
+      "tgt_share": 0.0,
+      "rz_share": 0.071,
+      "implied_total": 29.0,
+      "spread": 16.5,
+      "wind": 6.0,
+      "td_rate": 0.125,
+      "role": null,
+      "range": [
+       204.0,
+       309.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -22528,7 +22514,236 @@
      }
     },
     {
+     "rank": 9,
+     "player_id": "00-0035719",
+     "name": "Deebo Samuel Sr.",
+     "pos": "WR",
+     "team": "SF",
+     "opp": "PHI",
+     "market": "rec_yds",
+     "line": 39.5,
+     "label": "리시빙 40야드 이상",
+     "prob": 60.7,
+     "status": "Questionable",
+     "game_id": "2026_17_PHI_SF",
+     "detail": {
+      "recent": [
+       {
+        "wk": 10,
+        "opp": "DAL",
+        "val": 31.0
+       },
+       {
+        "wk": 11,
+        "opp": "MIN",
+        "val": 20.0
+       },
+       {
+        "wk": 12,
+        "opp": "SEA",
+        "val": 87.0
+       },
+       {
+        "wk": 14,
+        "opp": "LA",
+        "val": 80.0
+       },
+       {
+        "wk": 15,
+        "opp": "LAC",
+        "val": 51.0
+       }
+      ],
+      "need": 40.0,
+      "recent_hits": 3,
+      "mu": 51.8,
+      "def_rank": 9.0,
+      "def_allowed": 160.4,
+      "carry_share": 0.072,
+      "tgt_share": 0.187,
+      "rz_share": 0.032,
+      "implied_total": 29.0,
+      "spread": 16.5,
+      "wind": 6.0,
+      "td_rate": 0.25,
+      "role": {
+       "kind": "rec",
+       "team_pass": 27.2,
+       "share": 0.21,
+       "exp_tgt": 5.4,
+       "ypt": 8.92,
+       "catch": 0.69,
+       "def": 1.03,
+       "role_mu": 50.2,
+       "model_mu": 47.6
+      },
+      "range": [
+       26.0,
+       75.0
+      ],
+      "new_role": true,
+      "qb_ctx": false,
+      "conf": "low",
+      "conf_why": [
+       "role",
+       "status"
+      ]
+     }
+    },
+    {
+     "rank": 10,
+     "player_id": "00-0035719",
+     "name": "Deebo Samuel Sr.",
+     "pos": "WR",
+     "team": "SF",
+     "opp": "PHI",
+     "market": "receptions",
+     "line": 3.5,
+     "label": "리셉션 4개 이상",
+     "prob": 59.9,
+     "status": "Questionable",
+     "game_id": "2026_17_PHI_SF",
+     "detail": {
+      "recent": [
+       {
+        "wk": 10,
+        "opp": "DAL",
+        "val": 3.0
+       },
+       {
+        "wk": 11,
+        "opp": "MIN",
+        "val": 3.0
+       },
+       {
+        "wk": 12,
+        "opp": "SEA",
+        "val": 6.0
+       },
+       {
+        "wk": 14,
+        "opp": "LA",
+        "val": 6.0
+       },
+       {
+        "wk": 15,
+        "opp": "LAC",
+        "val": 4.0
+       }
+      ],
+      "need": 4.0,
+      "recent_hits": 3,
+      "mu": 4.0,
+      "def_rank": 7.0,
+      "def_allowed": 12.5,
+      "carry_share": 0.072,
+      "tgt_share": 0.187,
+      "rz_share": 0.032,
+      "implied_total": 29.0,
+      "spread": 16.5,
+      "wind": 6.0,
+      "td_rate": 0.25,
+      "role": {
+       "kind": "recs",
+       "team_pass": 27.2,
+       "share": 0.21,
+       "exp_tgt": 5.4,
+       "ypt": 8.92,
+       "catch": 0.69,
+       "def": 1.03,
+       "role_mu": 3.8,
+       "model_mu": 3.7
+      },
+      "range": [
+       2.6,
+       5.3
+      ],
+      "new_role": true,
+      "qb_ctx": false,
+      "conf": "low",
+      "conf_why": [
+       "role",
+       "status"
+      ]
+     }
+    },
+    {
      "rank": 11,
+     "player_id": "00-0041052",
+     "name": "Kaelon Black",
+     "pos": "RB",
+     "team": "SF",
+     "opp": "PHI",
+     "market": "rush_yds",
+     "line": 49.5,
+     "label": "러싱 50야드 이상",
+     "prob": 59.8,
+     "status": "Active",
+     "game_id": "2026_17_PHI_SF",
+     "detail": {
+      "recent": [
+       {
+        "wk": 12,
+        "opp": "SEA",
+        "val": 6.0
+       },
+       {
+        "wk": 13,
+        "opp": "NYG",
+        "val": 25.0
+       },
+       {
+        "wk": 14,
+        "opp": "LA",
+        "val": 54.0
+       },
+       {
+        "wk": 15,
+        "opp": "LAC",
+        "val": 31.0
+       },
+       {
+        "wk": 16,
+        "opp": "KC",
+        "val": 10.0
+       }
+      ],
+      "need": 50.0,
+      "recent_hits": 1,
+      "mu": 59.4,
+      "def_rank": 9.0,
+      "def_allowed": 104.1,
+      "carry_share": 0.231,
+      "tgt_share": 0.024,
+      "rz_share": 0.106,
+      "implied_total": 29.0,
+      "spread": 16.5,
+      "wind": 6.0,
+      "td_rate": 0.25,
+      "role": {
+       "kind": "rush",
+       "team_car": 32.7,
+       "share": 0.532,
+       "exp_car": 17.4,
+       "ypc": 4.34,
+       "def": 0.91,
+       "role_mu": 68.8,
+       "model_mu": 25.0
+      },
+      "range": [
+       35.0,
+       82.0
+      ],
+      "new_role": true,
+      "qb_ctx": false,
+      "conf": "low",
+      "conf_why": [
+       "role"
+      ]
+     }
+    },
+    {
+     "rank": 12,
      "player_id": "00-0031408",
      "name": "Mike Evans",
      "pos": "WR",
@@ -22537,7 +22752,7 @@
      "market": "rec_yds",
      "line": 49.5,
      "label": "리시빙 50야드 이상",
-     "prob": 58.3,
+     "prob": 59.6,
      "status": "Questionable",
      "game_id": "2026_17_PHI_SF",
      "detail": {
@@ -22570,7 +22785,7 @@
       ],
       "need": 50.0,
       "recent_hits": 3,
-      "mu": 64.7,
+      "mu": 66.2,
       "def_rank": 9.0,
       "def_allowed": 160.4,
       "carry_share": 0.0,
@@ -22578,41 +22793,42 @@
       "rz_share": 0.086,
       "implied_total": 29.0,
       "spread": 16.5,
-      "wind": 10.0,
+      "wind": 6.0,
       "td_rate": 0.375,
       "role": {
        "kind": "rec",
        "team_pass": 27.2,
-       "share": 0.207,
-       "exp_tgt": 5.3,
+       "share": 0.232,
+       "exp_tgt": 6.0,
        "ypt": 9.06,
        "catch": 0.59,
        "def": 1.03,
-       "role_mu": 50.0,
-       "model_mu": 64.7
+       "role_mu": 56.2,
+       "model_mu": 68.0
       },
       "range": [
-       34.0,
-       85.0
+       35.0,
+       87.0
       ],
-      "new_role": false,
+      "new_role": true,
       "qb_ctx": false,
-      "conf": "mid",
+      "conf": "low",
       "conf_why": [
+       "role",
        "status"
       ]
      }
     },
     {
-     "rank": 12,
-     "player_id": "00-0033280",
-     "name": "Christian McCaffrey",
-     "pos": "RB",
+     "rank": 13,
+     "player_id": "00-0030279",
+     "name": "Keenan Allen",
+     "pos": "WR",
      "team": "SF",
      "opp": "PHI",
-     "market": "rec_yds",
-     "line": 29.5,
-     "label": "리시빙 30야드 이상",
+     "market": "receptions",
+     "line": 3.5,
+     "label": "리셉션 4개 이상",
      "prob": 58.1,
      "status": "Active",
      "game_id": "2026_17_PHI_SF",
@@ -22621,128 +22837,129 @@
        {
         "wk": 12,
         "opp": "SEA",
-        "val": 26.0
+        "val": 2.0
        },
        {
         "wk": 13,
         "opp": "NYG",
-        "val": 43.0
+        "val": 7.0
        },
        {
         "wk": 14,
         "opp": "LA",
-        "val": 37.0
+        "val": 3.0
        },
        {
         "wk": 15,
         "opp": "LAC",
-        "val": 113.0
+        "val": 2.0
        },
        {
         "wk": 16,
         "opp": "KC",
-        "val": 27.0
+        "val": 7.0
        }
       ],
-      "need": 30.0,
-      "recent_hits": 3,
-      "mu": 41.6,
-      "def_rank": 30.0,
-      "def_allowed": 21.0,
-      "carry_share": 0.506,
-      "tgt_share": 0.193,
-      "rz_share": 0.398,
+      "need": 4.0,
+      "recent_hits": 2,
+      "mu": 3.9,
+      "def_rank": 7.0,
+      "def_allowed": 12.5,
+      "carry_share": 0.0,
+      "tgt_share": 0.179,
+      "rz_share": 0.086,
       "implied_total": 29.0,
       "spread": 16.5,
-      "wind": 10.0,
-      "td_rate": 0.75,
+      "wind": 6.0,
+      "td_rate": 0.125,
       "role": {
-       "kind": "rec",
+       "kind": "recs",
        "team_pass": 27.2,
-       "share": 0.193,
-       "exp_tgt": 5.0,
-       "ypt": 7.53,
-       "catch": 0.79,
-       "def": 0.9,
-       "role_mu": 33.6,
-       "model_mu": 41.6
+       "share": 0.201,
+       "exp_tgt": 5.2,
+       "ypt": 7.24,
+       "catch": 0.69,
+       "def": 1.03,
+       "role_mu": 3.6,
+       "model_mu": 3.7
       },
       "range": [
-       17.0,
-       61.0
+       2.5,
+       5.2
       ],
-      "new_role": false,
+      "new_role": true,
       "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
+      "conf": "low",
+      "conf_why": [
+       "role"
+      ]
      }
     },
     {
-     "rank": 13,
-     "player_id": "00-0037834",
-     "name": "Brock Purdy",
-     "pos": "QB",
+     "rank": 14,
+     "player_id": "00-0041052",
+     "name": "Kaelon Black",
+     "pos": "RB",
      "team": "SF",
      "opp": "PHI",
-     "market": "pass_yds",
-     "line": 249.5,
-     "label": "패싱 250야드 이상",
-     "prob": 56.5,
+     "market": "td",
+     "line": null,
+     "label": "애니타임 터치다운",
+     "prob": 46.9,
      "status": "Active",
      "game_id": "2026_17_PHI_SF",
      "detail": {
       "recent": [
        {
-        "wk": 11,
-        "opp": "MIN",
-        "val": 255.0
+        "wk": 12,
+        "opp": "SEA",
+        "val": 0.0
        },
        {
         "wk": 13,
         "opp": "NYG",
-        "val": 308.0
+        "val": 0.0
        },
        {
         "wk": 14,
         "opp": "LA",
-        "val": 217.0
+        "val": 1.0
        },
        {
         "wk": 15,
         "opp": "LAC",
-        "val": 327.0
+        "val": 1.0
        },
        {
         "wk": 16,
         "opp": "KC",
-        "val": 206.0
+        "val": 0.0
        }
       ],
-      "need": 250.0,
-      "recent_hits": 3,
-      "mu": 272.3,
+      "need": null,
+      "recent_hits": 2,
+      "mu": null,
       "def_rank": 18.0,
-      "def_allowed": 224.1,
-      "carry_share": 0.132,
-      "tgt_share": 0.0,
-      "rz_share": 0.071,
+      "def_allowed": 0.8,
+      "carry_share": 0.231,
+      "tgt_share": 0.024,
+      "rz_share": 0.106,
       "implied_total": 29.0,
       "spread": 16.5,
-      "wind": 10.0,
-      "td_rate": 0.125,
+      "wind": 6.0,
+      "td_rate": 0.25,
       "role": null,
-      "range": [
-       205.0,
-       311.0
-      ],
-      "new_role": false,
+      "range": null,
+      "new_role": true,
       "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
+      "conf": "low",
+      "conf_why": [
+       "role"
+      ]
      }
     },
     {
-     "rank": 14,
+     "rank": 15,
      "player_id": "00-0031408",
      "name": "Mike Evans",
      "pos": "WR",
@@ -22751,7 +22968,7 @@
      "market": "td",
      "line": null,
      "label": "애니타임 터치다운",
-     "prob": 39.5,
+     "prob": 44.4,
      "status": "Questionable",
      "game_id": "2026_17_PHI_SF",
      "detail": {
@@ -22792,79 +23009,16 @@
       "rz_share": 0.086,
       "implied_total": 29.0,
       "spread": 16.5,
-      "wind": 10.0,
+      "wind": 6.0,
       "td_rate": 0.375,
       "role": null,
       "range": null,
-      "new_role": false,
+      "new_role": true,
       "qb_ctx": false,
-      "conf": "mid",
+      "conf": "low",
       "conf_why": [
+       "role",
        "status"
-      ]
-     }
-    },
-    {
-     "rank": 15,
-     "player_id": "00-0036912",
-     "name": "DeVonta Smith",
-     "pos": "WR",
-     "team": "PHI",
-     "opp": "SF",
-     "market": "td",
-     "line": null,
-     "label": "애니타임 터치다운",
-     "prob": 38.7,
-     "status": "Questionable",
-     "game_id": "2026_17_PHI_SF",
-     "detail": {
-      "recent": [
-       {
-        "wk": 12,
-        "opp": "DAL",
-        "val": 2.0
-       },
-       {
-        "wk": 13,
-        "opp": "ARI",
-        "val": 1.0
-       },
-       {
-        "wk": 14,
-        "opp": "IND",
-        "val": 0.0
-       },
-       {
-        "wk": 15,
-        "opp": "SEA",
-        "val": 1.0
-       },
-       {
-        "wk": 16,
-        "opp": "HOU",
-        "val": 0.0
-       }
-      ],
-      "need": null,
-      "recent_hits": 3,
-      "mu": null,
-      "def_rank": 9.0,
-      "def_allowed": 1.1,
-      "carry_share": 0.0,
-      "tgt_share": 0.303,
-      "rz_share": 0.086,
-      "implied_total": 12.5,
-      "spread": -16.5,
-      "wind": 10.0,
-      "td_rate": 0.375,
-      "role": null,
-      "range": null,
-      "new_role": false,
-      "qb_ctx": true,
-      "conf": "mid",
-      "conf_why": [
-       "status",
-       "qb_mid"
       ]
      }
     }
@@ -22886,7 +23040,7 @@
    },
    "weather": {
     "temp_f": 29,
-    "wind_mph": 6,
+    "wind_mph": 5,
     "precip_pct": 0
    },
    "notes": [],
@@ -22907,7 +23061,7 @@
       },
       {
        "label": "러싱 50야드 이상",
-       "prob": 61.7
+       "prob": 62.5
       },
       {
        "label": "애니타임 터치다운",
@@ -22922,7 +23076,7 @@
        "market": "receptions",
        "line": 2.5,
        "prob_play": 63.7,
-       "prob_out": 71.8
+       "prob_out": 71.9
       },
       {
        "player_id": "00-0041395",
@@ -22948,8 +23102,8 @@
        "label": "리시빙 30야드 이상",
        "market": "rec_yds",
        "line": 29.5,
-       "prob_play": 56.1,
-       "prob_out": 58.2
+       "prob_play": 56.5,
+       "prob_out": 58.4
       }
      ],
      "replacement": {
@@ -22999,8 +23153,8 @@
        {
         "label": "러싱 50야드 이상",
         "market": "rush_yds",
-        "prob_out": 59.2,
-        "prob_play": 25.4
+        "prob_out": 58.6,
+        "prob_play": 24.5
        },
        {
         "label": "애니타임 터치다운",
@@ -23009,8 +23163,8 @@
         "prob_play": 15.0
        }
       ],
-      "mu_play": 30.9,
-      "mu_out": 58.9,
+      "mu_play": 30.2,
+      "mu_out": 58.2,
       "stat": "rush_yds"
      }
     },
@@ -23049,8 +23203,8 @@
        "label": "리시빙 30야드 이상",
        "market": "rec_yds",
        "line": 29.5,
-       "prob_play": 56.1,
-       "prob_out": 49.4
+       "prob_play": 56.5,
+       "prob_out": 52.9
       }
      ],
      "replacement": null
@@ -23186,8 +23340,8 @@
      "player_display_name": "Kyle Williams",
      "team": "NE",
      "position": "WR",
-     "status": "Active",
-     "injury": ""
+     "status": "Questionable",
+     "injury": "Knee"
     },
     {
      "player_display_name": "Pat Bryant",
@@ -23291,7 +23445,7 @@
       "rz_share": 0.152,
       "implied_total": 18.0,
       "spread": -2.5,
-      "wind": 6.0,
+      "wind": 5.0,
       "td_rate": 0.25,
       "role": {
        "kind": "recs",
@@ -23365,7 +23519,7 @@
       "rz_share": 0.404,
       "implied_total": 18.0,
       "spread": -2.5,
-      "wind": 6.0,
+      "wind": 5.0,
       "td_rate": 0.375,
       "role": {
        "kind": "recs",
@@ -23441,7 +23595,7 @@
       "rz_share": 0.136,
       "implied_total": 20.5,
       "spread": 2.5,
-      "wind": 6.0,
+      "wind": 5.0,
       "td_rate": 0.375,
       "role": {
        "kind": "recs",
@@ -23466,79 +23620,6 @@
     },
     {
      "rank": 4,
-     "player_id": "00-0041496",
-     "name": "Jonah Coleman",
-     "pos": "RB",
-     "team": "DEN",
-     "opp": "NE",
-     "market": "rush_yds",
-     "line": 49.5,
-     "label": "러싱 50야드 이상",
-     "prob": 62.5,
-     "status": "Active",
-     "game_id": "2026_17_DEN_NE",
-     "detail": {
-      "recent": [
-       {
-        "wk": 12,
-        "opp": "PIT",
-        "val": 26.0
-       },
-       {
-        "wk": 13,
-        "opp": "MIA",
-        "val": 90.0
-       },
-       {
-        "wk": 14,
-        "opp": "NYJ",
-        "val": 39.0
-       },
-       {
-        "wk": 15,
-        "opp": "LV",
-        "val": 48.0
-       },
-       {
-        "wk": 16,
-        "opp": "BUF",
-        "val": 30.0
-       }
-      ],
-      "need": 50.0,
-      "recent_hits": 1,
-      "mu": 63.3,
-      "def_rank": 6.0,
-      "def_allowed": 113.9,
-      "carry_share": 0.521,
-      "tgt_share": 0.095,
-      "rz_share": 0.345,
-      "implied_total": 20.5,
-      "spread": 2.5,
-      "wind": 6.0,
-      "td_rate": 0.583,
-      "role": {
-       "kind": "rush",
-       "team_car": 28.0,
-       "share": 0.521,
-       "exp_car": 14.6,
-       "ypc": 3.96,
-       "def": 1.01,
-       "role_mu": 58.1,
-       "model_mu": 63.3
-      },
-      "range": [
-       37.0,
-       87.0
-      ],
-      "new_role": false,
-      "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
-     }
-    },
-    {
-     "rank": 5,
      "player_id": "00-0036875",
      "name": "Rhamondre Stevenson",
      "pos": "RB",
@@ -23547,7 +23628,7 @@
      "market": "rush_yds",
      "line": 49.5,
      "label": "러싱 50야드 이상",
-     "prob": 61.7,
+     "prob": 62.5,
      "status": "Questionable",
      "game_id": "2026_17_DEN_NE",
      "detail": {
@@ -23580,7 +23661,7 @@
       ],
       "need": 50.0,
       "recent_hits": 3,
-      "mu": 62.1,
+      "mu": 62.9,
       "def_rank": 21.0,
       "def_allowed": 90.5,
       "carry_share": 0.483,
@@ -23588,7 +23669,7 @@
       "rz_share": 0.404,
       "implied_total": 18.0,
       "spread": -2.5,
-      "wind": 6.0,
+      "wind": 5.0,
       "td_rate": 0.375,
       "role": {
        "kind": "rush",
@@ -23598,11 +23679,11 @@
        "ypc": 4.04,
        "def": 0.97,
        "role_mu": 47.8,
-       "model_mu": 62.1
+       "model_mu": 62.9
       },
       "range": [
-       36.0,
-       85.0
+       37.0,
+       86.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -23610,6 +23691,79 @@
       "conf_why": [
        "status"
       ]
+     }
+    },
+    {
+     "rank": 5,
+     "player_id": "00-0041496",
+     "name": "Jonah Coleman",
+     "pos": "RB",
+     "team": "DEN",
+     "opp": "NE",
+     "market": "rush_yds",
+     "line": 49.5,
+     "label": "러싱 50야드 이상",
+     "prob": 61.9,
+     "status": "Active",
+     "game_id": "2026_17_DEN_NE",
+     "detail": {
+      "recent": [
+       {
+        "wk": 12,
+        "opp": "PIT",
+        "val": 26.0
+       },
+       {
+        "wk": 13,
+        "opp": "MIA",
+        "val": 90.0
+       },
+       {
+        "wk": 14,
+        "opp": "NYJ",
+        "val": 39.0
+       },
+       {
+        "wk": 15,
+        "opp": "LV",
+        "val": 48.0
+       },
+       {
+        "wk": 16,
+        "opp": "BUF",
+        "val": 30.0
+       }
+      ],
+      "need": 50.0,
+      "recent_hits": 1,
+      "mu": 62.3,
+      "def_rank": 6.0,
+      "def_allowed": 113.9,
+      "carry_share": 0.521,
+      "tgt_share": 0.095,
+      "rz_share": 0.345,
+      "implied_total": 20.5,
+      "spread": 2.5,
+      "wind": 5.0,
+      "td_rate": 0.583,
+      "role": {
+       "kind": "rush",
+       "team_car": 28.0,
+       "share": 0.521,
+       "exp_car": 14.6,
+       "ypc": 3.96,
+       "def": 1.01,
+       "role_mu": 58.1,
+       "model_mu": 62.3
+      },
+      "range": [
+       36.0,
+       86.0
+      ],
+      "new_role": false,
+      "qb_ctx": false,
+      "conf": "high",
+      "conf_why": []
      }
     },
     {
@@ -23663,7 +23817,7 @@
       "rz_share": 0.114,
       "implied_total": 20.5,
       "spread": 2.5,
-      "wind": 6.0,
+      "wind": 5.0,
       "td_rate": 0.375,
       "role": {
        "kind": "recs",
@@ -23678,7 +23832,7 @@
       },
       "range": [
        2.9,
-       6.0
+       6.1
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -23688,80 +23842,6 @@
     },
     {
      "rank": 7,
-     "player_id": "00-0040730",
-     "name": "RJ Harvey",
-     "pos": "RB",
-     "team": "DEN",
-     "opp": "NE",
-     "market": "rec_yds",
-     "line": 19.5,
-     "label": "리시빙 20야드 이상",
-     "prob": 58.1,
-     "status": "Active",
-     "game_id": "2026_17_DEN_NE",
-     "detail": {
-      "recent": [
-       {
-        "wk": 7,
-        "opp": "ARI",
-        "val": 54.0
-       },
-       {
-        "wk": 13,
-        "opp": "MIA",
-        "val": 49.0
-       },
-       {
-        "wk": 14,
-        "opp": "NYJ",
-        "val": 66.0
-       },
-       {
-        "wk": 15,
-        "opp": "LV",
-        "val": 39.0
-       },
-       {
-        "wk": 16,
-        "opp": "BUF",
-        "val": 49.0
-       }
-      ],
-      "need": 20.0,
-      "recent_hits": 5,
-      "mu": 30.3,
-      "def_rank": 13.0,
-      "def_allowed": 34.9,
-      "carry_share": 0.244,
-      "tgt_share": 0.157,
-      "rz_share": 0.136,
-      "implied_total": 20.5,
-      "spread": 2.5,
-      "wind": 6.0,
-      "td_rate": 0.375,
-      "role": {
-       "kind": "rec",
-       "team_pass": 37.2,
-       "share": 0.157,
-       "exp_tgt": 5.5,
-       "ypt": 7.01,
-       "catch": 0.82,
-       "def": 1.14,
-       "role_mu": 44.5,
-       "model_mu": 30.3
-      },
-      "range": [
-       10.0,
-       43.0
-      ],
-      "new_role": false,
-      "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
-     }
-    },
-    {
-     "rank": 8,
      "player_id": "00-0039732",
      "name": "Bo Nix",
      "pos": "QB",
@@ -23770,7 +23850,7 @@
      "market": "pass_yds",
      "line": 224.5,
      "label": "패싱 225야드 이상",
-     "prob": 57.3,
+     "prob": 60.2,
      "status": "Active",
      "game_id": "2026_17_DEN_NE",
      "detail": {
@@ -23803,7 +23883,7 @@
       ],
       "need": 225.0,
       "recent_hits": 4,
-      "mu": 252.1,
+      "mu": 257.6,
       "def_rank": 9.0,
       "def_allowed": 245.0,
       "carry_share": 0.138,
@@ -23811,12 +23891,86 @@
       "rz_share": 0.058,
       "implied_total": 20.5,
       "spread": 2.5,
-      "wind": 6.0,
+      "wind": 5.0,
       "td_rate": 0.125,
       "role": null,
       "range": [
-       183.0,
-       298.0
+       186.0,
+       304.0
+      ],
+      "new_role": false,
+      "qb_ctx": false,
+      "conf": "high",
+      "conf_why": []
+     }
+    },
+    {
+     "rank": 8,
+     "player_id": "00-0040730",
+     "name": "RJ Harvey",
+     "pos": "RB",
+     "team": "DEN",
+     "opp": "NE",
+     "market": "rec_yds",
+     "line": 19.5,
+     "label": "리시빙 20야드 이상",
+     "prob": 59.1,
+     "status": "Active",
+     "game_id": "2026_17_DEN_NE",
+     "detail": {
+      "recent": [
+       {
+        "wk": 7,
+        "opp": "ARI",
+        "val": 54.0
+       },
+       {
+        "wk": 13,
+        "opp": "MIA",
+        "val": 49.0
+       },
+       {
+        "wk": 14,
+        "opp": "NYJ",
+        "val": 66.0
+       },
+       {
+        "wk": 15,
+        "opp": "LV",
+        "val": 39.0
+       },
+       {
+        "wk": 16,
+        "opp": "BUF",
+        "val": 49.0
+       }
+      ],
+      "need": 20.0,
+      "recent_hits": 5,
+      "mu": 30.9,
+      "def_rank": 13.0,
+      "def_allowed": 34.9,
+      "carry_share": 0.244,
+      "tgt_share": 0.157,
+      "rz_share": 0.136,
+      "implied_total": 20.5,
+      "spread": 2.5,
+      "wind": 5.0,
+      "td_rate": 0.375,
+      "role": {
+       "kind": "rec",
+       "team_pass": 37.2,
+       "share": 0.157,
+       "exp_tgt": 5.5,
+       "ypt": 7.01,
+       "catch": 0.82,
+       "def": 1.14,
+       "role_mu": 44.5,
+       "model_mu": 30.9
+      },
+      "range": [
+       11.0,
+       44.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -23834,7 +23988,7 @@
      "market": "rec_yds",
      "line": 29.5,
      "label": "리시빙 30야드 이상",
-     "prob": 56.1,
+     "prob": 56.5,
      "status": "Active",
      "game_id": "2026_17_DEN_NE",
      "detail": {
@@ -23867,7 +24021,7 @@
       ],
       "need": 30.0,
       "recent_hits": 4,
-      "mu": 38.9,
+      "mu": 39.6,
       "def_rank": 6.0,
       "def_allowed": 65.5,
       "carry_share": 0.0,
@@ -23875,7 +24029,7 @@
       "rz_share": 0.138,
       "implied_total": 18.0,
       "spread": -2.5,
-      "wind": 6.0,
+      "wind": 5.0,
       "td_rate": 0.308,
       "role": {
        "kind": "rec",
@@ -23886,11 +24040,11 @@
        "catch": 0.66,
        "def": 1.03,
        "role_mu": 34.4,
-       "model_mu": 38.9
+       "model_mu": 39.6
       },
       "range": [
        16.0,
-       57.0
+       58.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -23949,7 +24103,7 @@
       "rz_share": 0.345,
       "implied_total": 20.5,
       "spread": 2.5,
-      "wind": 6.0,
+      "wind": 5.0,
       "td_rate": 0.583,
       "role": null,
       "range": null,
@@ -24010,7 +24164,7 @@
       "rz_share": 0.404,
       "implied_total": 18.0,
       "spread": -2.5,
-      "wind": 6.0,
+      "wind": 5.0,
       "td_rate": 0.375,
       "role": null,
       "range": null,
@@ -24032,7 +24186,7 @@
      "market": "td",
      "line": null,
      "label": "애니타임 터치다운",
-     "prob": 25.2,
+     "prob": 25.7,
      "status": "Active",
      "game_id": "2026_17_DEN_NE",
      "detail": {
@@ -24073,7 +24227,7 @@
       "rz_share": 0.136,
       "implied_total": 20.5,
       "spread": 2.5,
-      "wind": 6.0,
+      "wind": 5.0,
       "td_rate": 0.375,
       "role": null,
       "range": null,
@@ -24093,7 +24247,7 @@
      "market": "td",
      "line": null,
      "label": "애니타임 터치다운",
-     "prob": 24.8,
+     "prob": 24.1,
      "status": "Active",
      "game_id": "2026_17_DEN_NE",
      "detail": {
@@ -24134,7 +24288,7 @@
       "rz_share": 0.114,
       "implied_total": 20.5,
       "spread": 2.5,
-      "wind": 6.0,
+      "wind": 5.0,
       "td_rate": 0.375,
       "role": null,
       "range": null,
@@ -24195,7 +24349,7 @@
       "rz_share": 0.138,
       "implied_total": 18.0,
       "spread": -2.5,
-      "wind": 6.0,
+      "wind": 5.0,
       "td_rate": 0.308,
       "role": null,
       "range": null,
@@ -24215,7 +24369,7 @@
      "market": "td",
      "line": null,
      "label": "애니타임 터치다운",
-     "prob": 22.2,
+     "prob": 22.3,
      "status": "Active",
      "game_id": "2026_17_DEN_NE",
      "detail": {
@@ -24256,7 +24410,7 @@
       "rz_share": 0.048,
       "implied_total": 20.5,
       "spread": 2.5,
-      "wind": 6.0,
+      "wind": 5.0,
       "td_rate": 0.188,
       "role": null,
       "range": null,
@@ -24283,12 +24437,134 @@
     "home": 22.0
    },
    "weather": {
-    "temp_f": 44,
-    "wind_mph": 19,
-    "precip_pct": 45
+    "temp_f": 46,
+    "wind_mph": 18,
+    "precip_pct": 36
    },
    "notes": [],
    "scenarios": [
+    {
+     "player_id": "00-0035700",
+     "name": "Josh Jacobs",
+     "pos": "RB",
+     "team": "GB",
+     "status": "Questionable",
+     "injury": "Quadriceps",
+     "carry_share": 0.654,
+     "tgt_share": 0.094,
+     "own_picks": [
+      {
+       "label": "러싱 50야드 이상",
+       "prob": 61.0
+      },
+      {
+       "label": "애니타임 터치다운",
+       "prob": 43.6
+      }
+     ],
+     "effects": [
+      {
+       "player_id": "00-0040142",
+       "name": "Kaleb Johnson",
+       "label": "애니타임 터치다운",
+       "market": "td",
+       "line": null,
+       "prob_play": 23.3,
+       "prob_out": 36.9
+      },
+      {
+       "player_id": "00-0038124",
+       "name": "Christian Watson",
+       "label": "리시빙 50야드 이상",
+       "market": "rec_yds",
+       "line": 49.5,
+       "prob_play": 56.0,
+       "prob_out": 64.0
+      },
+      {
+       "player_id": "00-0040667",
+       "name": "Matthew Golden",
+       "label": "애니타임 터치다운",
+       "market": "td",
+       "line": null,
+       "prob_play": 37.5,
+       "prob_out": 39.4
+      },
+      {
+       "player_id": "00-0038124",
+       "name": "Christian Watson",
+       "label": "애니타임 터치다운",
+       "market": "td",
+       "line": null,
+       "prob_play": 36.6,
+       "prob_out": 38.5
+      },
+      {
+       "player_id": "00-0038124",
+       "name": "Christian Watson",
+       "label": "리셉션 4개 이상",
+       "market": "receptions",
+       "line": 3.5,
+       "prob_play": 66.9,
+       "prob_out": 68.5
+      }
+     ],
+     "replacement": {
+      "name": "Kaleb Johnson",
+      "pos": "RB",
+      "team": "GB",
+      "games": 11,
+      "rush_yds": 242.0,
+      "rec_yds": 29.0,
+      "rec": 2.0,
+      "tds": 1.0,
+      "carry_share": 0.278,
+      "tgt_share": 0.024,
+      "last3": [
+       {
+        "wk": 12,
+        "opp": "LA",
+        "car": 8.0,
+        "rush": 13.0,
+        "tgt": 2.0,
+        "rec": 1.0,
+        "recyd": 19.0,
+        "td": 0.0
+       },
+       {
+        "wk": 13,
+        "opp": "NO",
+        "car": 5.0,
+        "rush": 12.0,
+        "tgt": 0.0,
+        "rec": 0.0,
+        "recyd": 0.0,
+        "td": 0.0
+       },
+       {
+        "wk": 15,
+        "opp": "MIA",
+        "car": 2.0,
+        "rush": 3.0,
+        "tgt": 2.0,
+        "rec": 0.0,
+        "recyd": 0.0,
+        "td": 0.0
+       }
+      ],
+      "picks": [
+       {
+        "label": "애니타임 터치다운",
+        "market": "td",
+        "prob_out": 36.9,
+        "prob_play": 23.3
+       }
+      ],
+      "mu_play": 27.4,
+      "mu_out": 46.0,
+      "stat": "rush_yds"
+     }
+    },
     {
      "player_id": "00-0038977",
      "name": "Tank Dell",
@@ -24536,8 +24812,8 @@
      "player_display_name": "Josh Jacobs",
      "team": "GB",
      "position": "RB",
-     "status": "Active",
-     "injury": ""
+     "status": "Questionable",
+     "injury": "Quadriceps"
     },
     {
      "player_display_name": "Jordan Love",
@@ -24566,6 +24842,13 @@
      "position": "WR",
      "status": "Active",
      "injury": ""
+    },
+    {
+     "player_display_name": "Nikko Remigio",
+     "team": "HOU",
+     "position": "WR",
+     "status": "Questionable",
+     "injury": "Concussion"
     },
     {
      "player_display_name": "Kayshon Boutte",
@@ -24718,7 +25001,7 @@
       "rz_share": 0.127,
       "implied_total": 22.0,
       "spread": 3.5,
-      "wind": 19.0,
+      "wind": 18.0,
       "td_rate": 0.625,
       "role": {
        "kind": "recs",
@@ -24751,7 +25034,7 @@
      "market": "rec_yds",
      "line": 49.5,
      "label": "리시빙 50야드 이상",
-     "prob": 62.5,
+     "prob": 62.3,
      "status": "Active",
      "game_id": "2026_17_HOU_GB",
      "detail": {
@@ -24784,7 +25067,7 @@
       ],
       "need": 50.0,
       "recent_hits": 3,
-      "mu": 70.5,
+      "mu": 70.0,
       "def_rank": 29.0,
       "def_allowed": 115.9,
       "carry_share": 0.005,
@@ -24792,7 +25075,7 @@
       "rz_share": 0.077,
       "implied_total": 22.0,
       "spread": 3.5,
-      "wind": 19.0,
+      "wind": 18.0,
       "td_rate": 0.562,
       "role": {
        "kind": "rec",
@@ -24803,11 +25086,11 @@
        "catch": 0.6,
        "def": 1.03,
        "role_mu": 62.1,
-       "model_mu": 70.5
+       "model_mu": 70.0
       },
       "range": [
        37.0,
-       93.0
+       92.0
       ],
       "new_role": false,
       "qb_ctx": false,
@@ -24866,7 +25149,7 @@
       "rz_share": 0.077,
       "implied_total": 22.0,
       "spread": 3.5,
-      "wind": 19.0,
+      "wind": 18.0,
       "td_rate": 0.562,
       "role": {
        "kind": "recs",
@@ -24940,7 +25223,7 @@
       "rz_share": 0.066,
       "implied_total": 18.5,
       "spread": -3.5,
-      "wind": 19.0,
+      "wind": 18.0,
       "td_rate": 0.312,
       "role": {
        "kind": "recs",
@@ -24974,7 +25257,7 @@
      "line": 49.5,
      "label": "러싱 50야드 이상",
      "prob": 61.0,
-     "status": "Active",
+     "status": "Questionable",
      "game_id": "2026_17_HOU_GB",
      "detail": {
       "recent": [
@@ -25014,7 +25297,7 @@
       "rz_share": 0.35,
       "implied_total": 22.0,
       "spread": 3.5,
-      "wind": 19.0,
+      "wind": 18.0,
       "td_rate": 0.5,
       "role": {
        "kind": "rush",
@@ -25032,8 +25315,10 @@
       ],
       "new_role": false,
       "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
+      "conf": "mid",
+      "conf_why": [
+       "status"
+      ]
      }
     },
     {
@@ -25087,7 +25372,7 @@
       "rz_share": 0.092,
       "implied_total": 22.0,
       "spread": 3.5,
-      "wind": 19.0,
+      "wind": 18.0,
       "td_rate": 0.25,
       "role": null,
       "range": [
@@ -25151,7 +25436,7 @@
       "rz_share": 0.027,
       "implied_total": 18.5,
       "spread": -3.5,
-      "wind": 19.0,
+      "wind": 18.0,
       "td_rate": 0.062,
       "role": null,
       "range": [
@@ -25215,7 +25500,7 @@
       "rz_share": 0.092,
       "implied_total": 22.0,
       "spread": 3.5,
-      "wind": 19.0,
+      "wind": 18.0,
       "td_rate": 0.25,
       "role": null,
       "range": [
@@ -25279,7 +25564,7 @@
       "rz_share": 0.127,
       "implied_total": 22.0,
       "spread": 3.5,
-      "wind": 19.0,
+      "wind": 18.0,
       "td_rate": 0.625,
       "role": {
        "kind": "rec",
@@ -25312,8 +25597,8 @@
      "market": "td",
      "line": null,
      "label": "애니타임 터치다운",
-     "prob": 43.2,
-     "status": "Active",
+     "prob": 43.6,
+     "status": "Questionable",
      "game_id": "2026_17_HOU_GB",
      "detail": {
       "recent": [
@@ -25353,14 +25638,16 @@
       "rz_share": 0.35,
       "implied_total": 22.0,
       "spread": 3.5,
-      "wind": 19.0,
+      "wind": 18.0,
       "td_rate": 0.5,
       "role": null,
       "range": null,
       "new_role": false,
       "qb_ctx": false,
-      "conf": "high",
-      "conf_why": []
+      "conf": "mid",
+      "conf_why": [
+       "status"
+      ]
      }
     },
     {
@@ -25373,7 +25660,7 @@
      "market": "td",
      "line": null,
      "label": "애니타임 터치다운",
-     "prob": 37.2,
+     "prob": 37.5,
      "status": "Active",
      "game_id": "2026_17_HOU_GB",
      "detail": {
@@ -25414,7 +25701,7 @@
       "rz_share": 0.077,
       "implied_total": 22.0,
       "spread": 3.5,
-      "wind": 19.0,
+      "wind": 18.0,
       "td_rate": 0.562,
       "role": null,
       "range": null,
@@ -25434,7 +25721,7 @@
      "market": "td",
      "line": null,
      "label": "애니타임 터치다운",
-     "prob": 36.3,
+     "prob": 36.6,
      "status": "Active",
      "game_id": "2026_17_HOU_GB",
      "detail": {
@@ -25475,7 +25762,7 @@
       "rz_share": 0.127,
       "implied_total": 22.0,
       "spread": 3.5,
-      "wind": 19.0,
+      "wind": 18.0,
       "td_rate": 0.625,
       "role": null,
       "range": null,
@@ -25536,7 +25823,7 @@
       "rz_share": 0.32,
       "implied_total": 18.5,
       "spread": -3.5,
-      "wind": 19.0,
+      "wind": 18.0,
       "td_rate": 0.188,
       "role": null,
       "range": null,
@@ -25558,7 +25845,7 @@
      "market": "td",
      "line": null,
      "label": "애니타임 터치다운",
-     "prob": 23.7,
+     "prob": 23.9,
      "status": "Active",
      "game_id": "2026_17_HOU_GB",
      "detail": {
@@ -25599,7 +25886,7 @@
       "rz_share": 0.092,
       "implied_total": 22.0,
       "spread": 3.5,
-      "wind": 19.0,
+      "wind": 18.0,
       "td_rate": 0.25,
       "role": null,
       "range": null,
@@ -25619,7 +25906,7 @@
      "market": "td",
      "line": null,
      "label": "애니타임 터치다운",
-     "prob": 23.0,
+     "prob": 23.3,
      "status": "Active",
      "game_id": "2026_17_HOU_GB",
      "detail": {
@@ -25660,7 +25947,7 @@
       "rz_share": 0.124,
       "implied_total": 22.0,
       "spread": 3.5,
-      "wind": 19.0,
+      "wind": 18.0,
       "td_rate": 0.062,
       "role": null,
       "range": null,
@@ -25675,6 +25962,8 @@
   }
  ],
  "out_players": [
+  "Brian Thomas Jr.",
+  "Christian McCaffrey",
   "J.J. McCarthy",
   "Jonathan Mingo",
   "Kyle Monangai",
@@ -25682,25 +25971,15 @@
   "Malik Willis",
   "Xavier Worthy"
  ],
- "seconds": 52.4,
+ "seconds": 18.5,
  "changes": [
-  "▲ James Cook 애니타임 터치다운 새로 진입 (1위, 68.6%)",
-  "▲ Khalil Shakir 리셉션 4개 이상 새로 진입 (2위, 68.1%)",
-  "• Anthony Richardson 러싱 20야드 이상 65.5% → 67.9%",
-  "▲ Dak Prescott 패싱 225야드 이상 새로 진입 (6위, 67.2%)",
-  "▲ Jakobi Meyers 리셉션 4개 이상 새로 진입 (7위, 67.1%)",
-  "▲ Christian Watson 리셉션 4개 이상 새로 진입 (8위, 66.9%)",
-  "▲ Harold Fannin Jr. 리시빙 40야드 이상 새로 진입 (11위, 65.9%)",
-  "▲ Christian McCaffrey 애니타임 터치다운 새로 진입 (12위, 65.9%)",
-  "▲ Jeremiyah Love 러싱 40야드 이상 새로 진입 (14위, 65.6%)",
-  "▼ Travis Kelce 리셉션 4개 이상 베스트 15에서 빠짐",
-  "▼ T.J. Hockenson 리시빙 30야드 이상 베스트 15에서 빠짐",
-  "▼ Christian McCaffrey 리시빙 30야드 이상 베스트 15에서 빠짐",
-  "▼ Travis Kelce 리시빙 40야드 이상 베스트 15에서 빠짐",
-  "▼ Tee Higgins 리시빙 40야드 이상 베스트 15에서 빠짐",
-  "▼ Trey McBride 리셉션 5개 이상 베스트 15에서 빠짐",
-  "▼ Justice Hill 러싱 40야드 이상 베스트 15에서 빠짐",
-  "▼ Tyler Allgeier 러싱 40야드 이상 베스트 15에서 빠짐",
-  "✕ Xavier Worthy 결장 반영"
+  "▲ Jared Goff 패싱 200야드 이상 새로 진입 (1위, 68.8%)",
+  "▲ Harrison Wallace III 리시빙 40야드 이상 새로 진입 (14위, 65.2%)",
+  "▲ Trey McBride 리셉션 5개 이상 새로 진입 (15위, 65.1%)",
+  "▼ Jakobi Meyers 리셉션 4개 이상 베스트 15에서 빠짐",
+  "▼ Christian McCaffrey 애니타임 터치다운 베스트 15에서 빠짐",
+  "▼ Jakobi Meyers 리시빙 40야드 이상 베스트 15에서 빠짐",
+  "✕ Brian Thomas Jr. 결장 반영",
+  "✕ Christian McCaffrey 결장 반영"
  ]
 }
